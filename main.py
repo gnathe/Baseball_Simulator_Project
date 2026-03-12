@@ -1,1 +1,1 @@
-
+print("Baseball League Simulator")
