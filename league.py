@@ -1,4 +1,4 @@
 class League:
 
-    def __init__(self):
-        pass
+    def __init__(self, teams):
+        self.teams = teams
