@@ -1,1 +1,4 @@
-def Class League()
+class League:
+
+    def __init__(self):
+        pass
