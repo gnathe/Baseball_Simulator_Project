@@ -1,6 +1,7 @@
 # Testing the League Class!
 
 import unittest
+from league import League
 
 class TestLeague(unittest.TestCase):
     pass

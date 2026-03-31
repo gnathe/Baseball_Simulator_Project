@@ -1,6 +1,7 @@
 # Testing the Center Fielder Class!
 
 import unittest
+from center_fielder import CenterFielder
 
 class TestCenterFielder(unittest.TestCase):
     pass
