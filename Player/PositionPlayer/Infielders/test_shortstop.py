@@ -1,6 +1,7 @@
 # Testing the Shortstop Class!
 
 import unittest
+from shortstop import Shortstop
 
 class TestShortstop(unittest.TestCase):
     pass

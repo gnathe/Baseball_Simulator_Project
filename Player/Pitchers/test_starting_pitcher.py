@@ -1,6 +1,7 @@
 # Testing the StartingPitcher Class!
 
 import unittest
+from starting_pitcher import StartingPitcher
 
 class TestStartingPitcher(unittest.TestCase):
     pass

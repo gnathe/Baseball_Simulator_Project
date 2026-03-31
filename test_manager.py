@@ -1,6 +1,7 @@
 # Testing the Manager Class!
 
 import unittest
+from manager import Manager
 
 class TestManager(unittest.TestCase):
     pass
