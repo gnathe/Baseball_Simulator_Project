@@ -1,6 +1,7 @@
 # Testing the Catcher Class!
 
 import unittest
+from catcher import Catcher
 
 class TestCatcher(unittest.TestCase):
     pass

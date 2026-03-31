@@ -1,6 +1,7 @@
 # Testing the ReliefPitcher Class!
 
 import unittest
+from relief_pitcher import ReliefPitcher
 
 class TestReliefPitcher(unittest.TestCase):
     pass

@@ -1,6 +1,7 @@
 # Testing the Team Class!
 
 import unittest
+from team import Team
 
 class TestTeam(unittest.TestCase):
     pass

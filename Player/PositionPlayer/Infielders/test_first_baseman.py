@@ -1,6 +1,7 @@
 # Testing the FirstBaseman Class!
 
 import unittest
+from first_baseman import FirstBaseman
 
 class TestFirstBaseman(unittest.TestCase):
     pass
