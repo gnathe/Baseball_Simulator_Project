@@ -4,7 +4,7 @@ class Player(ABC):
     
     def __init__(self, name, number, salary, team):
         """
-        Instantiates a player object with a name, number, salary, and team
+        Instantiates a Player object with a name, number, salary, and team
 
         Parameters:
             name: (String) the name of the player
@@ -42,6 +42,7 @@ class Player(ABC):
 
     @abstractmethod
     def get_stats(self):
+        """Not implemented yet"""
         pass
 
 

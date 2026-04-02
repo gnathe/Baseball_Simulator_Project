@@ -3,6 +3,20 @@ from player import Player
 class Pitcher(Player):
     
     def __init__(self, name, number, salary, team, velocity, control, fielding, stamina):
+        """
+        Instantiates a Pitcher object, with parameters from the Player super class,
+        plus: velocity, control, fielding, stamina
+
+        Parameters:
+            name: (String) the name of the player
+            number: (int) the number the player wears
+            salary: (float) the salary/requested salary of the player
+            team: (String) the name of the player's team, or "Free Agent"
+            velocity: (int) the player's velocity skill number
+            control: (int) the player's control skill number
+            fielding: (int) the player's fielding skill number
+            stamina: (int) the player's stamina skill number
+        """
         super().__init__(name, number, salary, team)
         self.velocity = velocity
         self.control = control
@@ -10,18 +24,23 @@ class Pitcher(Player):
         self.stamina = stamina
     
     def get_velocity(self):
+        """Returns the velocity skill number of a player as an integer"""
         return self.velocity
 
     def get_control(self):
+        """Returns the control skill number of a player as an integer"""
         return self.control
 
     def get_fielding(self):
+        """Returns the fielding skill number of a player as an integer"""
         return self.fielding
 
     def get_stamina(self):
+        """Returns the stamina skill number of a player as an integer"""
         return self.stamina
 
     def get_stats(self):
+        """Not yet implemented"""
         pass
 
 pitcher = Pitcher("Rhett Moseley", 5, 3000000.00, "The Mets", 5, 5, 5, 5)
