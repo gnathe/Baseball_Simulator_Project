@@ -2,6 +2,7 @@ IDEA: Argparse argument to implement an advanced stats mode!
 Hitters:Righty-Lefty Splits, Home/Away Splits, Day/Night Splits, BAwRISP, BAwRISP+2outs
 Pitchers:Righty-Lefty, Home/Away, Day/Night, TTOP, Inherited Runners Scored %
 
+each team will have 6 starters, 7 relievers, and 2 of every position player. names for all players are below
 
 
 ==========Starting Pitchers==========
@@ -11,610 +12,789 @@ Andrey Marco
 Kimball Millard
 Patrick Randell
 Stanford Ermanno
-2
 Cecil Arcadio
+
+2
 Darby Teobaldo
 Dawson Wally
 Callan DeWayne
 Brandon Balfour
-3
 Zachary Laurence
 Thatcher Brannon
+
+3
 Joby Colton
 Chase Amyas
 Terrence Keith
-4
 Nic Wilburn
 Denzel Banks
 Jerod Harley
+
+4
 Blaine Keifer
 Troy Conway
-5
 Mikey Wellington
 Dexter Torin
 Brodie Forest
 Mick Osborne
+
+5
 Leo Pacey
-6
 Hugo Remington
 Michael Rylan
 Wynne Jennings
 Greg Brion
 Fred Porter
-7
+
+6
 Jack Hamilton
 Donovan Virgil
 Jackson Travers
 Reese Wendell
 Luke Walters
-8
 Baldwin Crofton
+
+7
 Jerome Cedars
 Dean Marley
 Kade Vinal
 Sam Thorburn
-9
 Lonny Frazier
 Beau Briggs
+
+8
 Remy Quin
 Eddy O'Claire
 Rickey Wilfrid
-10
 Santiago Auston
 Shane Robbin
 Vince Burton
+
+9
 Griffin Whitaker
 Wade Bradley
-11
 Christopher Fulke
 Tyler Irving
 Nate Quincey
 Zeph Lucius
+
+10
 Esmondo Doran
-12
 Brooks Dewitt
 Weston Sheperd
 Reggie Dillan
 Maverick Benton
 Kevin Lorne
-13
+
+11
 Max Malachi
 Bobby Rivers
 Grover Solomon
 Josiah Lynwood
 Paul Bronson
-
-14
 Lionel Conover
+
+12
 Gary Edmonds
 Leander Carroll
 Cullen Hartman
 Lorne Alston
-
-15
 Ledger Dawn
 Carlton Arnott
+
+13
 Drummond Ayers
 Finn Cleve
 Avery Hanley
-
-16
 Arlen Clanton
 Bay Bassett
 Baylen Chatham
+
+14
 Beckett Coolidge
 Ansel Buchanan
-
-17
 Creed Cross
 Leif Easton
 Levi Hagan
 Linden Crane
-Hunter Dunlap
 
-18
+15
+Hunter Dunlap
 Clyde Clifton
 Braxton Farley
 Alec Causey
 Colton Holt
 Curtis Granger
 
-19
+16
 Jordan Engel
 Caiden Bentley
 Bond Corbett
 Hayden Clark
 Harris Atwood
-
-20
 Gibson Dunham
+
+==========Relief Pitchers==========
+1
 Cade Baird
 Edison Hollis
 Colby Houser
 Dante Abernathy
-
-21
 Gerald Eustace
 Elmo Donnell
 Dell Honeycutt
+
+2
 Algie Bushnell
 Brad Hawkins
-
-22
 Kenji Barfield
 Luca Crowder
 Austin Dover
 Gentry Davidson
 Arden Blane
 
-23
+3
 Fletcher Gamble
 Clinton Carnes
 Jay Adkins
 Darius Harmon
 Hendrix Cain
-
-24
 Greer Carson
 Bentley Bruner
+
+4
 Alvin Buford
 Chandler Hardy
 Ivory Burk
-
-25
 Malone Hamblin
 Ashby Butcher
 Harvey Halsey
 Brice Fulton
-Arlin Cowan
 
-26
+5
+Arlin Cowan
 Jasper Danforth
 Hadley Benning
 Carl Forster
 Gene Hutchins
 Kyle Bliss
-
-27
 Jacob Dugger
+
+6
 Ian Holcomb
 Harold Harrington
 Brendan Benson
 Josue Chapel
-
-28
 Burl Burton
 Kimber Bronson
 Finley Blair
+
+7
 Lee Burns
 Bryson Gibbons
-
-29
 Lewis Dickens
 Craig Bristol
 Kirby Everly
 Clemens Burrell
 Lane Ewing
 
-30
+8
 Crew Cardwell
 Bram Avery
 Kirk Bartlett
 Cordell Finch
 Dutch France
-
-31
 Denver Ames
 August Cassidy
+
+9
 Luther Arno
 Brant Battle
 Kenrick Bray
-
-32
 Elvis Daley
 Briar Hayward
 Kraig Britton
 Ivan Harwick
-Gregory Boston
 
-33
+10
+Gregory Boston
 Jameson Chappell
 Dodge Frost
 Collin Chase
 Hank Hooper
 Alger Eldridge
-
-34
 Denny Coulter
+
+11
 Emerson Ferris
 Elton Aubrey
 Ambrose Greely
 Atlas Gentry
-
-35
 Barrett Cline
 Darrell Carr
 Kerwin Delaney
+
+12
 Archie Bowers
 Corey Clary
-
-36
 Josh Bergen
 Casper Eckert
 Ellis Dixon
 Aldo Gantt
 Jorge Franklin
 
-37
+13
 Carson Cartwright
 Enrique Gunn
 Linus Cayton
 Atticus Derrick
 Dorian Holloway
-
-38
 Bert Humphrey
 Cash Helton
+
+14
 Clive Crawford
 Castor Bender
 Eli Hatcher
-
-39
 Gavin Ford
 Emil Barber
 Dylan Daniels
 Abel Cotter
-Clayton Angell
 
-40
+15
+Clayton Angell
 Burgess Bloom
 Basil Carlisle
 Harwick Blake
 Devon Brook
 Brody Corey
-
-41
 Frank Gray
+
+16
 Carter Boyd
 Gage Ballard
 Artie Aldridge
 Cobb Bonner
-
-42
 Jett Adair
 Cohen Eads
 Duane Galloway
+
+==========Catchers==========
+1
 Desmond Balmer
 Boden Francis
 
-43
+2
 Brighton Beckett
 Elroy Burge
+
+3
 Art Belden
 Grant Brand
-Booker Hubbard
 
-44
+4
+Booker Hubbard
 Landon Booth
+
+5
 Leon Henson
 Harlan Elgin
+
+6
 Joey Dawes
 Hayes Foss
 
-45
+7
 Kurt Earle
 Kofi Grant
+
+8
 Camden Hobbs
 Jesse Clarkson
-Kent Garris
 
-46
+9
+Kent Garris
 Dallas Hartley
+
+10
 Dale Doss
 Bart Grimsley
+
+11
 Dustin Dougherty
 Gus Coleman
 
-47
+12
 Dillon Forrest
 Cameron Hulsey
+
+13
 Jonah Combs
 Dennis Argent
-Julius Casey
 
-48
+14
+Julius Casey
 Dave Chandler
+
+15
 Cary Grover
 Davis Broome
+
+16
 Barnaby Dillon
 Devlin Colby
 
-49
+==========First Basemen==========
+1
 Cole Copeland
 Dunstan Allard
+
+2
 Colin Farr
 Henry Drake
-Everett Dodge
 
-50
+3
+Everett Dodge
 Keon Dunbar
+
+4
 Kolton Denning
 Lucas Capps
+
+5
 Fabian Bain
 Cale Harden
 
-51
+6
 Alonso Flynn
 Elliot Hurst
+
+7
 Brennan Carpenter
 Barton Hampton
-Bryce Covington
 
-52
+8
+Bryce Covington
 Buddy Hall
+
+9
 Benjamin Bogart
 Callum Drummond
+
+10
 Lennox Hanson
 Baron Auger
 
-53
+11
 Ace Bates
 Lance Bascom
+
+12
 Arley Byrne
 Damon Clinton
-Duke Holbrook
 
-54
+13
+Duke Holbrook
 Jagger Gable
+
+14
 Aubrey Dawkins
 Cornelius Garland
+
+15
 Holland Brower
 Kingston Bell
 
-55
+16
 Benson Burgess
 Ezra Bussey
+
+==========Second Basemen==========
+1
 Eduardo Blanton
 Lloyd Carney
-Derek Hager
 
-56
+2
+Derek Hager
 Dezi Buckley
+
+3
 Elijah Ardmore
 Forrest Downing
+
+4
 Emmett Childress
 Glenn Barnes
 
-57
+5
 Felix Emerson
 Anton Foley
+
+6
 Burke Allred
 Alton Halstead
-Bronson Blaine
 
-58
+7
+Bronson Blaine
 Jalen Chilton
+
+8
 Edmond Bower
 Frederick Baker
+
+9
 Castle Felton
 Julian Greer
 
-59
+10
 Dakota Abbott
 Elias Browning
+
+11
 Dempsey Glover
 Dean Archer
-Dewey Ingram
 
-60
+12
+Dewey Ingram
 Bo Canton
+
+13
 Chance Devlin
 Logan Allenby
+
+14
 Darian Altman
 Kobe Barton
 
-61
+15
 Dane Darby
 Blaise Finney
+
+16
 Marcus Cotton
 Campbell Garner
-Dudley Forbes
 
-62
+==========Shortstop==========
+1
+Dudley Forbes
 Hudson Bryant
+
+2
 Jensen Fairfax
 Kelsey Gibson
+
+3
 Felipe Eddy
 Clark Huffman
 
-63
+4
 Kenton Dillard
 Easton Armour
+
+5
 George Belmont
 Amos Heath
-Bruno Croft
 
-64
+6
+Bruno Croft
 Enoch Clare
+
+7
 Fuller Adams
 Floyd Flint
+
+8
 Johan Foster
 Eddie Brewer
 
-65
+9
 Clay Barlow
 Conway Elkins
+
+10
 Lars Estes
 Dixon Benn
-Layne Bradford
 
-66
+11
+Layne Bradford
 Brady Henley
+
+12
 Charlie Glenn
 Braden Borland
+
+13
 Ives Berger
 Lorenzo Broderick
 
-67
+14
 Liam Frasier
 Blake Camden
+
+15
 Edgar Holmes
 Cody Hewitt
-Evan Belton
 
-68
+16
+Evan Belton
 Cord Colton
+
+==========Third Basemen==========
+1
 Foster Calloway
 Homer Goode
+
+2
 Byron Conner
 Jabari Freeman
 
-69
+3
 Edmund Dobbs
 Drake Bynum
+
+4
 Azariah Goodwin
 Cassidy Brackett
-Glen Cochran
 
-70
+5
+Glen Cochran
 Bernard Acker
+
+6
 Ariel Claridge
 Hale Duffy
+
+7
 Ernest Faust
 Franklin Fairbanks
 
-71
+8
 Augie Carver
 Fox Brough
+
+9
 Duncan Bolden
 Darwin Crocker
-Francis Bedford
 
-72
+10
+Francis Bedford
 Jefferson Bishop
+
+11
 Barry Brant
 Flynn Holman
+
+12
 Arno Hester
 Boston Higgins
 
-73
+13
 Denis Gordon
 John Fowler
+
+14
 Geoffrey Cates
 Earl Chapin
-Cyrus Anders
 
-74
+15
+Cyrus Anders
 Cass Barr
+
+16
 Kody Dalton
 Arnold Butler
+
+==========Right Fielders==========
+1
 Gilbert Fallon
 Heath Garret
 
-75
+2
 Alden Horton
 Brock Garrison
+
+3
 Ashton Andover
 Douglas Atwater
-Jace Brisco
 
-76
+4
+Jace Brisco
 Gareth Conroy
+
+5
 Magnus Ambrose
 Harrison Barnett
+
+6
 Drew Hastings
 Holden Boyle
 
-77
+7
 Lamar Elroy
 Calvin Graham
+
+8
 Arron Griffin
 Cayden Arden
-Dalton Brennan
 
-78
+9
+Dalton Brennan
 Freddy Burnett
+
+10
 Cannon Halbert
 Brayden Deal
+
+11
 Garrett Drury
 Enzo Graydon
 
-79
+12
 Charles Brock
 Grayson Banner
+
+13
 Harper Davenport
 Conrad Brice
-Clint Alvarado
 
-80
+14
+Clint Alvarado
 Howard Elmore
+
+15
 Alf Fenton
 Jonas Fife
+
+16
 Declan Cannon
 Devin Dyer
 
-81
+==========Center Fielders==========
+1
 Bryan Emmett
 Cedar Grady
+
+2
 Bowen Collings
 Amari Denton
-Dex Conrad
 
-82
+3
+Dex Conrad
 Bret Bullard
+
+4
 Horace Bond
 Benicio Dorsey
+
+5
 Kris Engle
 Jericho Camp
 
-83
+6
 Innis Branch
 Axel Cornell
+
+7
 Ash Faulkner
 Houston Hilton
-Dominic Halloran
 
-84
+8
+Dominic Halloran
 Leland Iverson
+
+9
 Merritt Jasper
 Odell Kingsley
+
+10
 Paxon Langford
 Rhett Moseley
 
-85
+11
 Chester Folsom
+Orion Vail
 
+12
+Magnus Keaton
+Silas Fairchild
 
-==========Relief Pitchers==========
+13
+Corbin Maddox
+Everett Stiles
 
+14
+Thaddeus Monroe
+Quentin Radcliffe
 
+15
+Rowan Kingsley
+Felix Langston
 
-==========Catchers==========
-
-
-
-==========First Basemen==========
-
-
-
-==========Second Basemen==========
-
-
-
-==========Shortstop==========
-
-
-
-==========Third Basemen==========
-
-
-
-==========Right Fielders==========
-
-
-
-==========Center Fielders==========
-
-
+16
+Malcolm Huxley
+Jasper Whitman
 
 ==========Left Fielders==========
+1
+Gideon Calder
+Tobias Winslow
+
+2
+Caspian Merrick
+Holden Prescott
+
+3
+Declan Forsythe
+Barrett Langford
+
+4
+Emory Sinclair
+Finnegan Ashby
+
+5
+Remington Vale
+Sullivan Drake
+
+6
+Lachlan Royce
+Callum Hastings
+
+7
+Atticus Fenwick
+Sterling Vance
+
+8
+Elias Montgomery
+Desmond Carver
+
+9
+Keegan Hartley
+Alaric Thornton
+
+10
+Nolan Prescott
+Cedric Blaine
+
+11
+Thayer Lennox
+Ronan Whitaker
+
+12
+Everett Calder
+Orson Hadley
+
+13
+Dashiell Mercer
+Stellan Avery
+
+14
+Finlay Ramsey
+Corwin Thatcher
+
+15
+Quentin Elwood
+Alistair Rowe
+
+16
+Beckett Lennard
+Emmett Darrow
