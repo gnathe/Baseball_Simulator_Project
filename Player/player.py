@@ -35,11 +35,13 @@ class Player(ABC):
 
     def __str__(self):
         """Returns a string implementation of a player object"""
-        if team:
-            return f"{self.name} wears number {self.number} and plays for the {self.team}, and has a salary of {self.salary}."
+        if self.team:
+            return f"{self.name} wears number {self.number} and plays for the {self.team}, and has a salary of ${self.salary:.2f}."
 
-        return f"{self.name} wears number {self.number}, is a free agent, and has a requested salary of {self.salary}."
+        return f"{self.name} wears number {self.number}, is a free agent, and has a requested salary of ${self.salary:.2f}."
 
     @abstractmethod
     def get_stats(self):
         pass
+
+
