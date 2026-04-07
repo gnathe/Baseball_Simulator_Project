@@ -1,11 +1,11 @@
 from player import Player
 
-class PositionPlayer:
+class PositionPlayer(Player):
 
-    def __init__(self, name, number, salary, team, speed, contact, power, throwing):
+    def __init__(self, name, number, salary, team, speed, contact, power, throwing, fielding):
         """
-        Insantiates a PositionPlayer object, with parameters from the Player super class,
-        plus: speed, contact, power, and throwing
+        Instantiates a PositionPlayer object, with parameters from the Player super class,
+        plus: speed, contact, power, throwing, and fielding
 
         Parameters:
             name: (String) the name of the player
@@ -16,12 +16,14 @@ class PositionPlayer:
             contact: (int) the player's contact skill number
             power: (int) the player's power skill number
             throwing: (int) the player's throwing skill number
+            fielding: (int) the player's fielding skill number
         """
         super().__init__(name, number, salary, team)
         self.speed = speed
         self.contact = contact
         self.power = power
         self.throwing = throwing
+        self.fielding = fielding
 
     def get_speed(self):
         """Returns the speed skill number of a player as an integer"""
@@ -38,6 +40,10 @@ class PositionPlayer:
     def get_throwing(self):
         """Returns the throwing skill number of a player as an integer"""
         return self.throwing
+    
+    def get_fielding(self):
+        """Returns the fielding skill number of a player as an integer"""
+        return self.fielding
 
     def get_stats(self):
         """Not yet implemented"""
