@@ -4,7 +4,9 @@ import unittest
 from team import Team
 
 class TestTeam(unittest.TestCase):
-    pass
+    def test_team_str(self):
+        "Testing the team string method"
+        
 
 
 if __name__ == '__main__':
