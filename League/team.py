@@ -31,12 +31,20 @@ class Team():
             f"=========={self.name}==========",
             f"Manager: {self.manager}",
             f"Coaches: {self.hitting_coach}, {self.pitching_coach}",
-            f"Salary Cap: {self.current_salary}/{self.salary_cap}",
+            f"Salary Cap: ${self.current_salary}/{self.salary_cap}",
             f"Record: {self.wins}-{self.losses}",
-            "\n==========Players=========="
+            "==========Players=========="
             ]
         for i in range(len(self.player_list)):
             lines.append(f"{i+1}. {self.player_list[i]}")
             
         return "\n".join(lines)
         
+    
+def main():
+    
+    team = Team("The Sandhampton Sabercats", ["Joe", "Bill", "Bob"], 500, 450, "Dave", "Robert", "William", 10, 7)
+    
+    print(team)
+    
+main()
