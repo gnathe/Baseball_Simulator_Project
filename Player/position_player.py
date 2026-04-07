@@ -29,7 +29,7 @@ class PositionPlayer:
 
     def get_contact(self):
         """Returns the contact skill number of a player as an integer"""
-        return get_contact
+        return self.get_contact
 
     def get_power(self):
         """Returns the power skil number of a player as an integer"""
