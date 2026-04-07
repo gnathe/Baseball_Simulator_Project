@@ -17,5 +17,9 @@ class ReliefPitcher(Pitcher):
             throwing: (int) the player's throwing skill number
         """        
         super().__init__(name, number, salary, team, velocity, control, fielding, stamina)
+        self.position = "Relief Pitcher"
+
+        def __str__(self):
+            return f"{self.name} #{self.number}"
 
     
