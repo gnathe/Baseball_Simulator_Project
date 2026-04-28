@@ -24,6 +24,16 @@ class Team():
         self.manager = manager
         self.wins = wins
         self.losses = losses
+        self.starting_pitchers = []
+        self.relief_pitchers = []
+        self.catchers = []
+        self.first_basemen = []
+        self.second_basemen = []
+        self.shortstop = []
+        self.third_basemen = []
+        self.right_fielders = []
+        self.center_fielders = []
+        self.left_fielders = []
         
     
     def __str__(self):
