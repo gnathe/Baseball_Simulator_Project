@@ -1,6 +1,6 @@
 class Team():
     
-    def __init__(self, name, player_list, salary_cap, current_salary, wins, losses):
+    def __init__(self, name):
         
         '''
         Instantiates a Team object with the following parameters:
@@ -16,14 +16,14 @@ class Team():
         '''
         
         self.name = name
-        self.player_list = player_list
-        self.salary_cap = salary_cap
-        self.current_salary = current_salary
+        self.player_dict = {}
+        self.salary_cap = 0
+        self.current_salary = 0
         #self.hitting_coach = hitting_coach
         #self.pitching_coach = pitching_coach
         #self.manager = manager
-        self.wins = wins
-        self.losses = losses
+        self.wins = 0
+        self.losses = 0
         self.starting_pitchers = []
         self.relief_pitchers = []
         self.catchers = []
