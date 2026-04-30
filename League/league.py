@@ -24,17 +24,18 @@ class League:
                 line = line.strip()
                 
                 if line == team_name:
-                    self.teams[team_name] = Team(line)
-                    self.teams[team_name]["Starting Pitchers"] = []
-                    self.teams[team_name]["Relief Pitchers"] = []
-                    self.teams[team_name]["Catchers"] = []
-                    self.teams[team_name]["1st Basemen"] = []
-                    self.teams[team_name]["2nd Basemen"] = []
-                    self.teams[team_name]["Shortstops"] = []
-                    self.teams[team_name]["3rd Basemen"] = []
-                    self.teams[team_name]["Center Fielders"] = []
-                    self.teams[team_name]["Left Fielders"] = []
-                    self.teams[team_name]["Right Fielders"] = []
+                    self.teams[team_name] = {
+                        "Starting Pitchers": [],
+                        "Relief Pitchers": [],
+                        "Catchers": [],
+                        "1st Basemen": [], 
+                        "2nd Basemen": [],
+                        "Shortstop": [],
+                        "3rd Basemen": [],
+                        "Center Fielders": [],
+                        "Left Fielders": [],
+                        "Right Fielders": []
+                    }
 
                 if found:
                     while line != "":
@@ -60,8 +61,10 @@ class League:
                         elif "RF" in parts:
                             self.teams[team_name]["Right Fielders"].append(RightFielder(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
 
+    def new_function:
+        pass
 
-                
+
 
                 
                 
