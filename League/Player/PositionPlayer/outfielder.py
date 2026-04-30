@@ -1,4 +1,4 @@
-from position_player import PositionPlayer
+from Player.position_player import PositionPlayer
 
 class Outfielder(PositionPlayer):
 

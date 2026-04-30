@@ -1,4 +1,4 @@
-from pitcher import Pitcher
+from Player.pitcher import Pitcher
 
 class StartingPitcher(Pitcher):
     

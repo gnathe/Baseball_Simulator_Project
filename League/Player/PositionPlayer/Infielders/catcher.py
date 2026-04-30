@@ -1,4 +1,4 @@
-from position_player import PositionPlayer
+from Player.PositionPlayer.infielder import Infielder
 
 class Catcher(Infielder):
 
@@ -17,4 +17,5 @@ class Catcher(Infielder):
             throwing: (int) the player's throwing skill number
             fielding: (int) the player's fielding skill number
         """
+
         super().__init__(name, number, salary, team, speed, contact, power, throwing)

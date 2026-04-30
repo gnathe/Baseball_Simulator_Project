@@ -1,4 +1,4 @@
-from infielder import Infielder
+from Player.PositionPlayer.infielder import Infielder
 
 class Shortstop(Infielder):
     
