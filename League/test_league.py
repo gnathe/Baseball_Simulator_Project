@@ -8,8 +8,8 @@ class TestLeague(unittest.TestCase):
     def test_load_team(self):
 
         league = League()
-        
-        league.load_team("League/modified_players.csv", "The Valen Island Villains")
+
+        league.load_team("modified_players.csv", "The Valen Island Villains")
         print(league.teams)
         print(len(league.teams["The Valen Island Villains"]["Starting Pitchers"]))
         print(len(league.teams["The Valen Island Villains"]["Relief Pitchers"]))
