@@ -43,5 +43,3 @@ class Pitcher(Player):
         """Not yet implemented"""
         pass
 
-pitcher = Pitcher("Rhett Moseley", 5, 3000000.00, "The Mets", 5, 5, 5, 5)
-print(pitcher)
