@@ -55,7 +55,7 @@ class League:
                         elif "3B" in parts:
                             self.teams[team_name]["3rd Basemen"].append(ThirdBaseman(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
                         elif "CF" in parts:
-                            self.teams[team_name]["Center Fielders"].append(Centerfielder(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
+                            self.teams[team_name]["Center Fielders"].append(CenterFielder(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
                         elif "LF" in parts:
                             self.teams[team_name]["Left Fielders"].append(LeftFielder(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
                         elif "RF" in parts:
