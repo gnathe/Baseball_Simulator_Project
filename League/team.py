@@ -37,6 +37,10 @@ class Team():
         self.current_salary = 0
         self.wins = 0
         self.losses = 0
+
+    def get_team_rating(self):
+        ratings = 0
+        
         
     def __str__(self):
         lines = [

@@ -2,7 +2,7 @@ from Player.PositionPlayer.infielder import Infielder
 
 class FirstBaseman(Infielder):
     
-    def __init__(self, name, team, number, salary, speed, contact, power, throwing):
+    def __init__(self, name, team, number, salary, speed, contact, power, fielding):
         """
         Instantiates a FirstBaseman object, with parameters from the Infielder super class,
 

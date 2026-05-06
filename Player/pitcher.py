@@ -2,7 +2,7 @@ from Player.player import Player
 
 class Pitcher(Player):
     
-    def __init__(self, name, team, number, salary, velocity, control, fielding, stamina):
+    def __init__(self, name, team, number, salary, velocity, control, stamina, fielding):
         """
         Instantiates a Pitcher object, with parameters from the Player super class,
         plus: velocity, control, fielding, stamina
@@ -20,8 +20,8 @@ class Pitcher(Player):
         super().__init__(name, number, salary, team)
         self.velocity = velocity
         self.control = control
-        self.fielding = fielding
         self.stamina = stamina
+        self.fielding = fielding
     
     def get_velocity(self):
         """Returns the velocity skill number of a player as an integer"""

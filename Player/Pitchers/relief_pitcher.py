@@ -2,7 +2,7 @@ from Player.pitcher import Pitcher
 
 class ReliefPitcher(Pitcher):
     
-    def __init__(self, name, team, number, salary, velocity, control, fielding, stamina):
+    def __init__(self, name, team, number, salary, velocity, control, stamina, fielding):
         """
         Instantiates a ReliefPitcher object, with parameters from the Pitcher super class
 

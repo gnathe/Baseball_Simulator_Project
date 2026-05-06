@@ -2,7 +2,7 @@ from Player.PositionPlayer.infielder import Infielder
 
 class Catcher(Infielder):
 
-    def __init__(self, name, team, number, salary, speed, contact, power, throwing):
+    def __init__(self, name, team, number, salary, speed, contact, power, fielding):
         """
         Instantiates a Catcher object, with parameters from the Infielder super class,
 
