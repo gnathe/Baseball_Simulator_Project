@@ -13,18 +13,18 @@ class TestLeague(unittest.TestCase):
         league.load_team("Data/modified_players.csv", "The Valen Island Villains")
         team = league.teams["The Valen Island Villains"]
 
-        print(team.name)
+        self.assertEqual("The Valen Island Villains", team.name)
 
-        print(len(team.players["Starting Pitchers"]))
-        print(len(team.players["Relief Pitchers"]))
-        print(len(team.players["Catchers"]))
-        print(len(team.players["1st Basemen"]))
-        print(len(team.players["2nd Basemen"]))
-        print(len(team.players["3rd Basemen"]))
-        print(len(team.players["Shortstops"]))
-        print(len(team.players["Center Fielders"]))
-        print(len(team.players["Right Fielders"]))
-        print(len(team.players["Left Fielders"]))
+        self.assertEqual(6, len(team.players["Starting Pitchers"]))
+        self.assertEqual(7, len(team.players["Relief Pitchers"]))
+        self.assertEqual(2, len(team.players["Catchers"]))
+        self.assertEqual(2, len(team.players["1st Basemen"]))
+        self.assertEqual(2, len(team.players["2nd Basemen"]))
+        self.assertEqual(2, len(team.players["3rd Basemen"]))
+        self.assertEqual(2, len(team.players["Shortstops"]))
+        self.assertEqual(2, len(team.players["Center Fielders"]))
+        self.assertEqual(2, len(team.players["Right Fielders"]))
+        self.assertEqual(2, len(team.players["Left Fielders"]))
 
 if __name__ == '__main__':
     # Run tests
