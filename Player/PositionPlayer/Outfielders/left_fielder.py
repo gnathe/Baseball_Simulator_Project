@@ -21,3 +21,4 @@ class LeftFielder(Outfielder):
         """
         
         super().__init__(name, team, number, salary, speed, contact, power, fielding)
+        self.position = "Left Fielder"

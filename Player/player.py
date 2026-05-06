@@ -35,10 +35,7 @@ class Player(ABC):
 
     def __str__(self):
         """Returns a string implementation of a player object"""
-        if self.team:
-            return f"{self.name} wears number {self.number} and plays for the {self.team}, and has a salary of ${self.salary:.2f}."
-
-        return f"{self.name} wears number {self.number}, is a free agent, and has a requested salary of ${self.salary:.2f}."
+        return f"{self.name}\nPosition: {self.position}\nNumber: {self.number}\nSalary: {self.salary}\nOverall Rating: {self.get_rating()}"
 
     @abstractmethod
     def get_rating(self):

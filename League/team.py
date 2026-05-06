@@ -47,17 +47,25 @@ class Team():
 
         return rating / 29
         
-    def __str__(self):
-        lines = [
-            f"=========={self.name}==========",
-            f"Manager: {self.manager}",
-            f"Coaches: {self.hitting_coach}, {self.pitching_coach}",
-            f"Salary Cap: ${self.current_salary}/{self.salary_cap}",
-            f"Record: {self.wins}-{self.losses}",
-            "==========Players=========="
-            ]
-        for i in range(len(self.player_list)):
-            lines.append(f"{i+1}. {self.player_list[i]}")
-            
-        return "\n".join(lines)
+    def add_player(self, position, player):
+        if position in self.players:
+            self.players[position].append(player)
+            return True
+        return False
+
+    def find_player(self, player_name):
+        for position in self.players:
+            for player in self.players[position]:
+                if player.name == player_name:
+                    return player, position
+        return None, None
+
+    def remove_player(self, player_name):
+        player, position = self.find_player(player_name)
+
+        if player is None:
+            return None
+
+        self.players[position].remove(player)
+        return player
         

@@ -28,6 +28,11 @@ class TestLeague(unittest.TestCase):
 
         print(team.players["Starting Pitchers"][0].team)
 
+        league.load_team("Data/modified_players.csv", "The Shadow Creek Shamrocks")
+
+        league.simulate_season()
+        league.print_standings()
+
 if __name__ == '__main__':
     # Run tests
     unittest.main()

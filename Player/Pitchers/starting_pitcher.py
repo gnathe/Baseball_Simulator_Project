@@ -16,4 +16,5 @@ class StartingPitcher(Pitcher):
             power: (int) the player's power skill number
             throwing: (int) the player's throwing skill number
         """
-        super().__init__(name, team, number, salary, velocity, control, stamina, fielding)       
+        super().__init__(name, team, number, salary, velocity, control, stamina, fielding)    
+        self.position = "Starting Pitcher"   

@@ -18,3 +18,4 @@ class SecondBaseman(Infielder):
             fielding: (int) the player's fielding skill number
         """
         super().__init__(name, team, number, salary, speed, contact, power, fielding)
+        self.position = "Second Baseman"
