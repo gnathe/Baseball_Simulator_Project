@@ -1,7 +1,7 @@
 # Testing the Right Fielder Class!
 
 import unittest
-from right_fielder import RightFielder
+from Player.PositionPlayer.Outfielders.right_fielder import RightFielder
 
 class TestRightFielder(unittest.TestCase):
     pass

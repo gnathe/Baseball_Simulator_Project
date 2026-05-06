@@ -1,7 +1,7 @@
 # Testing the Shortstop Class!
 
 import unittest
-from shortstop import Shortstop
+from Player.PositionPlayer.Infielders.shortstop import Shortstop
 
 class TestShortstop(unittest.TestCase):
     pass

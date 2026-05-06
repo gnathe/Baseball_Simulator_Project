@@ -9,7 +9,7 @@ class TestLeague(unittest.TestCase):
 
         league = League()
 
-        league.load_team("modified_players.csv", "The Valen Island Villains")
+        league.load_team("Data/modified_players.csv", "The Valen Island Villains")
         print(league.teams)
         print(len(league.teams["The Valen Island Villains"]["Starting Pitchers"]))
         print(len(league.teams["The Valen Island Villains"]["Relief Pitchers"]))

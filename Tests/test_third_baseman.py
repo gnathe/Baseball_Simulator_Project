@@ -1,7 +1,7 @@
 # Testing the ThirdBaseman Class!
 
 import unittest
-from third_baseman import ThirdBaseman
+from Player.PositionPlayer.Infielders.third_baseman import ThirdBaseman
 
 class TestThirdBaseman(unittest.TestCase):
     pass

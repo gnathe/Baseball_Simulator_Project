@@ -1,7 +1,7 @@
 # Testing the Hitting Coach Class!
 
 import unittest
-from hitting_coach import HittingCoach
+from Coach.hitting_coach import HittingCoach
 
 class TestHittingCoach(unittest.TestCase):
     pass

@@ -1,4 +1,4 @@
-from coach import Coach
+from Coach.coach import Coach
 
 class HittingCoach:
 
