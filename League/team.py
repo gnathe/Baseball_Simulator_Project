@@ -39,8 +39,13 @@ class Team():
         self.losses = 0
 
     def get_team_rating(self):
-        ratings = 0
-        
+        """Return team rating of all the players divided by the total roster count of 29"""
+        rating = 0
+        for position in self.players:
+            for player in self.players[position]:
+                rating += player.get_rating()
+
+        return rating / 29
         
     def __str__(self):
         lines = [
