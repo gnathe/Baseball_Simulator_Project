@@ -18,10 +18,10 @@ class Pitcher(Player):
             stamina: (int) the player's stamina skill number
         """
         super().__init__(name, team, number, salary)
-        self.velocity = velocity
-        self.control = control
-        self.stamina = stamina
-        self.fielding = fielding
+        self.velocity = int(velocity)
+        self.control = int(control)
+        self.stamina = int(stamina)
+        self.fielding = int(fielding)
     
     def get_velocity(self):
         """Returns the velocity skill number of a player as an integer"""
@@ -41,5 +41,5 @@ class Pitcher(Player):
 
     def get_rating(self):
         """Returns the total rating of a pitcher by adding all their skills divided by four"""
-        return (self.velocity, self.control, self.stamina, self.fielding) / 4
+        return (self.velocity + self.control + self.stamina + self.fielding) / 4
 

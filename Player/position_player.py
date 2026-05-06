@@ -19,10 +19,10 @@ class PositionPlayer(Player):
             fielding: (int) the player's fielding skill number
         """
         super().__init__(name, team, number, salary)
-        self.speed = speed
-        self.contact = contact
-        self.power = power
-        self.fielding = fielding
+        self.speed = int(speed)
+        self.contact = int(contact)
+        self.power = int(power)
+        self.fielding = int(fielding)
 
     def get_speed(self):
         """Returns the speed skill number of a player as an integer"""

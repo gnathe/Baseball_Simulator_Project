@@ -125,7 +125,6 @@ class League:
                     continue
 
                 if found and line == "":
-                    print(parts)
                     break
 
                 if found:
