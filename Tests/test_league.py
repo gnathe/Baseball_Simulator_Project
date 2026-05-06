@@ -2,6 +2,7 @@
 
 import unittest
 from League.league import League
+from League.team import Team
 
 class TestLeague(unittest.TestCase):
     
@@ -10,17 +11,20 @@ class TestLeague(unittest.TestCase):
         league = League()
 
         league.load_team("Data/modified_players.csv", "The Valen Island Villains")
-        print(league.teams)
-        print(len(league.teams["The Valen Island Villains"]["Starting Pitchers"]))
-        print(len(league.teams["The Valen Island Villains"]["Relief Pitchers"]))
-        print(len(league.teams["The Valen Island Villains"]["Catchers"]))
-        print(len(league.teams["The Valen Island Villains"]["1st Basemen"]))
-        print(len(league.teams["The Valen Island Villains"]["2nd Basemen"]))
-        print(len(league.teams["The Valen Island Villains"]["3rd Basemen"]))
-        print(len(league.teams["The Valen Island Villains"]["Shortstops"]))
-        print(len(league.teams["The Valen Island Villains"]["Center Fielders"]))
-        print(len(league.teams["The Valen Island Villains"]["Right Fielders"]))
-        print(len(league.teams["The Valen Island Villains"]["Left Fielders"]))
+        team = league.teams["The Valen Island Villains"]
+
+        print(team.name)
+
+        print(len(team.players["Starting Pitchers"]))
+        print(len(team.players["Relief Pitchers"]))
+        print(len(team.players["Catchers"]))
+        print(len(team.players["1st Basemen"]))
+        print(len(team.players["2nd Basemen"]))
+        print(len(team.players["3rd Basemen"]))
+        print(len(team.players["Shortstops"]))
+        print(len(team.players["Center Fielders"]))
+        print(len(team.players["Right Fielders"]))
+        print(len(team.players["Left Fielders"]))
 
 if __name__ == '__main__':
     # Run tests

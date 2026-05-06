@@ -16,26 +16,28 @@ class Team():
         '''
         
         self.name = name
-        self.player_dict = {}
-        self.salary_cap = 0
-        self.current_salary = 0
         #self.hitting_coach = hitting_coach
         #self.pitching_coach = pitching_coach
         #self.manager = manager
+        
+        self.players = {
+            "Starting Pitchers": [],
+            "Relief Pitchers": [],
+            "Catchers": [],
+            "1st Basemen": [], 
+            "2nd Basemen": [],
+            "Shortstops": [],
+            "3rd Basemen": [],
+            "Center Fielders": [],
+            "Left Fielders": [],
+            "Right Fielders": []
+        }
+
+        self.salary_cap = 0
+        self.current_salary = 0
         self.wins = 0
         self.losses = 0
-        self.starting_pitchers = []
-        self.relief_pitchers = []
-        self.catchers = []
-        self.first_basemen = []
-        self.second_basemen = []
-        self.shortstop = []
-        self.third_basemen = []
-        self.right_fielders = []
-        self.center_fielders = []
-        self.left_fielders = []
         
-    
     def __str__(self):
         lines = [
             f"=========={self.name}==========",
@@ -50,11 +52,3 @@ class Team():
             
         return "\n".join(lines)
         
-    
-def main():
-    
-    team = Team("The Sandhampton Sabercats", ["Joe", "Bill", "Bob"], 500, 450, "Dave", "Robert", "William", 10, 7)
-    
-    print(team)
-    
-main()

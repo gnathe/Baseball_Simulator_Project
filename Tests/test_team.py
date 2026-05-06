@@ -1,7 +1,7 @@
 # Testing the Team Class!
 
 import unittest
-from team import Team
+from League.team import Team
 
 class TestTeam(unittest.TestCase):
     def test_team_str(self):

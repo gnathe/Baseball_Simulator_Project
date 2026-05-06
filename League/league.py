@@ -8,6 +8,7 @@ from Player.PositionPlayer.Infielders.third_baseman import ThirdBaseman
 from Player.PositionPlayer.Outfielders.center_fielder import CenterFielder
 from Player.PositionPlayer.Outfielders.left_fielder import LeftFielder
 from Player.PositionPlayer.Outfielders.right_fielder import RightFielder
+from League.team import Team
 
 class League:
 
@@ -25,18 +26,7 @@ class League:
                 
                 if line == team_name:
                     found = True
-                    self.teams[team_name] = {
-                        "Starting Pitchers": [],
-                        "Relief Pitchers": [],
-                        "Catchers": [],
-                        "1st Basemen": [], 
-                        "2nd Basemen": [],
-                        "Shortstops": [],
-                        "3rd Basemen": [],
-                        "Center Fielders": [],
-                        "Left Fielders": [],
-                        "Right Fielders": []
-                    }
+                    self.teams[team_name] = Team(team_name)
                     continue
 
                 if found and line == "":
@@ -47,26 +37,26 @@ class League:
                     parts = line.split(",")
                     print("hi")
                     if "SP" in parts:
-                        self.teams[team_name]["Starting Pitchers"].append(StartingPitcher(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
+                        self.teams[team_name].players["Starting Pitchers"].append(StartingPitcher(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
                         print("SP")
                     elif "RP" in parts:
-                        self.teams[team_name]["Relief Pitchers"].append(ReliefPitcher(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
+                        self.teams[team_name].players["Relief Pitchers"].append(ReliefPitcher(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
                     elif "C" in parts:
-                        self.teams[team_name]["Catchers"].append(Catcher(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
+                        self.teams[team_name].players["Catchers"].append(Catcher(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
                     elif "1B" in parts:
-                        self.teams[team_name]["1st Basemen"].append(FirstBaseman(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
+                        self.teams[team_name].players["1st Basemen"].append(FirstBaseman(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
                     elif "2B" in parts:
-                        self.teams[team_name]["2nd Basemen"].append(SecondBaseman(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
+                        self.teams[team_name].players["2nd Basemen"].append(SecondBaseman(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
                     elif "SS" in parts:
-                        self.teams[team_name]["Shortstops"].append(Shortstop(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
+                        self.teams[team_name].players["Shortstops"].append(Shortstop(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
                     elif "3B" in parts:
-                        self.teams[team_name]["3rd Basemen"].append(ThirdBaseman(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
+                        self.teams[team_name].players["3rd Basemen"].append(ThirdBaseman(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
                     elif "CF" in parts:
-                        self.teams[team_name]["Center Fielders"].append(CenterFielder(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
+                        self.teams[team_name].players["Center Fielders"].append(CenterFielder(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
                     elif "LF" in parts:
-                        self.teams[team_name]["Left Fielders"].append(LeftFielder(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
+                        self.teams[team_name].players["Left Fielders"].append(LeftFielder(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
                     elif "RF" in parts:
-                        self.teams[team_name]["Right Fielders"].append(RightFielder(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
+                        self.teams[team_name].players["Right Fielders"].append(RightFielder(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
 
     def new_function():
         pass
