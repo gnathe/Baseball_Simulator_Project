@@ -35,7 +35,6 @@ class League:
 
                 if found:
                     parts = line.split(",")
-                    print("hi")
                     if "SP" in parts:
                         self.teams[team_name].players["Starting Pitchers"].append(StartingPitcher(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
                         print("SP")
