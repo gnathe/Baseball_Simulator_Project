@@ -39,7 +39,7 @@ class Pitcher(Player):
         """Returns the stamina skill number of a player as an integer"""
         return self.stamina
 
-    def get_stats(self):
-        """Not yet implemented"""
-        pass
+    def get_rating(self):
+        """Returns the total rating of a pitcher by adding all their skills divided by four"""
+        return (self.velocity, self.control, self.stamina, self.fielding) / 4
 

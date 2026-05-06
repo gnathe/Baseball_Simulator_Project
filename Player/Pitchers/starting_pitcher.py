@@ -2,7 +2,7 @@ from Player.pitcher import Pitcher
 
 class StartingPitcher(Pitcher):
     
-    def __init__(self, name, team, number, salary, velocity, control, fielding, stamina):
+    def __init__(self, name, team, number, salary, velocity, control, stamina, fielding):
         """
         Instantiates a StartingPitcher object, with parameters from the Pitcher super class
 
@@ -16,4 +16,4 @@ class StartingPitcher(Pitcher):
             power: (int) the player's power skill number
             throwing: (int) the player's throwing skill number
         """
-        super().__init__(name, number, salary, team, velocity, control, fielding, stamina)       
+        super().__init__(name, number, salary, team, velocity, control, stamina, fielding)       

@@ -17,4 +17,4 @@ class Shortstop(Infielder):
             throwing: (int) the player's throwing skill number
             fielding: (int) the player's fielding skill number
         """
-        super().__init__(name, number, salary, team, speed, contact, power, throwing)
+        super().__init__(name, number, salary, team, speed, contact, power, fielding)

@@ -16,7 +16,7 @@ class ReliefPitcher(Pitcher):
             power: (int) the player's power skill number
             throwing: (int) the player's throwing skill number
         """        
-        super().__init__(name, number, salary, team, velocity, control, fielding, stamina)
+        super().__init__(name, number, salary, team, velocity, control, stamina, fielding)
         self.position = "Relief Pitcher"
 
         def __str__(self):

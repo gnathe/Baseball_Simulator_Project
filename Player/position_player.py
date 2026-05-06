@@ -22,8 +22,7 @@ class PositionPlayer(Player):
         self.speed = speed
         self.contact = contact
         self.power = power
-        self.throwing = throwing
-        #self.fielding = fielding
+        self.fielding = fielding
 
     def get_speed(self):
         """Returns the speed skill number of a player as an integer"""
@@ -45,9 +44,9 @@ class PositionPlayer(Player):
         """Returns the fielding skill number of a player as an integer"""
         return self.fielding
 
-    def get_stats(self):
-        """Not yet implemented"""
-        pass
+    def get_rating(self):
+        """Returns the total rating of a pitcher by adding all their skills divided by four"""
+        return (self.speed, self.contact, self.power, self.fielding) / 4
 
 
     
