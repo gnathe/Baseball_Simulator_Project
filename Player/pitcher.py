@@ -17,7 +17,7 @@ class Pitcher(Player):
             fielding: (int) the player's fielding skill number
             stamina: (int) the player's stamina skill number
         """
-        super().__init__(name, number, salary, team)
+        super().__init__(name, team, number, salary)
         self.velocity = velocity
         self.control = control
         self.stamina = stamina

@@ -20,4 +20,4 @@ class Outfielder(PositionPlayer):
             fielding: (int) the player's fielding skill number
         """
         
-        super().__init__(name, number, salary, team, speed, contact, power, fielding)
+        super().__init__(name, team, number, salary, speed, contact, power, fielding)

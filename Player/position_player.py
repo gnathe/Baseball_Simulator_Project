@@ -18,7 +18,7 @@ class PositionPlayer(Player):
             throwing: (int) the player's throwing skill number
             fielding: (int) the player's fielding skill number
         """
-        super().__init__(name, number, salary, team)
+        super().__init__(name, team, number, salary)
         self.speed = speed
         self.contact = contact
         self.power = power

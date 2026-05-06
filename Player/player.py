@@ -13,10 +13,10 @@ class Player(ABC):
             team: (String) the name of the player's team, or "Free Agent" if team is None
         """
         self.name = name
-        print(number)
-        self.salary = float(salary)
         self.team = team if team else "Free Agent"
-
+        self.number = int(number[1:])
+        self.salary = float(salary[1:])
+        
     def get_name(self):
         """Returns the name of the player as a String"""
         return self.name
