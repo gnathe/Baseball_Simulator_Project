@@ -37,7 +37,9 @@ class Team():
         self.losses = 0
 
     def get_team_rating(self):
-        """Return team rating of all the players divided by the total roster count of 29"""
+        """
+        Return team rating of all the players divided by the total roster count of 29
+        """
         rating = 0
         for position in self.players:
             for player in self.players[position]:
@@ -46,12 +48,33 @@ class Team():
         return rating / 29
         
     def add_player(self, position, player):
+        """
+        Given a position and a player object, will add a player to that teams roster, if
+        the position is in the players dictionary of the team as to prevent a key error. 
+
+        Parameters:
+            position: (str) the position of the player
+            player: (Player) a player object 
+
+        Returns:
+            True if a player was successfully added, otherwise returns False
+        """
         if position in self.players:
             self.players[position].append(player)
             return True
         return False
 
     def find_player(self, player_name):
+        """
+        Given a player name, will return the player and position of that player
+        if it exists in self.players (a dictionary). 
+
+        Parameters:
+            player_name: (str) the name of the player
+
+        Returns:
+            the player and the position if it is found, otherwise None, None 
+        """
         for position in self.players:
             for player in self.players[position]:
                 if player.name == player_name:
@@ -59,6 +82,16 @@ class Team():
         return None, None
 
     def remove_player(self, player_name):
+        """
+        Removes a player of a team if that team exists.
+
+        Parameters:
+            player_name: (str) a name of a player
+
+        Returns:
+            player: the player removed
+            None: if player is None (the player was not found)
+        """
         player, position = self.find_player(player_name)
 
         if player is None:
@@ -68,5 +101,9 @@ class Team():
         return player
     
     def __str__(self):
+        """
+        The string representation of a team, printing out the name and their overall rating
+        using a formatted string
+        """
         return f"{self.name} | Overall rating: {self.get_team_rating():.2f}"
         

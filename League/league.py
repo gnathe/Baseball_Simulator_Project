@@ -15,10 +15,21 @@ import random
 class League:
 
     def __init__(self):
+        """
+        Instantiates an instance of the League class with an empty dictionary
+        """
         #self.teams = {[{}]}
         self.teams = {}
 
     def simulate_game(self, team1_name, team2_name):
+        """
+        Simulates a game with two teams by using random to get a score and prints 
+        out the score for each team, followed by the winner
+
+        Parameters:
+            team1_name: (str) a name of a team
+            team2_name: (str) a name of a team
+        """
         team1 = self.teams[team1_name]
         team2 = self.teams[team2_name]
 
@@ -43,6 +54,12 @@ class League:
         print(f"Winner: {winner.name}")
     
     def simulate_season(self):
+        """
+        Uses the simulate_game() method so as to have every team play 
+        every other team once. This will print out the results of 
+        every game, followed by the winner and then print a new line
+        to clearly seperate each game. 
+        """
         team_names = list(self.teams.keys())
 
         for i in range(len(team_names)):
@@ -51,6 +68,11 @@ class League:
                 print()
     
     def print_standings(self):
+        """
+        This prints the current standings of each team, followed by their 
+        ranking within all the teams. Using a lambda, the teams are sorted
+        from most amount of wins to least amount. 
+        """
         teams = list(self.teams.values())
 
         teams.sort(key=lambda team: team.wins, reverse=True) #lambda function
@@ -62,6 +84,14 @@ class League:
             rank += 1
     
     def print_roster(self, team_name):
+        """
+        This method takes in a team name and prints out every player 
+        within that team. It organizes each position when printing 
+        to help with clarity when reading the roster. 
+
+        Parameters:
+            team_name: (str) a name of a team
+        """
         if team_name not in self.teams:
             print("Team not found.")
             return
@@ -76,6 +106,17 @@ class League:
                 print(player)
 
     def drop_player(self, team_name, player_name):
+        """
+        Given a team, and a player this method removes a player from that team. If 
+        a player or team is not found, then nothing is changed
+
+        Parameters:
+            team_name: (str) a name of a team
+            player_name: (str) a name of a player
+
+        Returns:
+            Returns with no argument if a team or player is not found, otherwise nothing is returned
+        """
         if team_name not in self.teams:
             print("Team not found.")
             return
@@ -88,6 +129,19 @@ class League:
             print(f"{player.name} was dropped from {team_name}.")
 
     def trade_players(self, team1_name, player1_name, team2_name, player2_name):
+        """
+        This method trades a player to another team, receiving a player in return given 
+        the team name and player name, and the team nam and player name of another team.
+
+        Parameters:
+            team1_name: (str) a name of a team
+            player1_name: (str) a name of a player on team1_name
+            team2_name: (st) a name of a team
+            player2_name: (str) a name of a player on team2_name
+
+        Returns:
+            Returns with no argument if a team/player isn't found, otherwise nothing is returned
+        """
         if team1_name not in self.teams or team2_name not in self.teams:
             print("One or both teams were not found.")
             return
@@ -113,7 +167,15 @@ class League:
         print(f"{team2.name} received {player1.name}")
 
     def load_team(self, filename, team_name):
+        """
+        Loads a team from a .csv file given the file name, and team name and 
+        makes it into a Team object, filling up the dictionary in Team holding
+        all the players
 
+        Parameters:
+            filename: (str) the name of the .csv file
+            team_name: (str) the name of the team desired to be loaded
+        """
         found = False
         with open(filename, "r") as f:
             for line in f:
