@@ -1,7 +1,7 @@
 # Testing the Catcher Class!
 
 import unittest
-from catcher import Catcher
+from Player.PositionPlayer.Infielders.catcher import Catcher
 
 class TestCatcher(unittest.TestCase):
     pass

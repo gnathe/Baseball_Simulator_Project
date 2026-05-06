@@ -36,10 +36,6 @@ class PositionPlayer(Player):
         """Returns the power skil number of a player as an integer"""
         return self.power
 
-    def get_throwing(self):
-        """Returns the throwing skill number of a player as an integer"""
-        return self.throwing
-    
     def get_fielding(self):
         """Returns the fielding skill number of a player as an integer"""
         return self.fielding

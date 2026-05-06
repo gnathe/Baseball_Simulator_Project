@@ -1,4 +1,5 @@
 from League.league import League
+import argparse
 
 def main():
     league = League()
@@ -100,6 +101,9 @@ def main():
 
         else:
             print("Invalid option.")
+
+    parser = argparse.ArgumentParser("Welcome to the Baseball Simular")
+    args = parser.parse_args()
 
 if __name__ == "__main__":
     main()
