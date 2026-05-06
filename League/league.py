@@ -11,6 +11,7 @@ from Player.PositionPlayer.Outfielders.right_fielder import RightFielder
 from League.team import Team
 import random
 
+#Controller/Manager class
 class League:
 
     def __init__(self):
