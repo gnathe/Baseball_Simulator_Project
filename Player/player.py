@@ -2,7 +2,7 @@ from abc import ABC, abstractmethod
 
 class Player(ABC):
     
-    def __init__(self, team, name, number, salary):
+    def __init__(self, name, team, number, salary):
         """
         Instantiates a Player object with a name, number, salary, and team
 
@@ -13,7 +13,7 @@ class Player(ABC):
             team: (String) the name of the player's team, or "Free Agent" if team is None
         """
         self.name = name
-        self.number = int(number)
+        print(number)
         self.salary = float(salary)
         self.team = team if team else "Free Agent"
 
@@ -41,7 +41,7 @@ class Player(ABC):
         return f"{self.name} wears number {self.number}, is a free agent, and has a requested salary of ${self.salary:.2f}."
 
     @abstractmethod
-    def get_stats(self):
+    def get_rating(self):
         """Not implemented yet"""
         pass
 

@@ -26,6 +26,8 @@ class TestLeague(unittest.TestCase):
         self.assertEqual(2, len(team.players["Right Fielders"]))
         self.assertEqual(2, len(team.players["Left Fielders"]))
 
+        print(team.players["Starting Pitchers"][0].salary)
+
 if __name__ == '__main__':
     # Run tests
     unittest.main()

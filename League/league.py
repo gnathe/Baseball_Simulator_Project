@@ -16,6 +16,9 @@ class League:
         #self.teams = {[{}]}
         self.teams = {}
 
+    def simulate_game(self, team1, team2):
+        pass
+
     def load_team(self, filename, team_name):
 
         found = False

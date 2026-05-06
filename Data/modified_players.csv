@@ -1,496 +1,496 @@
 position, name, team, number, salary, velocity/speed, control/contact, fielding/power, stamina/throwing
 The Sandhampton Sabercats
-SP, Elis Generoso, Sandhampton Sabercats, #11, $820,000, 86, 81, 83, 74
-SP, Andrey Marco, Sandhampton Sabercats, #18, $910,000, 93, 88, 90, 89
-SP, Kimball Millard, Sandhampton Sabercats, #27, $640,000, 72, 68, 70, 60
-SP, Patrick Randell, Sandhampton Sabercats, #34, $750,000, 79, 75, 77, 69
-SP, Stanford Ermanno, Sandhampton Sabercats, #45, $925,000, 95, 90, 92, 88
-SP, Cecil Arcadio, Sandhampton Sabercats, #52, $700,000, 76, 72, 74, 66
-RP, Cade Baird, Sandhampton Sabercats, #56, $660,000, 75, 72, 65, 68
-RP, Edison Hollis, Sandhampton Sabercats, #60, $800,000, 90, 82, 74, 76
-RP, Colby Houser, Sandhampton Sabercats, #63, $600,000, 68, 66, 63, 60
-RP, Dante Abernathy, Sandhampton Sabercats, #67, $850,000, 95, 84, 78, 82
-RP, Gerald Eustace, Sandhampton Sabercats, #71, $710,000, 78, 75, 71, 70
-RP, Elmo Donnell, Sandhampton Sabercats, #74, $620,000, 70, 69, 64, 63
-RP, Dell Honeycutt, Sandhampton Sabercats, #79, $770,000, 88, 80, 72, 75
-C, Desmond Balmer, Sandhampton Sabercats, #7, $760,000, 60, 78, 74, 84
-C, Boden Francis, Sandhampton Sabercats, #9, $660,000, 55, 70, 68, 72
-1B, Cole Copeland, Sandhampton Sabercats, #12, $920,000, 52, 88, 96, 86
-1B, Dunstan Allard, Sandhampton Sabercats, #14, $740,000, 48, 75, 82, 79
-2B, Eduardo Blanton, Sandhampton Sabercats, #20, $780,000, 85, 82, 68, 78
-2B, Lloyd Carney, Sandhampton Sabercats, #22, $680,000, 78, 74, 62, 70
-SS, Dudley Forbes, Sandhampton Sabercats, #3, $910,000, 92, 88, 77, 91
-SS, Hudson Bryant, Sandhampton Sabercats, #6, $745,000, 83, 78, 70, 76
-3B, Foster Calloway, Sandhampton Sabercats, #25, $800,000, 72, 80, 88, 81
-3B, Homer Goode, Sandhampton Sabercats, #28, $670,000, 65, 72, 75, 69
-RF, Gilbert Fallon, Sandhampton Sabercats, #30, $780,000, 86, 81, 77, 73
-RF, Heath Garret, Sandhampton Sabercats, #33, $690,000, 79, 74, 72, 70
-CF, Bryan Emmett, Sandhampton Sabercats, #2, $910,000, 96, 85, 80, 91
-CF, Cedar Grady, Sandhampton Sabercats, #4, $700,000, 90, 72, 66, 62
-LF, Gideon Calder, Sandhampton Sabercats, #15, $770,000, 86, 81, 78, 74
-LF, Tobias Winslow, Sandhampton Sabercats, #19, $630,000, 74, 68, 65, 58
+SP, Elis Generoso, Sandhampton Sabercats, #11, $820000, 86, 81, 83, 74
+SP, Andrey Marco, Sandhampton Sabercats, #18, $910000, 93, 88, 90, 89
+SP, Kimball Millard, Sandhampton Sabercats, #27, $640000, 72, 68, 70, 60
+SP, Patrick Randell, Sandhampton Sabercats, #34, $750000, 79, 75, 77, 69
+SP, Stanford Ermanno, Sandhampton Sabercats, #45, $925000, 95, 90, 92, 88
+SP, Cecil Arcadio, Sandhampton Sabercats, #52, $700000, 76, 72, 74, 66
+RP, Cade Baird, Sandhampton Sabercats, #56, $660000, 75, 72, 65, 68
+RP, Edison Hollis, Sandhampton Sabercats, #60, $800000, 90, 82, 74, 76
+RP, Colby Houser, Sandhampton Sabercats, #63, $600000, 68, 66, 63, 60
+RP, Dante Abernathy, Sandhampton Sabercats, #67, $850000, 95, 84, 78, 82
+RP, Gerald Eustace, Sandhampton Sabercats, #71, $710000, 78, 75, 71, 70
+RP, Elmo Donnell, Sandhampton Sabercats, #74, $620000, 70, 69, 64, 63
+RP, Dell Honeycutt, Sandhampton Sabercats, #79, $770000, 88, 80, 72, 75
+C, Desmond Balmer, Sandhampton Sabercats, #7, $760000, 60, 78, 74, 84
+C, Boden Francis, Sandhampton Sabercats, #9, $660000, 55, 70, 68, 72
+1B, Cole Copeland, Sandhampton Sabercats, #12, $920000, 52, 88, 96, 86
+1B, Dunstan Allard, Sandhampton Sabercats, #14, $740000, 48, 75, 82, 79
+2B, Eduardo Blanton, Sandhampton Sabercats, #20, $780000, 85, 82, 68, 78
+2B, Lloyd Carney, Sandhampton Sabercats, #22, $680000, 78, 74, 62, 70
+SS, Dudley Forbes, Sandhampton Sabercats, #3, $910000, 92, 88, 77, 91
+SS, Hudson Bryant, Sandhampton Sabercats, #6, $745000, 83, 78, 70, 76
+3B, Foster Calloway, Sandhampton Sabercats, #25, $800000, 72, 80, 88, 81
+3B, Homer Goode, Sandhampton Sabercats, #28, $670000, 65, 72, 75, 69
+RF, Gilbert Fallon, Sandhampton Sabercats, #30, $780000, 86, 81, 77, 73
+RF, Heath Garret, Sandhampton Sabercats, #33, $690000, 79, 74, 72, 70
+CF, Bryan Emmett, Sandhampton Sabercats, #2, $910000, 96, 85, 80, 91
+CF, Cedar Grady, Sandhampton Sabercats, #4, $700000, 90, 72, 66, 62
+LF, Gideon Calder, Sandhampton Sabercats, #15, $770000, 86, 81, 78, 74
+LF, Tobias Winslow, Sandhampton Sabercats, #19, $630000, 74, 68, 65, 58
 
 The Elham Elks
-SP, Darby Teobaldo, Elham Elks, #12, $770,000, 81, 78, 79, 70
-SP, Dawson Wally, Elham Elks, #18, $905,000, 92, 87, 90, 89
-SP, Callan DeWayne, Elham Elks, #24, $650,000, 74, 69, 72, 60
-SP, Brandon Balfour, Elham Elks, #31, $820,000, 85, 80, 82, 81
-SP, Zachary Laurence, Elham Elks, #37, $740,000, 78, 74, 76, 68
-SP, Thatcher Brannon, Elham Elks, #44, $930,000, 95, 91, 93, 90
-RP, Algie Bushnell, Elham Elks, #50, $670,000, 76, 72, 66, 68
-RP, Brad Hawkins, Elham Elks, #53, $780,000, 88, 80, 72, 74
-RP, Kenji Barfield, Elham Elks, #57, $850,000, 94, 83, 75, 84
-RP, Luca Crowder, Elham Elks, #61, $710,000, 80, 76, 70, 69
-RP, Austin Dover, Elham Elks, #64, $690,000, 77, 74, 68, 67
-RP, Gentry Davidson, Elham Elks, #68, $620,000, 70, 68, 65, 62
-RP, Arden Blane, Elham Elks, #72, $600,000, 68, 66, 63, 60
-C, Brighton Beckett, Elham Elks, #7, $780,000, 62, 79, 76, 85
-C, Elroy Burge, Elham Elks, #9, $670,000, 56, 71, 69, 74
-1B, Colin Farr, Elham Elks, #13, $900,000, 50, 85, 95, 88
-1B, Henry Drake, Elham Elks, #15, $750,000, 52, 76, 84, 78
-2B, Derek Hager, Elham Elks, #20, $790,000, 86, 83, 70, 77
-2B, Dezi Buckley, Elham Elks, #22, $700,000, 80, 75, 65, 72
-SS, Jensen Fairfax, Elham Elks, #2, $910,000, 92, 88, 76, 90
-SS, Kelsey Gibson, Elham Elks, #5, $760,000, 84, 79, 70, 75
-3B, Byron Conner, Elham Elks, #25, $820,000, 72, 81, 89, 83
-3B, Jabari Freeman, Elham Elks, #27, $690,000, 68, 73, 78, 70
-RF, Alden Horton, Elham Elks, #30, $780,000, 85, 80, 77, 73
-RF, Brock Garrison, Elham Elks, #33, $710,000, 80, 75, 73, 70
-CF, Bowen Collings, Elham Elks, #1, $905,000, 95, 84, 79, 91
-CF, Amari Denton, Elham Elks, #4, $720,000, 90, 74, 68, 69
-LF, Caspian Merrick, Elham Elks, #16, $790,000, 87, 82, 80, 74
-LF, Holden Prescott, Elham Elks, #19, $650,000, 75, 70, 68, 60
+SP, Darby Teobaldo, Elham Elks, #12, $770000, 81, 78, 79, 70
+SP, Dawson Wally, Elham Elks, #18, $905000, 92, 87, 90, 89
+SP, Callan DeWayne, Elham Elks, #24, $650000, 74, 69, 72, 60
+SP, Brandon Balfour, Elham Elks, #31, $820000, 85, 80, 82, 81
+SP, Zachary Laurence, Elham Elks, #37, $740000, 78, 74, 76, 68
+SP, Thatcher Brannon, Elham Elks, #44, $930000, 95, 91, 93, 90
+RP, Algie Bushnell, Elham Elks, #50, $670000, 76, 72, 66, 68
+RP, Brad Hawkins, Elham Elks, #53, $780000, 88, 80, 72, 74
+RP, Kenji Barfield, Elham Elks, #57, $850000, 94, 83, 75, 84
+RP, Luca Crowder, Elham Elks, #61, $710000, 80, 76, 70, 69
+RP, Austin Dover, Elham Elks, #64, $690000, 77, 74, 68, 67
+RP, Gentry Davidson, Elham Elks, #68, $620000, 70, 68, 65, 62
+RP, Arden Blane, Elham Elks, #72, $600000, 68, 66, 63, 60
+C, Brighton Beckett, Elham Elks, #7, $780000, 62, 79, 76, 85
+C, Elroy Burge, Elham Elks, #9, $670000, 56, 71, 69, 74
+1B, Colin Farr, Elham Elks, #13, $900000, 50, 85, 95, 88
+1B, Henry Drake, Elham Elks, #15, $750000, 52, 76, 84, 78
+2B, Derek Hager, Elham Elks, #20, $790000, 86, 83, 70, 77
+2B, Dezi Buckley, Elham Elks, #22, $700000, 80, 75, 65, 72
+SS, Jensen Fairfax, Elham Elks, #2, $910000, 92, 88, 76, 90
+SS, Kelsey Gibson, Elham Elks, #5, $760000, 84, 79, 70, 75
+3B, Byron Conner, Elham Elks, #25, $820000, 72, 81, 89, 83
+3B, Jabari Freeman, Elham Elks, #27, $690000, 68, 73, 78, 70
+RF, Alden Horton, Elham Elks, #30, $780000, 85, 80, 77, 73
+RF, Brock Garrison, Elham Elks, #33, $710000, 80, 75, 73, 70
+CF, Bowen Collings, Elham Elks, #1, $905000, 95, 84, 79, 91
+CF, Amari Denton, Elham Elks, #4, $720000, 90, 74, 68, 69
+LF, Caspian Merrick, Elham Elks, #16, $790000, 87, 82, 80, 74
+LF, Holden Prescott, Elham Elks, #19, $650000, 75, 70, 68, 60
 
 The Great Melford Mammoths
-SP, Joby Colton, Great Melford Mammoths, #10, $780,000, 82, 79, 80, 71
-SP, Chase Amyas, Great Melford Mammoths, #16, $910,000, 93, 88, 91, 88
-SP, Terrence Keith, Great Melford Mammoths, #22, $650,000, 74, 70, 72, 60
-SP, Nic Wilburn, Great Melford Mammoths, #29, $830,000, 86, 81, 83, 82
-SP, Denzel Banks, Great Melford Mammoths, #35, $745,000, 79, 75, 77, 67
-SP, Jerod Harley, Great Melford Mammoths, #41, $935,000, 96, 92, 94, 92
-RP, Fletcher Gamble, Great Melford Mammoths, #48, $680,000, 77, 73, 67, 69
-RP, Clinton Carnes, Great Melford Mammoths, #51, $790,000, 89, 81, 73, 75
-RP, Jay Adkins, Great Melford Mammoths, #55, $860,000, 95, 84, 76, 83
-RP, Darius Harmon, Great Melford Mammoths, #59, $720,000, 81, 77, 70, 70
-RP, Hendrix Cain, Great Melford Mammoths, #62, $700,000, 78, 75, 69, 68
-RP, Greer Carson, Great Melford Mammoths, #66, $630,000, 71, 69, 66, 63
-RP, Bentley Bruner, Great Melford Mammoths, #70, $610,000, 69, 67, 64, 61
-C, Art Belden, Great Melford Mammoths, #6, $770,000, 61, 78, 75, 84
-C, Grant Brand, Great Melford Mammoths, #8, $660,000, 55, 70, 69, 73
-1B, Everett Dodge, Great Melford Mammoths, #12, $905,000, 49, 84, 96, 88
-1B, Keon Dunbar, Great Melford Mammoths, #14, $760,000, 52, 77, 85, 80
-2B, Elijah Ardmore, Great Melford Mammoths, #18, $800,000, 87, 84, 71, 79
-2B, Forrest Downing, Great Melford Mammoths, #21, $705,000, 80, 76, 66, 72
-SS, Felipe Eddy, Great Melford Mammoths, #2, $920,000, 93, 89, 77, 91
-SS, Clark Huffman, Great Melford Mammoths, #5, $765,000, 85, 80, 71, 76
-3B, Edmund Dobbs, Great Melford Mammoths, #24, $830,000, 71, 82, 90, 84
-3B, Drake Bynum, Great Melford Mammoths, #27, $700,000, 67, 74, 80, 71
-RF, Ashton Andover, Great Melford Mammoths, #30, $790,000, 86, 81, 78, 74
-RF, Douglas Atwater, Great Melford Mammoths, #33, $720,000, 81, 76, 74, 71
-CF, Dex Conrad, Great Melford Mammoths, #1, $910,000, 96, 85, 80, 92
-CF, Bret Bullard, Great Melford Mammoths, #4, $725,000, 91, 75, 69, 70
-LF, Declan Forsythe, Great Melford Mammoths, #15, $800,000, 88, 83, 81, 75
-LF, Barrett Langford, Great Melford Mammoths, #19, $660,000, 76, 71, 69, 61
+SP, Joby Colton, Great Melford Mammoths, #10, $780000, 82, 79, 80, 71
+SP, Chase Amyas, Great Melford Mammoths, #16, $910000, 93, 88, 91, 88
+SP, Terrence Keith, Great Melford Mammoths, #22, $650000, 74, 70, 72, 60
+SP, Nic Wilburn, Great Melford Mammoths, #29, $830000, 86, 81, 83, 82
+SP, Denzel Banks, Great Melford Mammoths, #35, $745000, 79, 75, 77, 67
+SP, Jerod Harley, Great Melford Mammoths, #41, $935000, 96, 92, 94, 92
+RP, Fletcher Gamble, Great Melford Mammoths, #48, $680000, 77, 73, 67, 69
+RP, Clinton Carnes, Great Melford Mammoths, #51, $790000, 89, 81, 73, 75
+RP, Jay Adkins, Great Melford Mammoths, #55, $860000, 95, 84, 76, 83
+RP, Darius Harmon, Great Melford Mammoths, #59, $720000, 81, 77, 70, 70
+RP, Hendrix Cain, Great Melford Mammoths, #62, $700000, 78, 75, 69, 68
+RP, Greer Carson, Great Melford Mammoths, #66, $630000, 71, 69, 66, 63
+RP, Bentley Bruner, Great Melford Mammoths, #70, $610000, 69, 67, 64, 61
+C, Art Belden, Great Melford Mammoths, #6, $770000, 61, 78, 75, 84
+C, Grant Brand, Great Melford Mammoths, #8, $660000, 55, 70, 69, 73
+1B, Everett Dodge, Great Melford Mammoths, #12, $905000, 49, 84, 96, 88
+1B, Keon Dunbar, Great Melford Mammoths, #14, $760000, 52, 77, 85, 80
+2B, Elijah Ardmore, Great Melford Mammoths, #18, $800000, 87, 84, 71, 79
+2B, Forrest Downing, Great Melford Mammoths, #21, $705000, 80, 76, 66, 72
+SS, Felipe Eddy, Great Melford Mammoths, #2, $920000, 93, 89, 77, 91
+SS, Clark Huffman, Great Melford Mammoths, #5, $765000, 85, 80, 71, 76
+3B, Edmund Dobbs, Great Melford Mammoths, #24, $830000, 71, 82, 90, 84
+3B, Drake Bynum, Great Melford Mammoths, #27, $700000, 67, 74, 80, 71
+RF, Ashton Andover, Great Melford Mammoths, #30, $790000, 86, 81, 78, 74
+RF, Douglas Atwater, Great Melford Mammoths, #33, $720000, 81, 76, 74, 71
+CF, Dex Conrad, Great Melford Mammoths, #1, $910000, 96, 85, 80, 92
+CF, Bret Bullard, Great Melford Mammoths, #4, $725000, 91, 75, 69, 70
+LF, Declan Forsythe, Great Melford Mammoths, #15, $800000, 88, 83, 81, 75
+LF, Barrett Langford, Great Melford Mammoths, #19, $660000, 76, 71, 69, 61
 
 The Greencester Grizzlies
-SP, Blaine Keifer, Greencester Grizzlies, #11, $785,000, 83, 79, 81, 71
-SP, Troy Conway, Greencester Grizzlies, #17, $915,000, 93, 89, 92, 90
-SP, Mikey Wellington, Greencester Grizzlies, #23, $655,000, 75, 70, 73, 62
-SP, Dexter Torin, Greencester Grizzlies, #29, $835,000, 86, 82, 84, 82
-SP, Brodie Forest, Greencester Grizzlies, #36, $745,000, 79, 75, 77, 67
-SP, Mick Osborne, Greencester Grizzlies, #42, $940,000, 96, 92, 95, 93
-RP, Alvin Buford, Greencester Grizzlies, #48, $685,000, 77, 74, 67, 69
-RP, Chandler Hardy, Greencester Grizzlies, #52, $795,000, 89, 82, 73, 75
-RP, Ivory Burk, Greencester Grizzlies, #55, $865,000, 95, 85, 76, 83
-RP, Malone Hamblin, Greencester Grizzlies, #59, $725,000, 81, 78, 70, 70
-RP, Ashby Butcher, Greencester Grizzlies, #63, $705,000, 78, 76, 69, 68
-RP, Harvey Halsey, Greencester Grizzlies, #67, $635,000, 71, 70, 66, 63
-RP, Brice Fulton, Greencester Grizzlies, #71, $615,000, 69, 67, 64, 61
-C, Booker Hubbard, Greencester Grizzlies, #6, $775,000, 62, 79, 76, 85
-C, Landon Booth, Greencester Grizzlies, #8, $665,000, 55, 71, 69, 74
-1B, Kolton Denning, Greencester Grizzlies, #12, $910,000, 50, 85, 96, 89
-1B, Lucas Capps, Greencester Grizzlies, #14, $760,000, 52, 77, 85, 80
-2B, Emmett Childress, Greencester Grizzlies, #18, $805,000, 87, 84, 71, 80
-2B, Glenn Barnes, Greencester Grizzlies, #21, $710,000, 80, 76, 66, 72
-SS, Kenton Dillard, Greencester Grizzlies, #2, $925,000, 93, 89, 77, 92
-SS, Easton Armour, Greencester Grizzlies, #5, $770,000, 85, 80, 71, 76
-3B, Azariah Goodwin, Greencester Grizzlies, #24, $835,000, 72, 82, 90, 85
-3B, Cassidy Brackett, Greencester Grizzlies, #27, $705,000, 67, 74, 80, 71
-RF, Jace Brisco, Greencester Grizzlies, #30, $795,000, 86, 81, 78, 74
-RF, Gareth Conroy, Greencester Grizzlies, #33, $725,000, 81, 76, 74, 71
-CF, Horace Bond, Greencester Grizzlies, #1, $915,000, 96, 85, 80, 93
-CF, Benicio Dorsey, Greencester Grizzlies, #4, $730,000, 91, 75, 69, 70
-LF, Emory Sinclair, Greencester Grizzlies, #15, $805,000, 88, 83, 81, 75
-LF, Finnegan Ashby, Greencester Grizzlies, #19, $665,000, 76, 71, 69, 61
+SP, Blaine Keifer, Greencester Grizzlies, #11, $785000, 83, 79, 81, 71
+SP, Troy Conway, Greencester Grizzlies, #17, $915000, 93, 89, 92, 90
+SP, Mikey Wellington, Greencester Grizzlies, #23, $655000, 75, 70, 73, 62
+SP, Dexter Torin, Greencester Grizzlies, #29, $835000, 86, 82, 84, 82
+SP, Brodie Forest, Greencester Grizzlies, #36, $745000, 79, 75, 77, 67
+SP, Mick Osborne, Greencester Grizzlies, #42, $940000, 96, 92, 95, 93
+RP, Alvin Buford, Greencester Grizzlies, #48, $685000, 77, 74, 67, 69
+RP, Chandler Hardy, Greencester Grizzlies, #52, $795000, 89, 82, 73, 75
+RP, Ivory Burk, Greencester Grizzlies, #55, $865000, 95, 85, 76, 83
+RP, Malone Hamblin, Greencester Grizzlies, #59, $725000, 81, 78, 70, 70
+RP, Ashby Butcher, Greencester Grizzlies, #63, $705000, 78, 76, 69, 68
+RP, Harvey Halsey, Greencester Grizzlies, #67, $635000, 71, 70, 66, 63
+RP, Brice Fulton, Greencester Grizzlies, #71, $615000, 69, 67, 64, 61
+C, Booker Hubbard, Greencester Grizzlies, #6, $775000, 62, 79, 76, 85
+C, Landon Booth, Greencester Grizzlies, #8, $665000, 55, 71, 69, 74
+1B, Kolton Denning, Greencester Grizzlies, #12, $910000, 50, 85, 96, 89
+1B, Lucas Capps, Greencester Grizzlies, #14, $760000, 52, 77, 85, 80
+2B, Emmett Childress, Greencester Grizzlies, #18, $805000, 87, 84, 71, 80
+2B, Glenn Barnes, Greencester Grizzlies, #21, $710000, 80, 76, 66, 72
+SS, Kenton Dillard, Greencester Grizzlies, #2, $925000, 93, 89, 77, 92
+SS, Easton Armour, Greencester Grizzlies, #5, $770000, 85, 80, 71, 76
+3B, Azariah Goodwin, Greencester Grizzlies, #24, $835000, 72, 82, 90, 85
+3B, Cassidy Brackett, Greencester Grizzlies, #27, $705000, 67, 74, 80, 71
+RF, Jace Brisco, Greencester Grizzlies, #30, $795000, 86, 81, 78, 74
+RF, Gareth Conroy, Greencester Grizzlies, #33, $725000, 81, 76, 74, 71
+CF, Horace Bond, Greencester Grizzlies, #1, $915000, 96, 85, 80, 93
+CF, Benicio Dorsey, Greencester Grizzlies, #4, $730000, 91, 75, 69, 70
+LF, Emory Sinclair, Greencester Grizzlies, #15, $805000, 88, 83, 81, 75
+LF, Finnegan Ashby, Greencester Grizzlies, #19, $665000, 76, 71, 69, 61
 
 The Moonwood Monarchs
-SP, Leo Pacey, Moonwood Monarchs, #11, $780,000, 82, 79, 80, 71
-SP, Hugo Remington, Moonwood Monarchs, #17, $920,000, 94, 89, 92, 91
-SP, Michael Rylan, Moonwood Monarchs, #23, $655,000, 75, 70, 73, 62
-SP, Wynne Jennings, Moonwood Monarchs, #29, $835,000, 86, 82, 84, 82
-SP, Greg Brion, Moonwood Monarchs, #36, $745,000, 79, 75, 77, 67
-SP, Fred Porter, Moonwood Monarchs, #42, $935,000, 96, 91, 94, 93
-RP, Arlin Cowan, Moonwood Monarchs, #48, $685,000, 77, 74, 67, 69
-RP, Jasper Danforth, Moonwood Monarchs, #52, $800,000, 89, 83, 73, 75
-RP, Hadley Benning, Moonwood Monarchs, #55, $870,000, 96, 85, 76, 84
-RP, Carl Forster, Moonwood Monarchs, #59, $725,000, 81, 78, 70, 70
-RP, Gene Hutchins, Moonwood Monarchs, #63, $705,000, 78, 76, 69, 68
-RP, Kyle Bliss, Moonwood Monarchs, #67, $635,000, 71, 70, 66, 63
-RP, Jacob Dugger, Moonwood Monarchs, #71, $615,000, 69, 67, 64, 61
-C, Leon Henson, Moonwood Monarchs, #6, $780,000, 62, 79, 76, 85
-C, Harlan Elgin, Moonwood Monarchs, #8, $665,000, 55, 71, 69, 74
-1B, Fabian Bain, Moonwood Monarchs, #12, $915,000, 50, 86, 97, 89
-1B, Cale Harden, Moonwood Monarchs, #14, $760,000, 52, 77, 85, 80
-2B, Felix Emerson, Moonwood Monarchs, #18, $805,000, 87, 84, 71, 80
-2B, Anton Foley, Moonwood Monarchs, #21, $710,000, 80, 76, 66, 72
-SS, George Belmont, Moonwood Monarchs, #2, $925,000, 93, 89, 77, 92
-SS, Amos Heath, Moonwood Monarchs, #5, $770,000, 85, 80, 71, 76
-3B, Glen Cochran, Moonwood Monarchs, #24, $840,000, 72, 83, 91, 85
-3B, Bernard Acker, Moonwood Monarchs, #27, $705,000, 67, 74, 80, 71
-RF, Magnus Ambrose, Moonwood Monarchs, #30, $800,000, 86, 82, 79, 75
-RF, Harrison Barnett, Moonwood Monarchs, #33, $725,000, 81, 76, 74, 71
-CF, Kris Engle, Moonwood Monarchs, #1, $920,000, 97, 86, 81, 93
-CF, Jericho Camp, Moonwood Monarchs, #4, $730,000, 91, 75, 69, 70
-LF, Remington Vale, Moonwood Monarchs, #15, $810,000, 88, 84, 82, 76
-LF, Sullivan Drake, Moonwood Monarchs, #19, $665,000, 76, 71, 69, 61
+SP, Leo Pacey, Moonwood Monarchs, #11, $780000, 82, 79, 80, 71
+SP, Hugo Remington, Moonwood Monarchs, #17, $920000, 94, 89, 92, 91
+SP, Michael Rylan, Moonwood Monarchs, #23, $655000, 75, 70, 73, 62
+SP, Wynne Jennings, Moonwood Monarchs, #29, $835000, 86, 82, 84, 82
+SP, Greg Brion, Moonwood Monarchs, #36, $745000, 79, 75, 77, 67
+SP, Fred Porter, Moonwood Monarchs, #42, $935000, 96, 91, 94, 93
+RP, Arlin Cowan, Moonwood Monarchs, #48, $685000, 77, 74, 67, 69
+RP, Jasper Danforth, Moonwood Monarchs, #52, $800000, 89, 83, 73, 75
+RP, Hadley Benning, Moonwood Monarchs, #55, $870000, 96, 85, 76, 84
+RP, Carl Forster, Moonwood Monarchs, #59, $725000, 81, 78, 70, 70
+RP, Gene Hutchins, Moonwood Monarchs, #63, $705000, 78, 76, 69, 68
+RP, Kyle Bliss, Moonwood Monarchs, #67, $635000, 71, 70, 66, 63
+RP, Jacob Dugger, Moonwood Monarchs, #71, $615000, 69, 67, 64, 61
+C, Leon Henson, Moonwood Monarchs, #6, $780000, 62, 79, 76, 85
+C, Harlan Elgin, Moonwood Monarchs, #8, $665000, 55, 71, 69, 74
+1B, Fabian Bain, Moonwood Monarchs, #12, $915000, 50, 86, 97, 89
+1B, Cale Harden, Moonwood Monarchs, #14, $760000, 52, 77, 85, 80
+2B, Felix Emerson, Moonwood Monarchs, #18, $805000, 87, 84, 71, 80
+2B, Anton Foley, Moonwood Monarchs, #21, $710000, 80, 76, 66, 72
+SS, George Belmont, Moonwood Monarchs, #2, $925000, 93, 89, 77, 92
+SS, Amos Heath, Moonwood Monarchs, #5, $770000, 85, 80, 71, 76
+3B, Glen Cochran, Moonwood Monarchs, #24, $840000, 72, 83, 91, 85
+3B, Bernard Acker, Moonwood Monarchs, #27, $705000, 67, 74, 80, 71
+RF, Magnus Ambrose, Moonwood Monarchs, #30, $800000, 86, 82, 79, 75
+RF, Harrison Barnett, Moonwood Monarchs, #33, $725000, 81, 76, 74, 71
+CF, Kris Engle, Moonwood Monarchs, #1, $920000, 97, 86, 81, 93
+CF, Jericho Camp, Moonwood Monarchs, #4, $730000, 91, 75, 69, 70
+LF, Remington Vale, Moonwood Monarchs, #15, $810000, 88, 84, 82, 76
+LF, Sullivan Drake, Moonwood Monarchs, #19, $665000, 76, 71, 69, 61
 
 The Frostport Freeze
-SP, Jack Hamilton, Frostport Freeze, #11, $790,000, 83, 80, 81, 72
-SP, Donovan Virgil, Frostport Freeze, #17, $925,000, 94, 90, 93, 92
-SP, Jackson Travers, Frostport Freeze, #23, $660,000, 75, 71, 73, 63
-SP, Reese Wendell, Frostport Freeze, #29, $840,000, 87, 83, 85, 83
-SP, Luke Walters, Frostport Freeze, #36, $750,000, 79, 76, 78, 68
-SP, Baldwin Crofton, Frostport Freeze, #42, $940,000, 96, 92, 95, 93
-RP, Ian Holcomb, Frostport Freeze, #48, $690,000, 78, 75, 68, 70
-RP, Harold Harrington, Frostport Freeze, #52, $805,000, 90, 83, 74, 76
-RP, Brendan Benson, Frostport Freeze, #55, $875,000, 96, 86, 77, 84
-RP, Josue Chapel, Frostport Freeze, #59, $730,000, 82, 79, 71, 71
-RP, Burl Burton, Frostport Freeze, #63, $710,000, 79, 77, 70, 69
-RP, Kimber Bronson, Frostport Freeze, #67, $640,000, 72, 71, 67, 64
-RP, Finley Blair, Frostport Freeze, #71, $620,000, 70, 68, 65, 62
-C, Joey Dawes, Frostport Freeze, #6, $785,000, 62, 80, 77, 86
-C, Hayes Foss, Frostport Freeze, #8, $670,000, 55, 72, 70, 75
-1B, Alonso Flynn, Frostport Freeze, #12, $920,000, 50, 86, 97, 90
-1B, Elliot Hurst, Frostport Freeze, #14, $765,000, 52, 78, 86, 81
-2B, Burke Allred, Frostport Freeze, #18, $810,000, 88, 85, 72, 80
-2B, Alton Halstead, Frostport Freeze, #21, $715,000, 80, 77, 67, 73
-SS, Bruno Croft, Frostport Freeze, #2, $930,000, 94, 90, 78, 93
-SS, Enoch Clare, Frostport Freeze, #5, $775,000, 85, 81, 72, 77
-3B, Ariel Claridge, Frostport Freeze, #24, $845,000, 72, 83, 91, 86
-3B, Hale Duffy, Frostport Freeze, #27, $710,000, 67, 75, 81, 72
-RF, Drew Hastings, Frostport Freeze, #30, $805,000, 86, 82, 79, 75
-RF, Holden Boyle, Frostport Freeze, #33, $730,000, 81, 77, 75, 72
-CF, Innis Branch, Frostport Freeze, #1, $925,000, 97, 87, 82, 94
-CF, Axel Cornell, Frostport Freeze, #4, $735,000, 91, 76, 70, 71
-LF, Lachlan Royce, Frostport Freeze, #15, $815,000, 89, 84, 83, 77
-LF, Callum Hastings, Frostport Freeze, #19, $670,000, 76, 72, 70, 62
+SP, Jack Hamilton, Frostport Freeze, #11, $790000, 83, 80, 81, 72
+SP, Donovan Virgil, Frostport Freeze, #17, $925000, 94, 90, 93, 92
+SP, Jackson Travers, Frostport Freeze, #23, $660000, 75, 71, 73, 63
+SP, Reese Wendell, Frostport Freeze, #29, $840000, 87, 83, 85, 83
+SP, Luke Walters, Frostport Freeze, #36, $750000, 79, 76, 78, 68
+SP, Baldwin Crofton, Frostport Freeze, #42, $940000, 96, 92, 95, 93
+RP, Ian Holcomb, Frostport Freeze, #48, $690000, 78, 75, 68, 70
+RP, Harold Harrington, Frostport Freeze, #52, $805000, 90, 83, 74, 76
+RP, Brendan Benson, Frostport Freeze, #55, $875000, 96, 86, 77, 84
+RP, Josue Chapel, Frostport Freeze, #59, $730000, 82, 79, 71, 71
+RP, Burl Burton, Frostport Freeze, #63, $710000, 79, 77, 70, 69
+RP, Kimber Bronson, Frostport Freeze, #67, $640000, 72, 71, 67, 64
+RP, Finley Blair, Frostport Freeze, #71, $620000, 70, 68, 65, 62
+C, Joey Dawes, Frostport Freeze, #6, $785000, 62, 80, 77, 86
+C, Hayes Foss, Frostport Freeze, #8, $670000, 55, 72, 70, 75
+1B, Alonso Flynn, Frostport Freeze, #12, $920000, 50, 86, 97, 90
+1B, Elliot Hurst, Frostport Freeze, #14, $765000, 52, 78, 86, 81
+2B, Burke Allred, Frostport Freeze, #18, $810000, 88, 85, 72, 80
+2B, Alton Halstead, Frostport Freeze, #21, $715000, 80, 77, 67, 73
+SS, Bruno Croft, Frostport Freeze, #2, $930000, 94, 90, 78, 93
+SS, Enoch Clare, Frostport Freeze, #5, $775000, 85, 81, 72, 77
+3B, Ariel Claridge, Frostport Freeze, #24, $845000, 72, 83, 91, 86
+3B, Hale Duffy, Frostport Freeze, #27, $710000, 67, 75, 81, 72
+RF, Drew Hastings, Frostport Freeze, #30, $805000, 86, 82, 79, 75
+RF, Holden Boyle, Frostport Freeze, #33, $730000, 81, 77, 75, 72
+CF, Innis Branch, Frostport Freeze, #1, $925000, 97, 87, 82, 94
+CF, Axel Cornell, Frostport Freeze, #4, $735000, 91, 76, 70, 71
+LF, Lachlan Royce, Frostport Freeze, #15, $815000, 89, 84, 83, 77
+LF, Callum Hastings, Frostport Freeze, #19, $670000, 76, 72, 70, 62
 
 The Dodgefield Dukes
-SP, Jerome Cedars, Dodgefield Dukes, #11, $785,000, 83, 79, 81, 72
-SP, Dean Marley, Dodgefield Dukes, #17, $915,000, 94, 89, 92, 90
-SP, Kade Vinal, Dodgefield Dukes, #23, $655,000, 75, 70, 73, 62
-SP, Sam Thorburn, Dodgefield Dukes, #29, $835,000, 86, 82, 84, 82
-SP, Lonny Frazier, Dodgefield Dukes, #36, $745,000, 79, 75, 77, 67
-SP, Beau Briggs, Dodgefield Dukes, #42, $940,000, 96, 92, 95, 93
-RP, Lee Burns, Dodgefield Dukes, #48, $685,000, 77, 74, 67, 69
-RP, Bryson Gibbons, Dodgefield Dukes, #52, $800,000, 89, 83, 73, 75
-RP, Lewis Dickens, Dodgefield Dukes, #55, $870,000, 96, 85, 76, 84
-RP, Craig Bristol, Dodgefield Dukes, #59, $725,000, 81, 78, 70, 70
-RP, Kirby Everly, Dodgefield Dukes, #63, $705,000, 78, 76, 69, 68
-RP, Clemens Burrell, Dodgefield Dukes, #67, $635,000, 71, 70, 66, 63
-RP, Lane Ewing, Dodgefield Dukes, #71, $615,000, 69, 67, 64, 61
-C, Kurt Earle, Dodgefield Dukes, #6, $780,000, 62, 79, 76, 85
-C, Kofi Grant, Dodgefield Dukes, #8, $665,000, 55, 71, 69, 74
-1B, Brennan Carpenter, Dodgefield Dukes, #12, $915,000, 50, 86, 97, 89
-1B, Barton Hampton, Dodgefield Dukes, #14, $760,000, 52, 77, 85, 80
-2B, Bronson Blaine, Dodgefield Dukes, #18, $805,000, 87, 84, 71, 80
-2B, Jalen Chilton, Dodgefield Dukes, #21, $710,000, 80, 76, 66, 72
-SS, Fuller Adams, Dodgefield Dukes, #2, $925,000, 93, 89, 77, 92
-SS, Floyd Flint, Dodgefield Dukes, #5, $770,000, 85, 80, 71, 76
-3B, Ernest Faust, Dodgefield Dukes, #24, $840,000, 72, 83, 91, 85
-3B, Franklin Fairbanks, Dodgefield Dukes, #27, $705,000, 67, 74, 80, 71
-RF, Lamar Elroy, Dodgefield Dukes, #30, $800,000, 86, 82, 79, 75
-RF, Calvin Graham, Dodgefield Dukes, #33, $725,000, 81, 76, 74, 71
-CF, Ash Faulkner, Dodgefield Dukes, #1, $920,000, 97, 86, 81, 93
-CF, Houston Hilton, Dodgefield Dukes, #4, $730,000, 91, 75, 69, 70
-LF, Atticus Fenwick, Dodgefield Dukes, #15, $810,000, 88, 84, 82, 76
-LF, Sterling Vance, Dodgefield Dukes, #19, $665,000, 76, 71, 69, 61
+SP, Jerome Cedars, Dodgefield Dukes, #11, $785000, 83, 79, 81, 72
+SP, Dean Marley, Dodgefield Dukes, #17, $915000, 94, 89, 92, 90
+SP, Kade Vinal, Dodgefield Dukes, #23, $655000, 75, 70, 73, 62
+SP, Sam Thorburn, Dodgefield Dukes, #29, $835000, 86, 82, 84, 82
+SP, Lonny Frazier, Dodgefield Dukes, #36, $745000, 79, 75, 77, 67
+SP, Beau Briggs, Dodgefield Dukes, #42, $940000, 96, 92, 95, 93
+RP, Lee Burns, Dodgefield Dukes, #48, $685000, 77, 74, 67, 69
+RP, Bryson Gibbons, Dodgefield Dukes, #52, $800000, 89, 83, 73, 75
+RP, Lewis Dickens, Dodgefield Dukes, #55, $870000, 96, 85, 76, 84
+RP, Craig Bristol, Dodgefield Dukes, #59, $725000, 81, 78, 70, 70
+RP, Kirby Everly, Dodgefield Dukes, #63, $705000, 78, 76, 69, 68
+RP, Clemens Burrell, Dodgefield Dukes, #67, $635000, 71, 70, 66, 63
+RP, Lane Ewing, Dodgefield Dukes, #71, $615000, 69, 67, 64, 61
+C, Kurt Earle, Dodgefield Dukes, #6, $780000, 62, 79, 76, 85
+C, Kofi Grant, Dodgefield Dukes, #8, $665000, 55, 71, 69, 74
+1B, Brennan Carpenter, Dodgefield Dukes, #12, $915000, 50, 86, 97, 89
+1B, Barton Hampton, Dodgefield Dukes, #14, $760000, 52, 77, 85, 80
+2B, Bronson Blaine, Dodgefield Dukes, #18, $805000, 87, 84, 71, 80
+2B, Jalen Chilton, Dodgefield Dukes, #21, $710000, 80, 76, 66, 72
+SS, Fuller Adams, Dodgefield Dukes, #2, $925000, 93, 89, 77, 92
+SS, Floyd Flint, Dodgefield Dukes, #5, $770000, 85, 80, 71, 76
+3B, Ernest Faust, Dodgefield Dukes, #24, $840000, 72, 83, 91, 85
+3B, Franklin Fairbanks, Dodgefield Dukes, #27, $705000, 67, 74, 80, 71
+RF, Lamar Elroy, Dodgefield Dukes, #30, $800000, 86, 82, 79, 75
+RF, Calvin Graham, Dodgefield Dukes, #33, $725000, 81, 76, 74, 71
+CF, Ash Faulkner, Dodgefield Dukes, #1, $920000, 97, 86, 81, 93
+CF, Houston Hilton, Dodgefield Dukes, #4, $730000, 91, 75, 69, 70
+LF, Atticus Fenwick, Dodgefield Dukes, #15, $810000, 88, 84, 82, 76
+LF, Sterling Vance, Dodgefield Dukes, #19, $665000, 76, 71, 69, 61
 
 The Lake Valley Loons
-SP, Remy Quin, Lake Valley Loons, #10, $930,000, 95, 90, 92, 88
-SP, Eddy O'Claire, Lake Valley Loons, #16, $680,000, 76, 72, 74, 66
-SP, Rickey Wilfrid, Lake Valley Loons, #22, $860,000, 88, 84, 86, 78
-SP, Santiago Auston, Lake Valley Loons, #28, $650,000, 74, 70, 72, 60
-SP, Shane Robbin, Lake Valley Loons, #34, $905,000, 93, 88, 90, 85
-SP, Vince Burton, Lake Valley Loons, #40, $720,000, 78, 75, 76, 68
-RP, Crew Cardwell, Lake Valley Loons, #48, $870,000, 96, 84, 76, 83
-RP, Bram Avery, Lake Valley Loons, #52, $640,000, 72, 70, 65, 63
-RP, Kirk Bartlett, Lake Valley Loons, #55, $820,000, 90, 82, 74, 77
-RP, Cordell Finch, Lake Valley Loons, #59, $710,000, 80, 76, 70, 71
-RP, Dutch France, Lake Valley Loons, #63, $600,000, 68, 66, 62, 60
-RP, Denver Ames, Lake Valley Loons, #67, $775,000, 85, 79, 72, 74
-RP, August Cassidy, Lake Valley Loons, #71, $690,000, 78, 74, 68, 69
-C, Camden Hobbs, Lake Valley Loons, #6, $880,000, 65, 82, 80, 88
-C, Jesse Clarkson, Lake Valley Loons, #8, $660,000, 54, 70, 68, 74
-1B, Bryce Covington, Lake Valley Loons, #12, $915,000, 52, 88, 96, 86
-1B, Buddy Hall, Lake Valley Loons, #14, $700,000, 48, 75, 82, 78
-2B, Edmond Bower, Lake Valley Loons, #18, $760,000, 84, 80, 70, 75
-2B, Frederick Baker, Lake Valley Loons, #21, $690,000, 78, 74, 65, 70
-SS, Johan Foster, Lake Valley Loons, #2, $920,000, 94, 88, 78, 91
-SS, Eddie Brewer, Lake Valley Loons, #5, $740,000, 82, 78, 70, 74
-3B, Augie Carver, Lake Valley Loons, #24, $880,000, 74, 84, 92, 86
-3B, Fox Brough, Lake Valley Loons, #27, $680,000, 66, 72, 78, 70
-RF, Arron Griffin, Lake Valley Loons, #30, $820,000, 88, 83, 80, 76
-RF, Cayden Arden, Lake Valley Loons, #33, $700,000, 82, 77, 74, 71
-CF, Dominic Halloran, Lake Valley Loons, #1, $940,000, 97, 86, 82, 94
-CF, Leland Iverson, Lake Valley Loons, #4, $720,000, 90, 74, 68, 69
-LF, Elias Montgomery, Lake Valley Loons, #15, $850,000, 90, 85, 83, 78
-LF, Desmond Carver, Lake Valley Loons, #19, $660,000, 76, 71, 69, 62
+SP, Remy Quin, Lake Valley Loons, #10, $930000, 95, 90, 92, 88
+SP, Eddy O'Claire, Lake Valley Loons, #16, $680000, 76, 72, 74, 66
+SP, Rickey Wilfrid, Lake Valley Loons, #22, $860000, 88, 84, 86, 78
+SP, Santiago Auston, Lake Valley Loons, #28, $650000, 74, 70, 72, 60
+SP, Shane Robbin, Lake Valley Loons, #34, $905000, 93, 88, 90, 85
+SP, Vince Burton, Lake Valley Loons, #40, $720000, 78, 75, 76, 68
+RP, Crew Cardwell, Lake Valley Loons, #48, $870000, 96, 84, 76, 83
+RP, Bram Avery, Lake Valley Loons, #52, $640000, 72, 70, 65, 63
+RP, Kirk Bartlett, Lake Valley Loons, #55, $820000, 90, 82, 74, 77
+RP, Cordell Finch, Lake Valley Loons, #59, $710000, 80, 76, 70, 71
+RP, Dutch France, Lake Valley Loons, #63, $600000, 68, 66, 62, 60
+RP, Denver Ames, Lake Valley Loons, #67, $775000, 85, 79, 72, 74
+RP, August Cassidy, Lake Valley Loons, #71, $690000, 78, 74, 68, 69
+C, Camden Hobbs, Lake Valley Loons, #6, $880000, 65, 82, 80, 88
+C, Jesse Clarkson, Lake Valley Loons, #8, $660000, 54, 70, 68, 74
+1B, Bryce Covington, Lake Valley Loons, #12, $915000, 52, 88, 96, 86
+1B, Buddy Hall, Lake Valley Loons, #14, $700000, 48, 75, 82, 78
+2B, Edmond Bower, Lake Valley Loons, #18, $760000, 84, 80, 70, 75
+2B, Frederick Baker, Lake Valley Loons, #21, $690000, 78, 74, 65, 70
+SS, Johan Foster, Lake Valley Loons, #2, $920000, 94, 88, 78, 91
+SS, Eddie Brewer, Lake Valley Loons, #5, $740000, 82, 78, 70, 74
+3B, Augie Carver, Lake Valley Loons, #24, $880000, 74, 84, 92, 86
+3B, Fox Brough, Lake Valley Loons, #27, $680000, 66, 72, 78, 70
+RF, Arron Griffin, Lake Valley Loons, #30, $820000, 88, 83, 80, 76
+RF, Cayden Arden, Lake Valley Loons, #33, $700000, 82, 77, 74, 71
+CF, Dominic Halloran, Lake Valley Loons, #1, $940000, 97, 86, 82, 94
+CF, Leland Iverson, Lake Valley Loons, #4, $720000, 90, 74, 68, 69
+LF, Elias Montgomery, Lake Valley Loons, #15, $850000, 90, 85, 83, 78
+LF, Desmond Carver, Lake Valley Loons, #19, $660000, 76, 71, 69, 62
 
 The Bellby Bull Riders
-SP, Griffin Whitaker, Bellby Bull Riders, #11, $920,000, 94, 88, 90, 86
-SP, Wade Bradley, Bellby Bull Riders, #18, $700,000, 78, 74, 76, 66
-SP, Christopher Fulke, Bellby Bull Riders, #24, $860,000, 90, 85, 87, 80
-SP, Tyler Irving, Bellby Bull Riders, #30, $650,000, 74, 70, 72, 60
-SP, Nate Quincey, Bellby Bull Riders, #36, $905,000, 93, 88, 91, 85
-SP, Zeph Lucius, Bellby Bull Riders, #42, $680,000, 76, 72, 74, 68
-RP, Luther Arno, Bellby Bull Riders, #48, $880,000, 96, 84, 76, 82
-RP, Brant Battle, Bellby Bull Riders, #52, $720,000, 82, 78, 70, 71
-RP, Kenrick Bray, Bellby Bull Riders, #55, $650,000, 74, 72, 66, 65
-RP, Elvis Daley, Bellby Bull Riders, #59, $840,000, 92, 83, 75, 78
-RP, Briar Hayward, Bellby Bull Riders, #63, $710,000, 80, 76, 70, 69
-RP, Kraig Britton, Bellby Bull Riders, #67, $620,000, 70, 68, 64, 62
-RP, Ivan Harwick, Bellby Bull Riders, #71, $600,000, 68, 66, 63, 60
-C, Kent Garris, Bellby Bull Riders, #6, $780,000, 60, 78, 82, 84
-C, Dallas Hartley, Bellby Bull Riders, #8, $660,000, 54, 71, 70, 73
-1B, Benjamin Bogart, Bellby Bull Riders, #12, $940,000, 48, 86, 97, 88
-1B, Callum Drummond, Bellby Bull Riders, #14, $760,000, 52, 78, 86, 80
-2B, Castle Felton, Bellby Bull Riders, #18, $810,000, 86, 82, 72, 78
-2B, Julian Greer, Bellby Bull Riders, #21, $700,000, 80, 75, 66, 72
-SS, Clay Barlow, Bellby Bull Riders, #2, $920,000, 92, 88, 78, 90
-SS, Conway Elkins, Bellby Bull Riders, #5, $740,000, 84, 79, 71, 75
-3B, Duncan Bolden, Bellby Bull Riders, #24, $860,000, 74, 84, 93, 86
-3B, Darwin Crocker, Bellby Bull Riders, #27, $690,000, 68, 74, 80, 71
-RF, Dalton Brennan, Bellby Bull Riders, #30, $820,000, 88, 83, 81, 75
-RF, Freddy Burnett, Bellby Bull Riders, #33, $710,000, 82, 77, 74, 70
-CF, Merritt Jasper, Bellby Bull Riders, #1, $940,000, 97, 87, 82, 92
-CF, Odell Kingsley, Bellby Bull Riders, #4, $720,000, 90, 75, 69, 70
-LF, Keegan Hartley, Bellby Bull Riders, #15, $850,000, 90, 85, 84, 78
-LF, Alaric Thornton, Bellby Bull Riders, #19, $660,000, 76, 71, 69, 62
+SP, Griffin Whitaker, Bellby Bull Riders, #11, $920000, 94, 88, 90, 86
+SP, Wade Bradley, Bellby Bull Riders, #18, $700000, 78, 74, 76, 66
+SP, Christopher Fulke, Bellby Bull Riders, #24, $860000, 90, 85, 87, 80
+SP, Tyler Irving, Bellby Bull Riders, #30, $650000, 74, 70, 72, 60
+SP, Nate Quincey, Bellby Bull Riders, #36, $905000, 93, 88, 91, 85
+SP, Zeph Lucius, Bellby Bull Riders, #42, $680000, 76, 72, 74, 68
+RP, Luther Arno, Bellby Bull Riders, #48, $880000, 96, 84, 76, 82
+RP, Brant Battle, Bellby Bull Riders, #52, $720000, 82, 78, 70, 71
+RP, Kenrick Bray, Bellby Bull Riders, #55, $650000, 74, 72, 66, 65
+RP, Elvis Daley, Bellby Bull Riders, #59, $840000, 92, 83, 75, 78
+RP, Briar Hayward, Bellby Bull Riders, #63, $710000, 80, 76, 70, 69
+RP, Kraig Britton, Bellby Bull Riders, #67, $620000, 70, 68, 64, 62
+RP, Ivan Harwick, Bellby Bull Riders, #71, $600000, 68, 66, 63, 60
+C, Kent Garris, Bellby Bull Riders, #6, $780000, 60, 78, 82, 84
+C, Dallas Hartley, Bellby Bull Riders, #8, $660000, 54, 71, 70, 73
+1B, Benjamin Bogart, Bellby Bull Riders, #12, $940000, 48, 86, 97, 88
+1B, Callum Drummond, Bellby Bull Riders, #14, $760000, 52, 78, 86, 80
+2B, Castle Felton, Bellby Bull Riders, #18, $810000, 86, 82, 72, 78
+2B, Julian Greer, Bellby Bull Riders, #21, $700000, 80, 75, 66, 72
+SS, Clay Barlow, Bellby Bull Riders, #2, $920000, 92, 88, 78, 90
+SS, Conway Elkins, Bellby Bull Riders, #5, $740000, 84, 79, 71, 75
+3B, Duncan Bolden, Bellby Bull Riders, #24, $860000, 74, 84, 93, 86
+3B, Darwin Crocker, Bellby Bull Riders, #27, $690000, 68, 74, 80, 71
+RF, Dalton Brennan, Bellby Bull Riders, #30, $820000, 88, 83, 81, 75
+RF, Freddy Burnett, Bellby Bull Riders, #33, $710000, 82, 77, 74, 70
+CF, Merritt Jasper, Bellby Bull Riders, #1, $940000, 97, 87, 82, 92
+CF, Odell Kingsley, Bellby Bull Riders, #4, $720000, 90, 75, 69, 70
+LF, Keegan Hartley, Bellby Bull Riders, #15, $850000, 90, 85, 84, 78
+LF, Alaric Thornton, Bellby Bull Riders, #19, $660000, 76, 71, 69, 62
 
 The North Goldley Norsemen
-SP, Esmondo Doran, North Goldley Norsemen, #11, $920,000, 94, 88, 91, 86
-SP, Brooks Dewitt, North Goldley Norsemen, #18, $880,000, 90, 86, 88, 82
-SP, Weston Sheperd, North Goldley Norsemen, #24, $740,000, 80, 76, 78, 72
-SP, Reggie Dillan, North Goldley Norsemen, #30, $650,000, 74, 70, 72, 64
-SP, Maverick Benton, North Goldley Norsemen, #36, $905,000, 93, 89, 90, 84
-SP, Kevin Lorne, North Goldley Norsemen, #42, $700,000, 78, 74, 76, 70
-RP, Gregory Boston, North Goldley Norsemen, #48, $860,000, 95, 84, 76, 80
-RP, Jameson Chappell, North Goldley Norsemen, #52, $740,000, 82, 78, 70, 72
-RP, Dodge Frost, North Goldley Norsemen, #55, $900,000, 96, 86, 78, 84
-RP, Collin Chase, North Goldley Norsemen, #59, $710,000, 80, 76, 70, 70
-RP, Hank Hooper, North Goldley Norsemen, #63, $690,000, 78, 75, 68, 69
-RP, Alger Eldridge, North Goldley Norsemen, #67, $620,000, 70, 68, 65, 63
-RP, Denny Coulter, North Goldley Norsemen, #71, $600,000, 68, 66, 63, 60
-C, Dale Doss, North Goldley Norsemen, #6, $780,000, 60, 78, 74, 88
-C, Bart Grimsley, North Goldley Norsemen, #8, $660,000, 54, 70, 68, 76
-1B, Lennox Hanson, North Goldley Norsemen, #12, $850,000, 52, 82, 90, 84
-1B, Baron Auger, North Goldley Norsemen, #14, $700,000, 48, 76, 84, 80
-2B, Dakota Abbott, North Goldley Norsemen, #18, $790,000, 86, 82, 70, 80
-2B, Elias Browning, North Goldley Norsemen, #21, $700,000, 80, 76, 66, 74
-SS, Lars Estes, North Goldley Norsemen, #2, $920,000, 92, 88, 76, 93
-SS, Dixon Benn, North Goldley Norsemen, #5, $760,000, 84, 80, 70, 78
-3B, Francis Bedford, North Goldley Norsemen, #24, $840,000, 72, 82, 90, 86
-3B, Jefferson Bishop, North Goldley Norsemen, #27, $700,000, 68, 74, 80, 72
-RF, Cannon Halbert, North Goldley Norsemen, #30, $780,000, 84, 80, 78, 76
-RF, Brayden Deal, North Goldley Norsemen, #33, $710,000, 80, 76, 74, 72
-CF, Paxon Langford, North Goldley Norsemen, #1, $940,000, 96, 86, 82, 95
-CF, Rhett Moseley, North Goldley Norsemen, #4, $720,000, 90, 74, 68, 70
-LF, Nolan Prescott, North Goldley Norsemen, #15, $800,000, 88, 82, 80, 78
-LF, Cedric Blaine, North Goldley Norsemen, #19, $660,000, 76, 70, 68, 62
+SP, Esmondo Doran, North Goldley Norsemen, #11, $920000, 94, 88, 91, 86
+SP, Brooks Dewitt, North Goldley Norsemen, #18, $880000, 90, 86, 88, 82
+SP, Weston Sheperd, North Goldley Norsemen, #24, $740000, 80, 76, 78, 72
+SP, Reggie Dillan, North Goldley Norsemen, #30, $650000, 74, 70, 72, 64
+SP, Maverick Benton, North Goldley Norsemen, #36, $905000, 93, 89, 90, 84
+SP, Kevin Lorne, North Goldley Norsemen, #42, $700000, 78, 74, 76, 70
+RP, Gregory Boston, North Goldley Norsemen, #48, $860000, 95, 84, 76, 80
+RP, Jameson Chappell, North Goldley Norsemen, #52, $740000, 82, 78, 70, 72
+RP, Dodge Frost, North Goldley Norsemen, #55, $900000, 96, 86, 78, 84
+RP, Collin Chase, North Goldley Norsemen, #59, $710000, 80, 76, 70, 70
+RP, Hank Hooper, North Goldley Norsemen, #63, $690000, 78, 75, 68, 69
+RP, Alger Eldridge, North Goldley Norsemen, #67, $620000, 70, 68, 65, 63
+RP, Denny Coulter, North Goldley Norsemen, #71, $600000, 68, 66, 63, 60
+C, Dale Doss, North Goldley Norsemen, #6, $780000, 60, 78, 74, 88
+C, Bart Grimsley, North Goldley Norsemen, #8, $660000, 54, 70, 68, 76
+1B, Lennox Hanson, North Goldley Norsemen, #12, $850000, 52, 82, 90, 84
+1B, Baron Auger, North Goldley Norsemen, #14, $700000, 48, 76, 84, 80
+2B, Dakota Abbott, North Goldley Norsemen, #18, $790000, 86, 82, 70, 80
+2B, Elias Browning, North Goldley Norsemen, #21, $700000, 80, 76, 66, 74
+SS, Lars Estes, North Goldley Norsemen, #2, $920000, 92, 88, 76, 93
+SS, Dixon Benn, North Goldley Norsemen, #5, $760000, 84, 80, 70, 78
+3B, Francis Bedford, North Goldley Norsemen, #24, $840000, 72, 82, 90, 86
+3B, Jefferson Bishop, North Goldley Norsemen, #27, $700000, 68, 74, 80, 72
+RF, Cannon Halbert, North Goldley Norsemen, #30, $780000, 84, 80, 78, 76
+RF, Brayden Deal, North Goldley Norsemen, #33, $710000, 80, 76, 74, 72
+CF, Paxon Langford, North Goldley Norsemen, #1, $940000, 96, 86, 82, 95
+CF, Rhett Moseley, North Goldley Norsemen, #4, $720000, 90, 74, 68, 70
+LF, Nolan Prescott, North Goldley Norsemen, #15, $800000, 88, 82, 80, 78
+LF, Cedric Blaine, North Goldley Norsemen, #19, $660000, 76, 70, 68, 62
 
 The Queensmouth Quakes
-SP, Max Malachi, Queensmouth Quakes, #11, $950,000, 96, 90, 92, 88
-SP, Bobby Rivers, Queensmouth Quakes, #18, $720,000, 78, 74, 76, 70
-SP, Grover Solomon, Queensmouth Quakes, #24, $860,000, 90, 85, 87, 82
-SP, Josiah Lynwood, Queensmouth Quakes, #31, $650,000, 74, 70, 72, 64
-SP, Paul Bronson, Queensmouth Quakes, #37, $910,000, 93, 88, 90, 86
-SP, Lionel Conover, Queensmouth Quakes, #44, $680,000, 76, 72, 74, 66
-RP, Emerson Ferris, Queensmouth Quakes, #48, $860,000, 95, 84, 76, 82
-RP, Elton Aubrey, Queensmouth Quakes, #52, $700,000, 80, 76, 70, 71
-RP, Ambrose Greely, Queensmouth Quakes, #55, $650,000, 74, 72, 66, 65
-RP, Atlas Gentry, Queensmouth Quakes, #59, $840,000, 92, 83, 75, 78
-RP, Barrett Cline, Queensmouth Quakes, #63, $710,000, 82, 78, 70, 72
-RP, Darrell Carr, Queensmouth Quakes, #67, $620,000, 70, 68, 64, 62
-RP, Kerwin Delaney, Queensmouth Quakes, #71, $600,000, 68, 66, 63, 60
-C, Dustin Dougherty, Queensmouth Quakes, #6, $780,000, 62, 80, 82, 85
-C, Gus Coleman, Queensmouth Quakes, #8, $660,000, 55, 71, 70, 74
-1B, Ace Bates, Queensmouth Quakes, #12, $940,000, 50, 88, 98, 89
-1B, Lance Bascom, Queensmouth Quakes, #14, $750,000, 52, 78, 86, 80
-2B, Dempsey Glover, Queensmouth Quakes, #18, $810,000, 86, 82, 72, 78
-2B, Dean Archer, Queensmouth Quakes, #21, $700,000, 80, 76, 66, 72
-SS, Layne Bradford, Queensmouth Quakes, #2, $920,000, 92, 88, 78, 90
-SS, Brady Henley, Queensmouth Quakes, #5, $740,000, 84, 79, 70, 74
-3B, Barry Brant, Queensmouth Quakes, #24, $860,000, 74, 84, 92, 86
-3B, Flynn Holman, Queensmouth Quakes, #27, $690,000, 68, 74, 80, 71
-RF, Garrett Drury, Queensmouth Quakes, #30, $820,000, 88, 83, 80, 76
-RF, Enzo Graydon, Queensmouth Quakes, #33, $710,000, 82, 77, 74, 70
-CF, Chester Folsom, Queensmouth Quakes, #1, $940,000, 97, 86, 82, 93
-CF, Orion Vail, Queensmouth Quakes, #4, $720,000, 90, 74, 68, 70
-LF, Thayer Lennox, Queensmouth Quakes, #15, $850,000, 90, 85, 83, 78
-LF, Ronan Whitaker, Queensmouth Quakes, #19, $660,000, 76, 71, 69, 62
+SP, Max Malachi, Queensmouth Quakes, #11, $950000, 96, 90, 92, 88
+SP, Bobby Rivers, Queensmouth Quakes, #18, $720000, 78, 74, 76, 70
+SP, Grover Solomon, Queensmouth Quakes, #24, $860000, 90, 85, 87, 82
+SP, Josiah Lynwood, Queensmouth Quakes, #31, $650000, 74, 70, 72, 64
+SP, Paul Bronson, Queensmouth Quakes, #37, $910000, 93, 88, 90, 86
+SP, Lionel Conover, Queensmouth Quakes, #44, $680000, 76, 72, 74, 66
+RP, Emerson Ferris, Queensmouth Quakes, #48, $860000, 95, 84, 76, 82
+RP, Elton Aubrey, Queensmouth Quakes, #52, $700000, 80, 76, 70, 71
+RP, Ambrose Greely, Queensmouth Quakes, #55, $650000, 74, 72, 66, 65
+RP, Atlas Gentry, Queensmouth Quakes, #59, $840000, 92, 83, 75, 78
+RP, Barrett Cline, Queensmouth Quakes, #63, $710000, 82, 78, 70, 72
+RP, Darrell Carr, Queensmouth Quakes, #67, $620000, 70, 68, 64, 62
+RP, Kerwin Delaney, Queensmouth Quakes, #71, $600000, 68, 66, 63, 60
+C, Dustin Dougherty, Queensmouth Quakes, #6, $780000, 62, 80, 82, 85
+C, Gus Coleman, Queensmouth Quakes, #8, $660000, 55, 71, 70, 74
+1B, Ace Bates, Queensmouth Quakes, #12, $940000, 50, 88, 98, 89
+1B, Lance Bascom, Queensmouth Quakes, #14, $750000, 52, 78, 86, 80
+2B, Dempsey Glover, Queensmouth Quakes, #18, $810000, 86, 82, 72, 78
+2B, Dean Archer, Queensmouth Quakes, #21, $700000, 80, 76, 66, 72
+SS, Layne Bradford, Queensmouth Quakes, #2, $920000, 92, 88, 78, 90
+SS, Brady Henley, Queensmouth Quakes, #5, $740000, 84, 79, 70, 74
+3B, Barry Brant, Queensmouth Quakes, #24, $860000, 74, 84, 92, 86
+3B, Flynn Holman, Queensmouth Quakes, #27, $690000, 68, 74, 80, 71
+RF, Garrett Drury, Queensmouth Quakes, #30, $820000, 88, 83, 80, 76
+RF, Enzo Graydon, Queensmouth Quakes, #33, $710000, 82, 77, 74, 70
+CF, Chester Folsom, Queensmouth Quakes, #1, $940000, 97, 86, 82, 93
+CF, Orion Vail, Queensmouth Quakes, #4, $720000, 90, 74, 68, 70
+LF, Thayer Lennox, Queensmouth Quakes, #15, $850000, 90, 85, 83, 78
+LF, Ronan Whitaker, Queensmouth Quakes, #19, $660000, 76, 71, 69, 62
 
 The Riverworth Raindogs
-SP, Gary Edmonds, Riverworth Raindogs, #11, $930,000, 95, 90, 92, 88
-SP, Leander Carroll, Riverworth Raindogs, #18, $740,000, 80, 76, 78, 72
-SP, Cullen Hartman, Riverworth Raindogs, #24, $880,000, 90, 86, 88, 84
-SP, Lorne Alston, Riverworth Raindogs, #31, $660,000, 74, 70, 72, 64
-SP, Ledger Dawn, Riverworth Raindogs, #37, $910,000, 93, 88, 90, 86
-SP, Carlton Arnott, Riverworth Raindogs, #44, $700,000, 78, 74, 76, 70
-RP, Archie Bowers, Riverworth Raindogs, #48, $860,000, 95, 84, 76, 81
-RP, Corey Clary, Riverworth Raindogs, #52, $720,000, 82, 78, 70, 72
-RP, Josh Bergen, Riverworth Raindogs, #55, $650,000, 74, 72, 66, 65
-RP, Casper Eckert, Riverworth Raindogs, #59, $840,000, 92, 83, 75, 78
-RP, Ellis Dixon, Riverworth Raindogs, #63, $710,000, 80, 76, 70, 71
-RP, Aldo Gantt, Riverworth Raindogs, #67, $620,000, 70, 68, 64, 62
-RP, Jorge Franklin, Riverworth Raindogs, #71, $600,000, 68, 66, 63, 60
-C, Dillon Forrest, Riverworth Raindogs, #6, $780,000, 60, 80, 78, 86
-C, Cameron Hulsey, Riverworth Raindogs, #8, $660,000, 54, 72, 70, 75
-1B, Arley Byrne, Riverworth Raindogs, #12, $860,000, 50, 84, 88, 85
-1B, Damon Clinton, Riverworth Raindogs, #14, $740,000, 48, 78, 84, 80
-2B, Dewey Ingram, Riverworth Raindogs, #18, $810,000, 86, 82, 72, 80
-2B, Bo Canton, Riverworth Raindogs, #21, $700,000, 80, 76, 66, 74
-SS, Charlie Glenn, Riverworth Raindogs, #2, $920,000, 92, 88, 76, 91
-SS, Braden Borland, Riverworth Raindogs, #5, $760,000, 84, 80, 70, 78
-3B, Arno Hester, Riverworth Raindogs, #24, $860,000, 74, 84, 92, 86
-3B, Boston Higgins, Riverworth Raindogs, #27, $700,000, 68, 74, 80, 72
-RF, Charles Brock, Riverworth Raindogs, #30, $820,000, 86, 82, 78, 76
-RF, Grayson Banner, Riverworth Raindogs, #33, $710,000, 80, 76, 74, 70
-CF, Magnus Keaton, Riverworth Raindogs, #1, $940,000, 97, 86, 82, 94
-CF, Silas Fairchild, Riverworth Raindogs, #4, $720,000, 90, 74, 68, 70
-LF, Everett Calder, Riverworth Raindogs, #15, $850,000, 90, 85, 83, 78
-LF, Orson Hadley, Riverworth Raindogs, #19, $660,000, 76, 71, 69, 62
+SP, Gary Edmonds, Riverworth Raindogs, #11, $930000, 95, 90, 92, 88
+SP, Leander Carroll, Riverworth Raindogs, #18, $740000, 80, 76, 78, 72
+SP, Cullen Hartman, Riverworth Raindogs, #24, $880000, 90, 86, 88, 84
+SP, Lorne Alston, Riverworth Raindogs, #31, $660000, 74, 70, 72, 64
+SP, Ledger Dawn, Riverworth Raindogs, #37, $910000, 93, 88, 90, 86
+SP, Carlton Arnott, Riverworth Raindogs, #44, $700000, 78, 74, 76, 70
+RP, Archie Bowers, Riverworth Raindogs, #48, $860000, 95, 84, 76, 81
+RP, Corey Clary, Riverworth Raindogs, #52, $720000, 82, 78, 70, 72
+RP, Josh Bergen, Riverworth Raindogs, #55, $650000, 74, 72, 66, 65
+RP, Casper Eckert, Riverworth Raindogs, #59, $840000, 92, 83, 75, 78
+RP, Ellis Dixon, Riverworth Raindogs, #63, $710000, 80, 76, 70, 71
+RP, Aldo Gantt, Riverworth Raindogs, #67, $620000, 70, 68, 64, 62
+RP, Jorge Franklin, Riverworth Raindogs, #71, $600000, 68, 66, 63, 60
+C, Dillon Forrest, Riverworth Raindogs, #6, $780000, 60, 80, 78, 86
+C, Cameron Hulsey, Riverworth Raindogs, #8, $660000, 54, 72, 70, 75
+1B, Arley Byrne, Riverworth Raindogs, #12, $860000, 50, 84, 88, 85
+1B, Damon Clinton, Riverworth Raindogs, #14, $740000, 48, 78, 84, 80
+2B, Dewey Ingram, Riverworth Raindogs, #18, $810000, 86, 82, 72, 80
+2B, Bo Canton, Riverworth Raindogs, #21, $700000, 80, 76, 66, 74
+SS, Charlie Glenn, Riverworth Raindogs, #2, $920000, 92, 88, 76, 91
+SS, Braden Borland, Riverworth Raindogs, #5, $760000, 84, 80, 70, 78
+3B, Arno Hester, Riverworth Raindogs, #24, $860000, 74, 84, 92, 86
+3B, Boston Higgins, Riverworth Raindogs, #27, $700000, 68, 74, 80, 72
+RF, Charles Brock, Riverworth Raindogs, #30, $820000, 86, 82, 78, 76
+RF, Grayson Banner, Riverworth Raindogs, #33, $710000, 80, 76, 74, 70
+CF, Magnus Keaton, Riverworth Raindogs, #1, $940000, 97, 86, 82, 94
+CF, Silas Fairchild, Riverworth Raindogs, #4, $720000, 90, 74, 68, 70
+LF, Everett Calder, Riverworth Raindogs, #15, $850000, 90, 85, 83, 78
+LF, Orson Hadley, Riverworth Raindogs, #19, $660000, 76, 71, 69, 62
 
 The Westness City Wolves
-SP, Drummond Ayers, Westness City Wolves, #11, $930,000, 95, 90, 92, 88
-SP, Finn Cleve, Westness City Wolves, #18, $740,000, 80, 76, 78, 72
-SP, Avery Hanley, Westness City Wolves, #24, $900,000, 92, 87, 89, 84
-SP, Arlen Clanton, Westness City Wolves, #31, $660,000, 74, 70, 72, 64
-SP, Bay Bassett, Westness City Wolves, #37, $910,000, 93, 88, 90, 86
-SP, Baylen Chatham, Westness City Wolves, #44, $700,000, 78, 74, 76, 70
-RP, Carson Cartwright, Westness City Wolves, #48, $860,000, 96, 84, 76, 82
-RP, Enrique Gunn, Westness City Wolves, #52, $720,000, 82, 78, 70, 71
-RP, Linus Cayton, Westness City Wolves, #55, $650,000, 74, 72, 66, 65
-RP, Atticus Derrick, Westness City Wolves, #59, $840,000, 92, 83, 75, 78
-RP, Dorian Holloway, Westness City Wolves, #63, $710,000, 80, 76, 70, 72
-RP, Bert Humphrey, Westness City Wolves, #67, $620,000, 70, 68, 64, 62
-RP, Cash Helton, Westness City Wolves, #71, $600,000, 68, 66, 63, 60
-C, Jonah Combs, Westness City Wolves, #6, $780,000, 62, 80, 78, 84
-C, Dennis Argent, Westness City Wolves, #8, $660,000, 54, 72, 70, 75
-1B, Duke Holbrook, Westness City Wolves, #12, $860,000, 50, 84, 92, 86
-1B, Jagger Gable, Westness City Wolves, #14, $740,000, 48, 78, 86, 80
-2B, Chance Devlin, Westness City Wolves, #18, $810,000, 92, 82, 70, 78
-2B, Logan Allenby, Westness City Wolves, #21, $700,000, 86, 76, 66, 72
-SS, Ives Berger, Westness City Wolves, #2, $920,000, 95, 88, 76, 92
-SS, Lorenzo Broderick, Westness City Wolves, #5, $760,000, 84, 80, 70, 78
-3B, Denis Gordon, Westness City Wolves, #24, $860,000, 74, 84, 92, 86
-3B, John Fowler, Westness City Wolves, #27, $700,000, 68, 74, 80, 72
-RF, Harper Davenport, Westness City Wolves, #30, $850,000, 90, 84, 80, 78
-RF, Conrad Brice, Westness City Wolves, #33, $710,000, 82, 78, 74, 70
-CF, Corbin Maddox, Westness City Wolves, #1, $940,000, 98, 88, 82, 94
-CF, Everett Stiles, Westness City Wolves, #4, $720,000, 92, 76, 70, 72
-LF, Dashiell Mercer, Westness City Wolves, #15, $860,000, 94, 85, 83, 78
-LF, Stellan Avery, Westness City Wolves, #19, $660,000, 78, 72, 70, 64
+SP, Drummond Ayers, Westness City Wolves, #11, $930000, 95, 90, 92, 88
+SP, Finn Cleve, Westness City Wolves, #18, $740000, 80, 76, 78, 72
+SP, Avery Hanley, Westness City Wolves, #24, $900000, 92, 87, 89, 84
+SP, Arlen Clanton, Westness City Wolves, #31, $660000, 74, 70, 72, 64
+SP, Bay Bassett, Westness City Wolves, #37, $910000, 93, 88, 90, 86
+SP, Baylen Chatham, Westness City Wolves, #44, $700000, 78, 74, 76, 70
+RP, Carson Cartwright, Westness City Wolves, #48, $860000, 96, 84, 76, 82
+RP, Enrique Gunn, Westness City Wolves, #52, $720000, 82, 78, 70, 71
+RP, Linus Cayton, Westness City Wolves, #55, $650000, 74, 72, 66, 65
+RP, Atticus Derrick, Westness City Wolves, #59, $840000, 92, 83, 75, 78
+RP, Dorian Holloway, Westness City Wolves, #63, $710000, 80, 76, 70, 72
+RP, Bert Humphrey, Westness City Wolves, #67, $620000, 70, 68, 64, 62
+RP, Cash Helton, Westness City Wolves, #71, $600000, 68, 66, 63, 60
+C, Jonah Combs, Westness City Wolves, #6, $780000, 62, 80, 78, 84
+C, Dennis Argent, Westness City Wolves, #8, $660000, 54, 72, 70, 75
+1B, Duke Holbrook, Westness City Wolves, #12, $860000, 50, 84, 92, 86
+1B, Jagger Gable, Westness City Wolves, #14, $740000, 48, 78, 86, 80
+2B, Chance Devlin, Westness City Wolves, #18, $810000, 92, 82, 70, 78
+2B, Logan Allenby, Westness City Wolves, #21, $700000, 86, 76, 66, 72
+SS, Ives Berger, Westness City Wolves, #2, $920000, 95, 88, 76, 92
+SS, Lorenzo Broderick, Westness City Wolves, #5, $760000, 84, 80, 70, 78
+3B, Denis Gordon, Westness City Wolves, #24, $860000, 74, 84, 92, 86
+3B, John Fowler, Westness City Wolves, #27, $700000, 68, 74, 80, 72
+RF, Harper Davenport, Westness City Wolves, #30, $850000, 90, 84, 80, 78
+RF, Conrad Brice, Westness City Wolves, #33, $710000, 82, 78, 74, 70
+CF, Corbin Maddox, Westness City Wolves, #1, $940000, 98, 88, 82, 94
+CF, Everett Stiles, Westness City Wolves, #4, $720000, 92, 76, 70, 72
+LF, Dashiell Mercer, Westness City Wolves, #15, $860000, 94, 85, 83, 78
+LF, Stellan Avery, Westness City Wolves, #19, $660000, 78, 72, 70, 64
 
 The Sageside Sentinels
-SP, Beckett Coolidge, Sageside Sentinels, #11, $930,000, 95, 90, 92, 88
-SP, Ansel Buchanan, Sageside Sentinels, #18, $880,000, 90, 86, 88, 84
-SP, Creed Cross, Sageside Sentinels, #24, $740,000, 80, 76, 78, 72
-SP, Leif Easton, Sageside Sentinels, #31, $660,000, 74, 70, 72, 64
-SP, Levi Hagan, Sageside Sentinels, #37, $910,000, 93, 88, 90, 86
-SP, Linden Crane, Sageside Sentinels, #44, $700,000, 78, 74, 76, 70
-RP, Clive Crawford, Sageside Sentinels, #48, $860,000, 95, 84, 76, 80
-RP, Castor Bender, Sageside Sentinels, #52, $720,000, 82, 78, 70, 72
-RP, Eli Hatcher, Sageside Sentinels, #55, $650,000, 74, 72, 66, 65
-RP, Gavin Ford, Sageside Sentinels, #59, $840,000, 92, 83, 75, 78
-RP, Emil Barber, Sageside Sentinels, #63, $710,000, 80, 76, 70, 71
-RP, Dylan Daniels, Sageside Sentinels, #67, $620,000, 70, 68, 64, 62
-RP, Abel Cotter, Sageside Sentinels, #71, $600,000, 68, 66, 63, 60
-C, Julius Casey, Sageside Sentinels, #6, $780,000, 60, 82, 80, 88
-C, Dave Chandler, Sageside Sentinels, #8, $660,000, 54, 74, 72, 76
-1B, Aubrey Dawkins, Sageside Sentinels, #12, $860,000, 50, 86, 92, 86
-1B, Cornelius Garland, Sageside Sentinels, #14, $740,000, 48, 80, 86, 80
-2B, Darian Altman, Sageside Sentinels, #18, $810,000, 86, 82, 70, 80
-2B, Kobe Barton, Sageside Sentinels, #21, $700,000, 80, 76, 66, 74
-SS, Liam Frasier, Sageside Sentinels, #2, $920,000, 92, 88, 76, 91
-SS, Blake Camden, Sageside Sentinels, #5, $760,000, 84, 80, 70, 78
-3B, Geoffrey Cates, Sageside Sentinels, #24, $860,000, 74, 84, 92, 86
-3B, Earl Chapin, Sageside Sentinels, #27, $700,000, 68, 74, 80, 72
-RF, Clint Alvarado, Sageside Sentinels, #30, $820,000, 86, 82, 78, 76
-RF, Howard Elmore, Sageside Sentinels, #33, $710,000, 80, 76, 74, 70
-CF, Thaddeus Monroe, Sageside Sentinels, #1, $940,000, 96, 86, 82, 94
-CF, Quentin Radcliffe, Sageside Sentinels, #4, $720,000, 90, 74, 68, 70
-LF, Finlay Ramsey, Sageside Sentinels, #15, $850,000, 90, 85, 83, 78
-LF, Corwin Thatcher, Sageside Sentinels, #19, $660,000, 76, 71, 69, 62
+SP, Beckett Coolidge, Sageside Sentinels, #11, $930000, 95, 90, 92, 88
+SP, Ansel Buchanan, Sageside Sentinels, #18, $880000, 90, 86, 88, 84
+SP, Creed Cross, Sageside Sentinels, #24, $740000, 80, 76, 78, 72
+SP, Leif Easton, Sageside Sentinels, #31, $660000, 74, 70, 72, 64
+SP, Levi Hagan, Sageside Sentinels, #37, $910000, 93, 88, 90, 86
+SP, Linden Crane, Sageside Sentinels, #44, $700000, 78, 74, 76, 70
+RP, Clive Crawford, Sageside Sentinels, #48, $860000, 95, 84, 76, 80
+RP, Castor Bender, Sageside Sentinels, #52, $720000, 82, 78, 70, 72
+RP, Eli Hatcher, Sageside Sentinels, #55, $650000, 74, 72, 66, 65
+RP, Gavin Ford, Sageside Sentinels, #59, $840000, 92, 83, 75, 78
+RP, Emil Barber, Sageside Sentinels, #63, $710000, 80, 76, 70, 71
+RP, Dylan Daniels, Sageside Sentinels, #67, $620000, 70, 68, 64, 62
+RP, Abel Cotter, Sageside Sentinels, #71, $600000, 68, 66, 63, 60
+C, Julius Casey, Sageside Sentinels, #6, $780000, 60, 82, 80, 88
+C, Dave Chandler, Sageside Sentinels, #8, $660000, 54, 74, 72, 76
+1B, Aubrey Dawkins, Sageside Sentinels, #12, $860000, 50, 86, 92, 86
+1B, Cornelius Garland, Sageside Sentinels, #14, $740000, 48, 80, 86, 80
+2B, Darian Altman, Sageside Sentinels, #18, $810000, 86, 82, 70, 80
+2B, Kobe Barton, Sageside Sentinels, #21, $700000, 80, 76, 66, 74
+SS, Liam Frasier, Sageside Sentinels, #2, $920000, 92, 88, 76, 91
+SS, Blake Camden, Sageside Sentinels, #5, $760000, 84, 80, 70, 78
+3B, Geoffrey Cates, Sageside Sentinels, #24, $860000, 74, 84, 92, 86
+3B, Earl Chapin, Sageside Sentinels, #27, $700000, 68, 74, 80, 72
+RF, Clint Alvarado, Sageside Sentinels, #30, $820000, 86, 82, 78, 76
+RF, Howard Elmore, Sageside Sentinels, #33, $710000, 80, 76, 74, 70
+CF, Thaddeus Monroe, Sageside Sentinels, #1, $940000, 96, 86, 82, 94
+CF, Quentin Radcliffe, Sageside Sentinels, #4, $720000, 90, 74, 68, 70
+LF, Finlay Ramsey, Sageside Sentinels, #15, $850000, 90, 85, 83, 78
+LF, Corwin Thatcher, Sageside Sentinels, #19, $660000, 76, 71, 69, 62
 
 The Shadow Creek Shamrocks
-SP, Hunter Dunlap, Shadow Creek Shamrocks, #11, $920,000, 92, 88, 90, 86
-SP, Clyde Clifton, Shadow Creek Shamrocks, #18, $760,000, 82, 78, 80, 74
-SP, Braxton Farley, Shadow Creek Shamrocks, #24, $880,000, 90, 86, 88, 84
-SP, Alec Causey, Shadow Creek Shamrocks, #31, $700,000, 78, 74, 76, 70
-SP, Colton Holt, Shadow Creek Shamrocks, #37, $910,000, 93, 88, 90, 86
-SP, Curtis Granger, Shadow Creek Shamrocks, #44, $720,000, 80, 76, 78, 72
-RP, Clayton Angell, Shadow Creek Shamrocks, #48, $860,000, 92, 84, 76, 80
-RP, Burgess Bloom, Shadow Creek Shamrocks, #52, $740,000, 84, 78, 72, 74
-RP, Basil Carlisle, Shadow Creek Shamrocks, #55, $660,000, 76, 72, 68, 66
-RP, Harwick Blake, Shadow Creek Shamrocks, #59, $840,000, 90, 82, 74, 78
-RP, Devon Brook, Shadow Creek Shamrocks, #63, $710,000, 80, 76, 70, 72
-RP, Brody Corey, Shadow Creek Shamrocks, #67, $640,000, 72, 70, 66, 64
-RP, Frank Gray, Shadow Creek Shamrocks, #71, $600,000, 68, 66, 63, 60
-C, Cary Grover, Shadow Creek Shamrocks, #6, $780,000, 62, 80, 82, 86
-C, Davis Broome, Shadow Creek Shamrocks, #8, $660,000, 56, 74, 76, 74
-1B, Holland Brower, Shadow Creek Shamrocks, #12, $860,000, 52, 86, 90, 88
-1B, Kingston Bell, Shadow Creek Shamrocks, #14, $740,000, 48, 80, 84, 82
-2B, Dane Darby, Shadow Creek Shamrocks, #18, $810,000, 84, 82, 74, 80
-2B, Blaise Finney, Shadow Creek Shamrocks, #21, $700,000, 78, 76, 70, 74
-SS, Edgar Holmes, Shadow Creek Shamrocks, #2, $920,000, 90, 88, 78, 90
-SS, Cody Hewitt, Shadow Creek Shamrocks, #5, $760,000, 84, 80, 72, 78
-3B, Cyrus Anders, Shadow Creek Shamrocks, #24, $860,000, 76, 84, 88, 86
-3B, Cass Barr, Shadow Creek Shamrocks, #27, $700,000, 70, 74, 80, 72
-RF, Alf Fenton, Shadow Creek Shamrocks, #30, $820,000, 86, 82, 80, 78
-RF, Jonas Fife, Shadow Creek Shamrocks, #33, $710,000, 80, 76, 74, 70
-CF, Rowan Kingsley, Shadow Creek Shamrocks, #1, $940,000, 96, 88, 84, 92
-CF, Felix Langston, Shadow Creek Shamrocks, #4, $720,000, 90, 76, 72, 74
-LF, Quentin Elwood, Shadow Creek Shamrocks, #15, $860,000, 88, 84, 82, 78
-LF, Alistair Rowe, Shadow Creek Shamrocks, #19, $660,000, 78, 72, 70, 64
+SP, Hunter Dunlap, Shadow Creek Shamrocks, #11, $920000, 92, 88, 90, 86
+SP, Clyde Clifton, Shadow Creek Shamrocks, #18, $760000, 82, 78, 80, 74
+SP, Braxton Farley, Shadow Creek Shamrocks, #24, $880000, 90, 86, 88, 84
+SP, Alec Causey, Shadow Creek Shamrocks, #31, $700000, 78, 74, 76, 70
+SP, Colton Holt, Shadow Creek Shamrocks, #37, $910000, 93, 88, 90, 86
+SP, Curtis Granger, Shadow Creek Shamrocks, #44, $720000, 80, 76, 78, 72
+RP, Clayton Angell, Shadow Creek Shamrocks, #48, $860000, 92, 84, 76, 80
+RP, Burgess Bloom, Shadow Creek Shamrocks, #52, $740000, 84, 78, 72, 74
+RP, Basil Carlisle, Shadow Creek Shamrocks, #55, $660000, 76, 72, 68, 66
+RP, Harwick Blake, Shadow Creek Shamrocks, #59, $840000, 90, 82, 74, 78
+RP, Devon Brook, Shadow Creek Shamrocks, #63, $710000, 80, 76, 70, 72
+RP, Brody Corey, Shadow Creek Shamrocks, #67, $640000, 72, 70, 66, 64
+RP, Frank Gray, Shadow Creek Shamrocks, #71, $600000, 68, 66, 63, 60
+C, Cary Grover, Shadow Creek Shamrocks, #6, $780000, 62, 80, 82, 86
+C, Davis Broome, Shadow Creek Shamrocks, #8, $660000, 56, 74, 76, 74
+1B, Holland Brower, Shadow Creek Shamrocks, #12, $860000, 52, 86, 90, 88
+1B, Kingston Bell, Shadow Creek Shamrocks, #14, $740000, 48, 80, 84, 82
+2B, Dane Darby, Shadow Creek Shamrocks, #18, $810000, 84, 82, 74, 80
+2B, Blaise Finney, Shadow Creek Shamrocks, #21, $700000, 78, 76, 70, 74
+SS, Edgar Holmes, Shadow Creek Shamrocks, #2, $920000, 90, 88, 78, 90
+SS, Cody Hewitt, Shadow Creek Shamrocks, #5, $760000, 84, 80, 72, 78
+3B, Cyrus Anders, Shadow Creek Shamrocks, #24, $860000, 76, 84, 88, 86
+3B, Cass Barr, Shadow Creek Shamrocks, #27, $700000, 70, 74, 80, 72
+RF, Alf Fenton, Shadow Creek Shamrocks, #30, $820000, 86, 82, 80, 78
+RF, Jonas Fife, Shadow Creek Shamrocks, #33, $710000, 80, 76, 74, 70
+CF, Rowan Kingsley, Shadow Creek Shamrocks, #1, $940000, 96, 88, 84, 92
+CF, Felix Langston, Shadow Creek Shamrocks, #4, $720000, 90, 76, 72, 74
+LF, Quentin Elwood, Shadow Creek Shamrocks, #15, $860000, 88, 84, 82, 78
+LF, Alistair Rowe, Shadow Creek Shamrocks, #19, $660000, 78, 72, 70, 64
 
 The Valen Island Villains
-SP, Jordan Engel, Valen Island Villains, #11, $940,000, 96, 90, 92, 88
-SP, Caiden Bentley, Valen Island Villains, #18, $760,000, 82, 78, 80, 74
-SP, Bond Corbett, Valen Island Villains, #24, $920,000, 94, 88, 90, 86
-SP, Hayden Clark, Valen Island Villains, #31, $680,000, 76, 72, 74, 68
-SP, Harris Atwood, Valen Island Villains, #37, $910,000, 93, 88, 90, 86
-SP, Gibson Dunham, Valen Island Villains, #44, $700,000, 80, 76, 78, 72
-RP, Carter Boyd, Valen Island Villains, #48, $860,000, 96, 84, 74, 80
-RP, Gage Ballard, Valen Island Villains, #52, $720,000, 82, 78, 70, 72
-RP, Artie Aldridge, Valen Island Villains, #55, $640,000, 74, 70, 66, 64
-RP, Cobb Bonner, Valen Island Villains, #59, $840,000, 92, 83, 75, 78
-RP, Jett Adair, Valen Island Villains, #63, $710,000, 80, 76, 70, 71
-RP, Cohen Eads, Valen Island Villains, #67, $620,000, 70, 68, 64, 62
-RP, Duane Galloway, Valen Island Villains, #71, $600,000, 68, 66, 63, 60
-C, Barnaby Dillon, Valen Island Villains, #6, $780,000, 60, 82, 84, 86
-C, Devlin Colby, Valen Island Villains, #8, $660,000, 54, 74, 76, 74
-1B, Benson Burgess, Valen Island Villains, #12, $880,000, 52, 88, 94, 88
-1B, Ezra Bussey, Valen Island Villains, #14, $740,000, 48, 80, 88, 82
-2B, Marcus Cotton, Valen Island Villains, #18, $810,000, 86, 82, 72, 78
-2B, Campbell Garner, Valen Island Villains, #21, $700,000, 80, 76, 68, 74
-SS, Evan Belton, Valen Island Villains, #2, $930,000, 94, 88, 78, 92
-SS, Cord Colton, Valen Island Villains, #5, $760,000, 84, 80, 72, 78
-3B, Kody Dalton, Valen Island Villains, #24, $880,000, 76, 86, 92, 86
-3B, Arnold Butler, Valen Island Villains, #27, $700,000, 70, 74, 80, 72
-RF, Declan Cannon, Valen Island Villains, #30, $870,000, 88, 84, 82, 78
-RF, Devin Dyer, Valen Island Villains, #33, $720,000, 82, 78, 76, 72
-CF, Malcolm Huxley, Valen Island Villains, #1, $950,000, 98, 88, 84, 94
-CF, Jasper Whitman, Valen Island Villains, #4, $740,000, 92, 76, 70, 74
-LF, Beckett Lennard, Valen Island Villains, #15, $860,000, 92, 86, 84, 78
-LF, Emmett Darrow, Valen Island Villains, #19, $660,000, 78, 72, 70, 64
+SP, Jordan Engel, Valen Island Villains, #11, $940000, 96, 90, 92, 88
+SP, Caiden Bentley, Valen Island Villains, #18, $760000, 82, 78, 80, 74
+SP, Bond Corbett, Valen Island Villains, #24, $920000, 94, 88, 90, 86
+SP, Hayden Clark, Valen Island Villains, #31, $680000, 76, 72, 74, 68
+SP, Harris Atwood, Valen Island Villains, #37, $910000, 93, 88, 90, 86
+SP, Gibson Dunham, Valen Island Villains, #44, $700000, 80, 76, 78, 72
+RP, Carter Boyd, Valen Island Villains, #48, $860000, 96, 84, 74, 80
+RP, Gage Ballard, Valen Island Villains, #52, $720000, 82, 78, 70, 72
+RP, Artie Aldridge, Valen Island Villains, #55, $640000, 74, 70, 66, 64
+RP, Cobb Bonner, Valen Island Villains, #59, $840000, 92, 83, 75, 78
+RP, Jett Adair, Valen Island Villains, #63, $710000, 80, 76, 70, 71
+RP, Cohen Eads, Valen Island Villains, #67, $620000, 70, 68, 64, 62
+RP, Duane Galloway, Valen Island Villains, #71, $600000, 68, 66, 63, 60
+C, Barnaby Dillon, Valen Island Villains, #6, $780000, 60, 82, 84, 86
+C, Devlin Colby, Valen Island Villains, #8, $660000, 54, 74, 76, 74
+1B, Benson Burgess, Valen Island Villains, #12, $880000, 52, 88, 94, 88
+1B, Ezra Bussey, Valen Island Villains, #14, $740000, 48, 80, 88, 82
+2B, Marcus Cotton, Valen Island Villains, #18, $810000, 86, 82, 72, 78
+2B, Campbell Garner, Valen Island Villains, #21, $700000, 80, 76, 68, 74
+SS, Evan Belton, Valen Island Villains, #2, $930000, 94, 88, 78, 92
+SS, Cord Colton, Valen Island Villains, #5, $760000, 84, 80, 72, 78
+3B, Kody Dalton, Valen Island Villains, #24, $880000, 76, 86, 92, 86
+3B, Arnold Butler, Valen Island Villains, #27, $700000, 70, 74, 80, 72
+RF, Declan Cannon, Valen Island Villains, #30, $870000, 88, 84, 82, 78
+RF, Devin Dyer, Valen Island Villains, #33, $720000, 82, 78, 76, 72
+CF, Malcolm Huxley, Valen Island Villains, #1, $950000, 98, 88, 84, 94
+CF, Jasper Whitman, Valen Island Villains, #4, $740000, 92, 76, 70, 74
+LF, Beckett Lennard, Valen Island Villains, #15, $860000, 92, 86, 84, 78
+LF, Emmett Darrow, Valen Island Villains, #19, $660000, 78, 72, 70, 64
