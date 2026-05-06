@@ -19,7 +19,6 @@ class ReliefPitcher(Pitcher):
         super().__init__(name, team, number, salary, velocity, control, stamina, fielding)
         self.position = "Relief Pitcher"
 
-        def __str__(self):
-            return f"{self.name} #{self.number}"
+    
 
     

@@ -33,8 +33,6 @@ class Team():
             "Right Fielders": []
         }
 
-        self.salary_cap = 0
-        self.current_salary = 0
         self.wins = 0
         self.losses = 0
 
@@ -68,4 +66,7 @@ class Team():
 
         self.players[position].remove(player)
         return player
+    
+    def __str__(self):
+        return f"{self.name} | Overall rating: {self.get_team_rating():.2f}"
         

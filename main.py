@@ -3,7 +3,7 @@ from League.league import League
 def main():
     league = League()
 
-    # Load teams first
+    # Load teams
     league.load_team("data/modified_players.csv", "The Sandhampton Sabercats")
     league.load_team("data/modified_players.csv", "The Elham Elks")
     league.load_team("data/modified_players.csv", "The Great Melford Mammoths")
@@ -25,124 +25,81 @@ def main():
 
     while running:
         print("\nBASEBALL SIMULATOR")
-        print("1. View teams")
-        print("2. Simulate one game")
-        print("3. Simulate season")
-        print("4. View standings")
-        print("5. View roster")
-        print("6. Drop player")
-        print("7. Trade players")
-        print("8. Quit")   
+        print("1. View all teams")
+        print("2. View team roster")
+        print("3. View player stats")
+        print("4. Search player")
+        print("5. View team summary")
+        print("6. View league stars")
+        print("7. View overpaid players")
+        print("8. View underpaid players")
+        print("9. Trade players")
+        print("10. Drop player")
+        print("11. Simulate one game")
+        print("12. Simulate season")
+        print("13. View standings")
+        print("14. Quit")
 
         choice = input("Choose an option: ")
 
         if choice == "1":
-            print()
-            place = 1
-            for team_name in league.teams:
-                print(f"{place}. team_name")
+            league.print_teams()
 
         elif choice == "2":
-            team1 = input("Enter first team name: ")
-            team2 = input("Enter second team name: ")
-
-            if team1 in league.teams and team2 in league.teams:
-                league.simulate_game(team1, team2)
-            else:
-                print("One or both teams were not found.")
-
-        elif choice == "3":
-            league.simulate_season()
-            print("Season simulated.")
-
-        elif choice == "4":
-            league.print_standings()
-
-        elif choice == "5":
             team_name = input("Enter team name: ")
             league.print_roster(team_name)
 
-        elif choice == "6":
+        elif choice == "3":
+            player_name = input("Enter player name: ")
+            league.print_player_stats(player_name)
+
+        elif choice == "4":
+            player_name = input("Enter player name: ")
+            league.search_player(player_name)
+
+        elif choice == "5":
             team_name = input("Enter team name: ")
-            player_name = input("Enter player name to drop: ")
-            league.drop_player(team_name, player_name)
+            league.print_team_summary(team_name)
+
+        elif choice == "6":
+            league.print_all_stars()
 
         elif choice == "7":
-            team1 = input("Enter first team name: ")
+            league.print_overpaid_players()
+
+        elif choice == "8":
+            league.print_underpaid_players()
+
+        elif choice == "9":
+            team1 = input("Enter first team: ")
             player1 = input("Enter player from first team: ")
-
-            team2 = input("Enter second team name: ")
+            team2 = input("Enter second team: ")
             player2 = input("Enter player from second team: ")
-
             league.trade_players(team1, player1, team2, player2)
+
+        elif choice == "10":
+            team_name = input("Enter team name: ")
+            player_name = input("Enter player to drop: ")
+            league.drop_player(team_name, player_name)
+
+        elif choice == "11":
+            team1 = input("Enter first team: ")
+            team2 = input("Enter second team: ")
+            league.simulate_game(team1, team2)
+
+        elif choice == "12":
+            league.simulate_season()
+            print("Season simulated.")
+
+        elif choice == "13":
+            league.print_standings()
+
+        elif choice == "14":
+            running = False
+            print("Goodbye!")
+
         else:
-            print("Invalid option. Try again.")
-
-if __name__ == "__main__":
-    main()
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-def main():
-    print("Baseball Simulator")
+            print("Invalid option.")
 
 if __name__ == "__main__":
     main()
