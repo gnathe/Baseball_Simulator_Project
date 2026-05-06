@@ -2,7 +2,7 @@ from Player.player import Player
 
 class Pitcher(Player):
     
-    def __init__(self, name, number, salary, team, velocity, control, fielding, stamina):
+    def __init__(self, name, team, number, salary, velocity, control, fielding, stamina):
         """
         Instantiates a Pitcher object, with parameters from the Player super class,
         plus: velocity, control, fielding, stamina

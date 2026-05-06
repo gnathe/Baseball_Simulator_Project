@@ -2,7 +2,7 @@ from abc import ABC, abstractmethod
 
 class Player(ABC):
     
-    def __init__(self, name, number, salary, team):
+    def __init__(self, team, name, number, salary):
         """
         Instantiates a Player object with a name, number, salary, and team
 

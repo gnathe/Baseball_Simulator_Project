@@ -2,7 +2,7 @@ from Player.position_player import PositionPlayer
 
 class Outfielder(PositionPlayer):
 
-    def __init__(self, name, number, salary, team, speed, contact, power, throwing):
+    def __init__(self, name, team, number, salary, speed, contact, power, throwing):
         
         """
         Instantiates an Outfielder object, with parameters from the PositionPlayer super class,

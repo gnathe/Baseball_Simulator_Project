@@ -2,7 +2,7 @@ from Player.player import Player
 
 class PositionPlayer(Player):
 
-    def __init__(self, name, number, salary, team, speed, contact, power, throwing):
+    def __init__(self, name, team, number, salary, speed, contact, power, throwing):
         """
         Instantiates a PositionPlayer object, with parameters from the Player super class,
         plus: speed, contact, power, throwing, and fielding
