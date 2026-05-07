@@ -100,6 +100,9 @@ class Team():
         self.players[position].remove(player)
         return player
     
+    def get_team_overall_rating(self):
+        pass
+
     def get_payroll(self):
         pass
 
@@ -111,5 +114,5 @@ class Team():
         The string representation of a team, printing out the name and their overall rating
         using a formatted string
         """
-        return f"{self.name} | Overall rating: {self.get_team_rating():.2f}"
+        return f"{self.name} | Overall rating: {self.get_team_rating():.2f} Salary: ${self.salary:.2f}"
         

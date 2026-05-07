@@ -44,5 +44,7 @@ class PositionPlayer(Player):
         """Returns the total rating of a pitcher by adding all their skills divided by four"""
         return (self.speed + self.contact + self.power + self.fielding) / 4
 
+    def get_player_stats(self):
+        pass
 
     

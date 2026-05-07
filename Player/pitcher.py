@@ -42,4 +42,8 @@ class Pitcher(Player):
     def get_rating(self):
         """Returns the total rating of a pitcher by adding all their skills divided by four"""
         return (self.velocity + self.control + self.stamina + self.fielding) / 4
+    
+    def get_player_stats(self):
+        pass
+
 

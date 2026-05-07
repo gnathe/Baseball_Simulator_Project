@@ -32,32 +32,22 @@ class Player(ABC):
     def get_team(self):
         """Returns the team of the player, or "Free Agent" if not on a team, as a String"""
         return self.team
+    
+    def is_overpaid(self):
+        return self.salary >= 850000 and self.get_rating() < 70
+    
+    def is_underpaid(self):
+        return self.salary <= 700000 and self.get_rating() >= 80
 
     def __str__(self):
         """Returns a string implementation of a player object"""
-        return f"#{self.number} {self.name} | Overall Rating: {self.get_rating()}"
+        return f"#{self.number} {self.name} | Overall Rating: {self.get_rating()} | Salary: ${self.salary:.2f}"
 
-    #@abstractmethod
+    @abstractmethod
     def get_rating(self):
         pass
 
-   #@abstractmethod
-    def get_trade_value(self):
-        pass
-
-    #@abstractmethod
-    def is_star(self):
-        pass
-
-    #@abstractmethod
-    def is_overpaid(self):
-        pass
-
-    #@abstractmethod
-    def is_underpaid(self):
-        pass
-
-    #@abstractmethod
+    @abstractmethod
     def get_player_stats(self):
         pass
 
