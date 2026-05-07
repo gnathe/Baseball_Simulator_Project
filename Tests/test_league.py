@@ -4,6 +4,12 @@ import unittest
 from League.league import League
 from League.team import Team
 
+class MockTeam:
+    def __init__(self, name, wins, losses=0):
+        self.name = name
+        self.wins = wins
+        self.losses = losses
+
 class TestLeague(unittest.TestCase):
     
     def test_load_team(self):
@@ -32,6 +38,102 @@ class TestLeague(unittest.TestCase):
 
         league.simulate_season()
         league.print_standings()
+
+    def test_merge_sort_normal(self):
+        league = League()
+        teams = [
+            MockTeam("Sabercats", 10),
+            MockTeam("Elks", 7),
+            MockTeam("Mammoths", 15),
+            MockTeam("Wolves", 3)
+        ]
+
+        sorted_teams = league.merge_sort_standings(teams)
+
+        result = [team.name for team in sorted_teams]
+
+        expected = [
+            "Mammoths",
+            "Sabercats",
+            "Elks",
+            "Wolves"
+        ]
+
+        self.assertEqual(result, expected)
+
+    # 2. Already sorted input
+    def test_merge_sort_already_sorted(self):
+        league = League()
+        teams = [
+            MockTeam("A", 15),
+            MockTeam("B", 12),
+            MockTeam("C", 8),
+            MockTeam("D", 4)
+        ]
+
+        sorted_teams = league.merge_sort_standings(teams)
+
+        result = [team.name for team in sorted_teams]
+
+        expected = ["A", "B", "C", "D"]
+
+        self.assertEqual(result, expected)
+
+    # 3. Reverse sorted input
+    def test_merge_sort_reverse_sorted(self):
+        league = League()
+        teams = [
+            MockTeam("A", 2),
+            MockTeam("B", 5),
+            MockTeam("C", 8),
+            MockTeam("D", 12),
+            MockTeam("E", 20)
+        ]
+
+        sorted_teams = league.merge_sort_standings(teams)
+
+        result = [team.name for team in sorted_teams]
+
+        expected = ["E", "D", "C", "B", "A"]
+
+        self.assertEqual(result, expected)
+
+    # 4. Teams with equal wins
+    def test_merge_sort_equal_wins(self):
+        league = League()
+        teams = [
+            MockTeam("A", 10),
+            MockTeam("B", 10),
+            MockTeam("C", 8)
+        ]
+
+        sorted_teams = league.merge_sort_standings(teams)
+
+        result = [team.name for team in sorted_teams]
+
+        expected = ["A", "B", "C"]
+
+        self.assertEqual(result, expected)
+
+    # 5. Empty league
+    def test_merge_sort_empty_list(self):
+        league = League()
+        teams = []
+
+        sorted_teams = league.merge_sort_standings(teams)
+
+        self.assertEqual(sorted_teams, [])
+
+    # 6. Single team
+    def test_merge_sort_single_team(self):
+        league = League()
+        teams = [MockTeam("Sabercats", 12)]
+
+        sorted_teams = league.merge_sort_standings(teams)
+
+        self.assertEqual(len(sorted_teams), 1)
+        self.assertEqual(sorted_teams[0].name, "Sabercats")
+        self.assertEqual(sorted_teams[0].wins, 12)
 
 if __name__ == '__main__':
     # Run tests
