@@ -17,9 +17,9 @@ class TestLeague(unittest.TestCase):
         league = League()
 
         league.load_team("Data/modified_players.csv", "Valen Island Villains")
-        team = league.teams["The Valen Island Villains"]
+        team = league.teams["Valen Island Villains"]
 
-        self.assertEqual("The Valen Island Villains", team.name)
+        self.assertEqual("Valen Island Villains", team.name)
 
         self.assertEqual(6, len(team.players["Starting Pitchers"]))
         self.assertEqual(7, len(team.players["Relief Pitchers"]))
