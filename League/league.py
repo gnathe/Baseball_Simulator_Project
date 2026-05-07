@@ -70,18 +70,61 @@ class League:
     def print_standings(self):
         """
         This prints the current standings of each team, followed by their 
-        ranking within all the teams. Using a lambda, the teams are sorted
+        ranking within all the teams. Using a recursive merge sort, the teams are sorted
         from most amount of wins to least amount. 
         """
         teams = list(self.teams.values())
+        sorted_teams = self.merge_sort_standings(teams)
 
-        teams.sort(key=lambda team: team.wins, reverse=True) #lambda function
+        print("\nLEAGUE STANDINGS")
+        print("-" * 30)
 
-        print("Standings:")
-        rank = 1
-        for team in teams:
-            print(f"{rank}. {team.name}: {team.wins}-{team.losses}")
-            rank += 1
+        for i, team in enumerate(sorted_teams, start=1):
+            print(f"{i}. {team.name} - {team.wins}-{team.losses}")
+
+
+    def merge_sort_standings(self, teams):
+            # Base case
+            if len(teams) <= 1:
+                return teams
+
+            # Split the list into two halves
+            mid = len(teams) // 2
+            left_half = teams[:mid]
+            right_half = teams[mid:]
+
+            # Recursively sort both halves
+            left_sorted = self.merge_sort_standings(left_half)
+            right_sorted = self.merge_sort_standings(right_half)
+
+            # Merge the sorted halves
+            return self.merge(left_sorted, right_sorted)
+    
+
+    def merge(self, left, right):
+            merged = []
+            i = 0
+            j = 0
+
+            # Compare teams by wins
+            while i < len(left) and j < len(right):
+                if left[i].wins >= right[j].wins:
+                    merged.append(left[i])
+                    i += 1
+                else:
+                    merged.append(right[j])
+                    j += 1
+
+            # Add remaining teams
+            while i < len(left):
+                merged.append(left[i])
+                i += 1
+
+            while j < len(right):
+                merged.append(right[j])
+                j += 1
+
+            return merged
     
     def print_roster(self, team_name):
         """
