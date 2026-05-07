@@ -16,7 +16,7 @@ class TestLeague(unittest.TestCase):
 
         league = League()
 
-        league.load_team("Data/modified_players.csv", "The Valen Island Villains")
+        league.load_team("Data/modified_players.csv", "Valen Island Villains")
         team = league.teams["The Valen Island Villains"]
 
         self.assertEqual("The Valen Island Villains", team.name)
@@ -34,7 +34,7 @@ class TestLeague(unittest.TestCase):
 
         print(team.players["Starting Pitchers"][0].team)
 
-        league.load_team("Data/modified_players.csv", "The Shadow Creek Shamrocks")
+        league.load_team("Data/modified_players.csv", "Shadow Creek Shamrocks")
 
         league.simulate_season()
         league.print_standings()
