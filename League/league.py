@@ -216,6 +216,9 @@ class League:
         team1.add_player(position2, player2)
         team2.add_player(position1, player1)
 
+        player1.team = team2_name
+        player2.team = team1_name
+
         print(f"Trade complete!")
         print(f"{team1.name} received {player2.name}")
         print(f"{team2.name} received {player1.name}")
