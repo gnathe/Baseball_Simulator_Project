@@ -100,6 +100,12 @@ class Team():
         self.players[position].remove(player)
         return player
     
+    def get_payroll(self):
+        pass
+
+    def get_best_player(self):
+        pass
+    
     def __str__(self):
         """
         The string representation of a team, printing out the name and their overall rating

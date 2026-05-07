@@ -166,6 +166,24 @@ class League:
         print(f"{team1.name} received {player2.name}")
         print(f"{team2.name} received {player1.name}")
 
+    def search_player(self, player_name):
+
+        for team in self.teams.values():
+
+            for position in team.players:
+
+                for player in team.players[position]:
+
+                    if player.name.lower() == player_name.lower():
+
+                        print("\nPLAYER FOUND")
+                        print(f"{player.get_player_stats()}")
+
+                        return player
+
+        print("Player not found.")
+        return None
+
     def load_team(self, filename, team_name):
         """
         Loads a team from a .csv file given the file name, and team name and 

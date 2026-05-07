@@ -44,7 +44,11 @@ def main():
         choice = input("Choose an option: ")
 
         if choice == "1":
-            league.print_teams()
+            print()
+            place = 1
+            for team_name in league.teams:
+                print(f"{place}. {team_name}")
+                place += 1
 
         elif choice == "2":
             team_name = input("Enter team name: ")

@@ -35,11 +35,34 @@ class Player(ABC):
 
     def __str__(self):
         """Returns a string implementation of a player object"""
-        return f"Name: {self.name}\nNumber: {self.number}\nSalary: {self.salary}\nOverall Rating: {self.get_rating()}\n"
+        return f"#{self.number} {self.name} | Overall Rating: {self.get_rating()}"
 
-    @abstractmethod
+    #@abstractmethod
     def get_rating(self):
-        """Not implemented yet"""
         pass
+
+   #@abstractmethod
+    def get_trade_value(self):
+        pass
+
+    #@abstractmethod
+    def is_star(self):
+        pass
+
+    #@abstractmethod
+    def is_overpaid(self):
+        pass
+
+    #@abstractmethod
+    def is_underpaid(self):
+        pass
+
+    #@abstractmethod
+    def get_player_stats(self):
+        pass
+
+
+
+    
 
 
