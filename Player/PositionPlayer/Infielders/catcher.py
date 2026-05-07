@@ -20,3 +20,7 @@ class Catcher(Infielder):
 
         super().__init__(name, team, number, salary, speed, contact, power, fielding)
         self.position = "Catcher"
+        
+    def get_player_stats(self):
+        super().get_player_stats()
+        return f"Position: {self.position}"

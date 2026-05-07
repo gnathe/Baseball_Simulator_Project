@@ -60,10 +60,23 @@ def main():
 
             elif choice == "3":
                 player_name = input("Enter player name: ")
-                for position in league.teams:
-                    for player in league.teams[position]:
-                        if player.name == player_name:
-                            league.get_player_stats(player_name)
+
+                found = False
+
+                for team in league.teams.values():
+
+                    for position in team.players:
+
+                        for player in team.players[position]:
+
+                            if player.name.lower() == player_name.lower():
+
+                                print(player.get_player_stats())
+                                found = True
+                                break
+
+                if not found:
+                    print("Player not found.")
 
             elif choice == "4":
                 player_name = input("Enter player name: ")
@@ -74,13 +87,32 @@ def main():
                 league.teams[team_name].print_team_summary()
 
             elif choice == "6":
-                stars = league.get_all_stars()
+                all_stars = league.get_all_stars()
+
+                if len(all_stars) == 0:
+                    print("No star players found.")
+                else:
+                    print("\nLEAGUE STAR PLAYERS")
+                for player in all_stars:
+                    print(player)
 
             elif choice == "7":
                 overpaid = league.get_overpaid_players()
+                if len(overpaid) == 0:
+                    print("No overpaid players found.")
+                else:
+                    print("\nLEAGUE OVERPAID PLAYERS")
+                for player in overpaid:
+                    print(player)
 
             elif choice == "8":
                 underpaid = league.get_underpaid_players()
+                if len(underpaid) == 0:
+                    print("No underpaid players found.")
+                else:
+                    print("\nLEAGUE UNDERPAID PLAYERS")
+                for player in underpaid:
+                    print(player)
 
             elif choice == "9":
                 team1 = input("Enter first team: ")

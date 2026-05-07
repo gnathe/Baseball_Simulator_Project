@@ -19,3 +19,7 @@ class FirstBaseman(Infielder):
         """
         super().__init__(name, team, number, salary, speed, contact, power, fielding)
         self.position = "First Baseman"
+
+    def get_player_stats(self):
+        super().get_player_stats()
+        return f"Position: {self.position}"

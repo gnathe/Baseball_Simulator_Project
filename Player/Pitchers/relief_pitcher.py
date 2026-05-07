@@ -19,6 +19,9 @@ class ReliefPitcher(Pitcher):
         super().__init__(name, team, number, salary, velocity, control, stamina, fielding)
         self.position = "Relief Pitcher"
 
+    def get_player_stats(self):
+        super().get_player_stats()
+        return f"Position: {self.position}"
     
 
     

@@ -55,6 +55,6 @@ class PositionPlayer(Player):
         print(f"Overall Rating: {self.get_rating()}")
         print(f"Star Player: {self.is_star()}")
         print(f"Overpaid: {self.is_overpaid()}")
-        print(f"Underpaid: {self.underpaid()}")
+        print(f"Underpaid: {self.is_underpaid()}")
 
     
