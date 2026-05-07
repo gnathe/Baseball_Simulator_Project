@@ -135,6 +135,58 @@ class TestLeague(unittest.TestCase):
         self.assertEqual(sorted_teams[0].name, "Sabercats")
         self.assertEqual(sorted_teams[0].wins, 12)
 
+    def test_simulate_game_same_team_invalid(self):
+        league = League()
+
+        league.teams["A"] = MockTeam("A", 5)
+        league.teams["B"] = MockTeam("B", 5)
+
+        with self.assertRaises(Exception):
+            league.simulate_game("A", "A")
+
+    def test_simulate_game_missing_team(self):
+        league = League()
+
+        league.teams["A"] = MockTeam("A", 5)
+
+        with self.assertRaises(Exception):
+            league.simulate_game("A", "DoesNotExist")
+
+    def test_drop_player_invalid_team(self):
+        league = League()
+
+        with self.assertRaises(Exception):
+            league.drop_player("FakeTeam", "AnyPlayer")
+
+    def test_drop_nonexistent_player(self):
+        league = League()
+
+        league.teams["A"] = MockTeam("A", 5)
+
+        with self.assertRaises(Exception):
+            league.drop_player("A", "GhostPlayer")
+
+    def test_trade_invalid_players(self):
+        league = League()
+
+        league.teams["A"] = MockTeam("A", 5)
+        league.teams["B"] = MockTeam("B", 5)
+
+        with self.assertRaises(Exception):
+            league.trade_players(
+                "A", "FakePlayer",
+                "B", "AnotherFake"
+            )
+
+    def test_league_unique_team_keys(self):
+        league = League()
+
+        league.teams["A"] = MockTeam("A", 5)
+        league.teams["A"] = MockTeam("A", 10)  # overwrite attempt
+
+        self.assertEqual(len(league.teams), 1)
+        self.assertEqual(league.teams["A"].wins, 10)
+
 if __name__ == '__main__':
     # Run tests
     unittest.main()
