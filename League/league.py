@@ -80,7 +80,7 @@ class League:
         print("-" * 30)
 
         for i, team in enumerate(sorted_teams, start=1):
-            print(f"{i}. {team.name} - {team.wins}-{team.losses}")
+            print(f"{i}. {team.name}: {team.wins}-{team.losses}")
 
 
     def merge_sort_standings(self, teams):
