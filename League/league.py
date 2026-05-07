@@ -239,27 +239,22 @@ class League:
         raise PlayerNotFoundError("Player not found.")
     
     def get_all_stars(self):
-        all_stars = []
-
-        for team in self.teams.values():
-            all_stars.extend(team.get_stars())
-
-        return all_stars
+        return [
+            player
+            for team in self.teams.values()
+            for position in team.players
+            for player in team.players[position]
+            if player.is_star()
+        ] #list comprehension
     
     def get_overpaid_players(self):
-
-        overpaid_players = []
-
-        for team in self.teams.values():
-
-            for position in team.players:
-
-                for player in team.players[position]:
-
-                    if player.is_overpaid():
-                        overpaid_players.append(player)
-
-        return overpaid_players
+        return [
+            player
+            for team in self.teams.values()
+            for position in team.players
+            for player in team.players[position]
+            if player.is_overpaid()
+        ]
     
     def get_underpaid_players(self):
 

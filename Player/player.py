@@ -34,7 +34,7 @@ class Player(ABC):
         return self.team
     
     def is_star(self):
-        return self.get_rating() >= 90
+        return self.get_rating() >= 85
     
     def is_overpaid(self):
         return self.salary >= 900000 and self.get_rating() < 70
