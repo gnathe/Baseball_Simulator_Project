@@ -11,6 +11,7 @@ from Player.PositionPlayer.Outfielders.right_fielder import RightFielder
 from League.team import Team
 from Exceptions.exceptions import TeamNotFoundError
 from Exceptions.exceptions import PlayerNotFoundError
+from Exceptions.exceptions import InvalidGameError
 import random
 
 #Controller/Manager class
@@ -34,7 +35,10 @@ class League:
         """
 
         if team1_name not in self.teams or team2_name not in self.teams:
-            raise TeamNotFoundError
+            raise TeamNotFoundError("One or both teams could not be found")
+        
+        elif team1_name == team2_name:
+            raise InvalidGameError("Team cannot play against itself")
 
         team1 = self.teams[team1_name]
         team2 = self.teams[team2_name]
@@ -66,7 +70,11 @@ class League:
         every game, followed by the winner and then print a new line
         to clearly seperate each game. 
         """
+
         team_names = list(self.teams.keys())
+
+        if len(team_names) < 2:
+            raise InvalidGameError("Cannot play games with less than 2 teams")
 
         for i in range(len(team_names)):
             for j in range(i + 1, len(team_names)):
@@ -142,8 +150,7 @@ class League:
             team_name: (str) a name of a team
         """
         if team_name not in self.teams:
-            print("Team not found.")
-            return
+            raise TeamNotFoundError("Team name not found")
 
         team = self.teams[team_name]
 
@@ -167,13 +174,12 @@ class League:
             Returns with no argument if a team or player is not found, otherwise nothing is returned
         """
         if team_name not in self.teams:
-            print("Team not found.")
-            return
+            raise TeamNotFoundError("Team name not found")
 
         player = self.teams[team_name].remove_player(player_name)
 
         if player is None:
-            print("Player not found.")
+            raise PlayerNotFoundError("Player not found")
         else:
             print(f"{player.name} was dropped from {team_name}.")
 
@@ -192,8 +198,7 @@ class League:
             Returns with no argument if a team/player isn't found, otherwise nothing is returned
         """
         if team1_name not in self.teams or team2_name not in self.teams:
-            print("One or both teams were not found.")
-            return
+            raise TeamNotFoundError("One or both teams could not be found")
 
         team1 = self.teams[team1_name]
         team2 = self.teams[team2_name]
@@ -202,9 +207,8 @@ class League:
         player2, position2 = team2.find_player(player2_name)
 
         if player1 is None or player2 is None:
-            print("One or both players were not found.")
-            return
-
+            raise PlayerNotFoundError("One or both players were not found.")
+            
         team1.remove_player(player1_name)
         team2.remove_player(player2_name)
 
@@ -230,8 +234,7 @@ class League:
 
                         return player
 
-        print("Player not found.")
-        return None
+        raise PlayerNotFoundError("Player not found.")
     
     def get_all_stars(self):
         all_stars = []
