@@ -9,6 +9,8 @@ from Player.PositionPlayer.Outfielders.center_fielder import CenterFielder
 from Player.PositionPlayer.Outfielders.left_fielder import LeftFielder
 from Player.PositionPlayer.Outfielders.right_fielder import RightFielder
 from League.team import Team
+from Exceptions.exceptions import TeamNotFoundError
+from Exceptions.exceptions import PlayerNotFoundError
 import random
 
 #Controller/Manager class
@@ -31,13 +33,11 @@ class League:
             team2_name: (str) a name of a team
         """
 
-        try:
-            team1 = self.teams[team1_name]
-            team2 = self.teams[team2_name]
+        if team1_name not in self.teams or team2_name not in self.teams:
+            raise TeamNotFoundError
 
-        except KeyError:
-            print("Error: One or both teams not found")
-            return
+        team1 = self.teams[team1_name]
+        team2 = self.teams[team2_name]
 
         team1_score = random.randint(0, 10)
         team2_score = random.randint(0, 10)
