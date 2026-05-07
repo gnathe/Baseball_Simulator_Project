@@ -30,8 +30,14 @@ class League:
             team1_name: (str) a name of a team
             team2_name: (str) a name of a team
         """
-        team1 = self.teams[team1_name]
-        team2 = self.teams[team2_name]
+
+        try:
+            team1 = self.teams[team1_name]
+            team2 = self.teams[team2_name]
+
+        except KeyError:
+            print("Error: One or both teams not found")
+            return
 
         team1_score = random.randint(0, 10)
         team2_score = random.randint(0, 10)
