@@ -18,13 +18,20 @@ class PositionPlayer(Player):
             throwing: (int) the player's throwing skill number
             fielding: (int) the player's fielding skill number
         """
+        speed = int(speed)
+        contact = int(contact)
+        power = int(power)
+        fielding = int(fielding)
+
+        if speed <= 0 or contact <= 0 or power <= 0 or fielding <= 0:
+            raise ValueError("Skill scores must be greater than zero.")
+
         super().__init__(name, team, number, salary)
-        if speed<1 or contact<1 or power<1 or fielding<1:
-            raise ValueError("skill scores must be greater than zero")
-        self.speed = int(speed)
-        self.contact = int(contact)
-        self.power = int(power)
-        self.fielding = int(fielding)
+
+        self.speed = speed
+        self.contact = contact
+        self.power = power
+        self.fielding = fielding
 
     def get_speed(self):
         """Returns the speed skill number of a player as an integer"""
