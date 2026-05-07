@@ -190,5 +190,3 @@ class TestLeague(unittest.TestCase):
 if __name__ == '__main__':
     # Run tests
     unittest.main()
-
-        
