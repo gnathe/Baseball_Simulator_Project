@@ -6,24 +6,27 @@ import argparse
 
 def main():
     league = League()
+    try:
+        # Load teams
+        league.load_team("data/modified_players.csv", "The Sandhampton Sabercats")
+        league.load_team("data/modified_players.csv", "The Elham Elks")
+        league.load_team("data/modified_players.csv", "The Great Melford Mammoths")
+        league.load_team("data/modified_players.csv", "The Greencester Grizzlies")
+        league.load_team("data/modified_players.csv", "The Moonwood Monarchs")
+        league.load_team("data/modified_players.csv", "The Frostport Freeze")
+        league.load_team("data/modified_players.csv", "The Dodgefield Dukes")
+        league.load_team("data/modified_players.csv", "The Lake Valley Loons")
+        league.load_team("data/modified_players.csv", "The Bellby Bull Riders")
+        league.load_team("data/modified_players.csv", "The North Goldley Norsemen")
+        league.load_team("data/modified_players.csv", "The Queensmouth Quakes")
+        league.load_team("data/modified_players.csv", "The Riverworth Raindogs")
+        league.load_team("data/modified_players.csv", "The Westness City Wolves")
+        league.load_team("data/modified_players.csv", "The Sageside Sentinels")
+        league.load_team("data/modified_players.csv", "The Shadow Creek Shamrocks")
+        league.load_team("data/modified_players.csv", "The Valen Island Villains")
 
-    # Load teams
-    league.load_team("data/modified_players.csv", "The Sandhampton Sabercats")
-    league.load_team("data/modified_players.csv", "The Elham Elks")
-    league.load_team("data/modified_players.csv", "The Great Melford Mammoths")
-    league.load_team("data/modified_players.csv", "The Greencester Grizzlies")
-    league.load_team("data/modified_players.csv", "The Moonwood Monarchs")
-    league.load_team("data/modified_players.csv", "The Frostport Freeze")
-    league.load_team("data/modified_players.csv", "The Dodgefield Dukes")
-    league.load_team("data/modified_players.csv", "The Lake Valley Loons")
-    league.load_team("data/modified_players.csv", "The Bellby Bull Riders")
-    league.load_team("data/modified_players.csv", "The North Goldley Norsemen")
-    league.load_team("data/modified_players.csv", "The Queensmouth Quakes")
-    league.load_team("data/modified_players.csv", "The Riverworth Raindogs")
-    league.load_team("data/modified_players.csv", "The Westness City Wolves")
-    league.load_team("data/modified_players.csv", "The Sageside Sentinels")
-    league.load_team("data/modified_players.csv", "The Shadow Creek Shamrocks")
-    league.load_team("data/modified_players.csv", "The Valen Island Villains")
+    except ValueError as e:
+        print(e)
 
     running = True
 

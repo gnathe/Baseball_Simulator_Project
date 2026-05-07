@@ -19,6 +19,8 @@ class PositionPlayer(Player):
             fielding: (int) the player's fielding skill number
         """
         super().__init__(name, team, number, salary)
+        if speed<1 or contact<1 or power<1 or fielding<1:
+            raise ValueError("skill scores must be greater than zero")
         self.speed = int(speed)
         self.contact = int(contact)
         self.power = int(power)
