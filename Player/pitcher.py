@@ -18,10 +18,13 @@ class Pitcher(Player):
             stamina: (int) the player's stamina skill number
         """
         super().__init__(name, team, number, salary)
-        self.velocity = int(velocity)
-        self.control = int(control)
-        self.stamina = int(stamina)
-        self.fielding = int(fielding)
+        if velocity <= 0 or control <=0 or stamina <= 0 or fielding <= 0:
+            raise ValueError("Skill scores must be greater than zero.")
+        else:
+            self.velocity = int(velocity)
+            self.control = int(control)
+            self.stamina = int(stamina)
+            self.fielding = int(fielding)
     
     def get_velocity(self):
         """Returns the velocity skill number of a player as an integer"""
