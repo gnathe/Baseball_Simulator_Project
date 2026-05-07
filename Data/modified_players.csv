@@ -98,7 +98,7 @@ SP, Troy Conway, Greencester Grizzlies, #17, $915000, 93, 89, 92, 90
 SP, Mikey Wellington, Greencester Grizzlies, #23, $655000, 75, 70, 73, 62
 SP, Dexter Torin, Greencester Grizzlies, #29, $835000, 86, 82, 84, 82
 SP, Brodie Forest, Greencester Grizzlies, #36, $745000, 79, 75, 77, 67
-SP, Mick Osborne, Greencester Grizzlies, #42, $940000, 96, 92, 95, 93
+SP, Mick Osborne, Greencester Grizzlies, #7, $940000, 96, 92, 95, 93
 RP, Alvin Buford, Greencester Grizzlies, #48, $685000, 77, 74, 67, 69
 RP, Chandler Hardy, Greencester Grizzlies, #52, $795000, 89, 82, 73, 75
 RP, Ivory Burk, Greencester Grizzlies, #55, $865000, 95, 85, 76, 83
@@ -125,11 +125,11 @@ LF, Finnegan Ashby, Greencester Grizzlies, #19, $665000, 76, 71, 69, 61
 
 Moonwood Monarchs
 SP, Leo Pacey, Moonwood Monarchs, #11, $780000, 82, 79, 80, 71
-SP, Hugo Remington, Moonwood Monarchs, #17, $920000, 94, 89, 92, 91
+SP, Hugo Remington, Moonwood Monarchs, #72, $920000, 94, 89, 92, 91
 SP, Michael Rylan, Moonwood Monarchs, #23, $655000, 75, 70, 73, 62
 SP, Wynne Jennings, Moonwood Monarchs, #29, $835000, 86, 82, 84, 82
 SP, Greg Brion, Moonwood Monarchs, #36, $745000, 79, 75, 77, 67
-SP, Fred Porter, Moonwood Monarchs, #42, $935000, 96, 91, 94, 93
+SP, Fred Porter, Moonwood Monarchs, #25, $935000, 96, 91, 94, 93
 RP, Arlin Cowan, Moonwood Monarchs, #48, $685000, 77, 74, 67, 69
 RP, Jasper Danforth, Moonwood Monarchs, #52, $800000, 89, 83, 73, 75
 RP, Hadley Benning, Moonwood Monarchs, #55, $870000, 96, 85, 76, 84
@@ -191,7 +191,7 @@ SP, Dean Marley, Dodgefield Dukes, #17, $915000, 94, 89, 92, 90
 SP, Kade Vinal, Dodgefield Dukes, #23, $655000, 75, 70, 73, 62
 SP, Sam Thorburn, Dodgefield Dukes, #29, $835000, 86, 82, 84, 82
 SP, Lonny Frazier, Dodgefield Dukes, #36, $745000, 79, 75, 77, 67
-SP, Beau Briggs, Dodgefield Dukes, #42, $940000, 96, 92, 95, 93
+SP, Beau Briggs, Dodgefield Dukes, #99, $940000, 96, 92, 95, 93
 RP, Lee Burns, Dodgefield Dukes, #48, $685000, 77, 74, 67, 69
 RP, Bryson Gibbons, Dodgefield Dukes, #52, $800000, 89, 83, 73, 75
 RP, Lewis Dickens, Dodgefield Dukes, #55, $870000, 96, 85, 76, 84
@@ -341,7 +341,7 @@ LF, Thayer Lennox, Queensmouth Quakes, #15, $850000, 90, 85, 83, 78
 LF, Ronan Whitaker, Queensmouth Quakes, #19, $660000, 76, 71, 69, 62
 
 Riverworth Raindogs
-SP, Gary Edmonds, Riverworth Raindogs, #11, $930000, 95, 90, 92, 88
+SP, Gary Edmonds, Riverworth Raindogs, #9, $930000, 95, 90, 92, 88
 SP, Leander Carroll, Riverworth Raindogs, #18, $740000, 80, 76, 78, 72
 SP, Cullen Hartman, Riverworth Raindogs, #24, $880000, 90, 86, 88, 84
 SP, Lorne Alston, Riverworth Raindogs, #31, $660000, 74, 70, 72, 64
@@ -403,7 +403,7 @@ LF, Dashiell Mercer, Westness City Wolves, #15, $860000, 94, 85, 83, 78
 LF, Stellan Avery, Westness City Wolves, #19, $660000, 78, 72, 70, 64
 
 Sageside Sentinels
-SP, Beckett Coolidge, Sageside Sentinels, #11, $930000, 95, 90, 92, 88
+SP, Beckett Coolidge, Sageside Sentinels, #12, $930000, 95, 90, 92, 88
 SP, Ansel Buchanan, Sageside Sentinels, #18, $880000, 90, 86, 88, 84
 SP, Creed Cross, Sageside Sentinels, #24, $740000, 80, 76, 78, 72
 SP, Leif Easton, Sageside Sentinels, #31, $660000, 74, 70, 72, 64
@@ -465,7 +465,7 @@ LF, Quentin Elwood, Shadow Creek Shamrocks, #15, $860000, 88, 84, 82, 78
 LF, Alistair Rowe, Shadow Creek Shamrocks, #19, $660000, 78, 72, 70, 64
 
 Valen Island Villains
-SP, Jordan Engel, Valen Island Villains, #11, $940000, 96, 90, 92, 88
+SP, Jordan Engel, Valen Island Villains, #51, $940000, 96, 90, 92, 88
 SP, Caiden Bentley, Valen Island Villains, #18, $760000, 82, 78, 80, 74
 SP, Bond Corbett, Valen Island Villains, #24, $920000, 94, 88, 90, 86
 SP, Hayden Clark, Valen Island Villains, #31, $680000, 76, 72, 74, 68
