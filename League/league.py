@@ -98,6 +98,17 @@ class League:
 
 
     def merge_sort_standings(self, teams):
+            '''
+            This takes a list of teams, and recursively splits it into halves until each half is of size 1.
+            Once it reaches size one, it uses merge() to put the list back together, but sorted by the number
+            of wins.
+
+            Parameters:
+                teams: (lst) a list of team objects
+
+            Returns:
+                a fully sorted list by number of wins
+            '''
             # Base case
             if len(teams) <= 1:
                 return teams
@@ -116,6 +127,19 @@ class League:
     
 
     def merge(self, left, right):
+            '''
+            This takes two halves of a list, split and given by merge_sort_standings(),
+            and compares teams by the number of wins, appending the team with the greater number of
+            wins. This function gets called by the recursive case of merge_sort_standings(), ultimately
+            checking all teams for a fully sorted list of standings.
+
+            Parameters:
+                left: (lst) the left half of the list, split by merge_sort_standings()
+                right: (lst) the right half of the list, split by merge_sort_standings()
+
+            Returns:
+                merged: (lst) the sorted list
+            '''
             merged = []
             i = 0
             j = 0
@@ -225,6 +249,15 @@ class League:
         self.check_invariants()
 
     def search_player(self, player_name):
+        '''
+        Searches for a player in the league and prints them (their string method)
+
+        Parameters:
+            player_name: (str) the name of the player the user is searching for
+
+        Returns:
+            player: (Player) the player object of the player searched for
+        '''
 
         for team in self.teams.values():
 
@@ -242,6 +275,13 @@ class League:
         raise PlayerNotFoundError("Player not found.")
     
     def get_all_stars(self):
+        '''
+        computes a list of all the players in the league that are "all stars" (have player
+        ratings above  90).
+
+        Returns:
+            all_stars: (lst) the list of player objects with player ratings over 90
+        '''
         all_stars = [
             player
             for team in self.teams.values()
@@ -256,6 +296,13 @@ class League:
     
     
     def get_overpaid_players(self):
+        '''
+        Computes a list of all players in the league deemed "overpayed" (which is itself calculated
+        in the player class by a ratio of salary to player overall)
+
+        Returns:
+            a list of the overpaid players in the league
+        '''
         return [
             player
             for team in self.teams.values()
@@ -265,7 +312,13 @@ class League:
         ]
     
     def get_underpaid_players(self):
+        '''
+        Computes a list of all players in the league deemed "underpayed" (which is itself calculated
+        in the player class by a ratio of salary to player overall)
 
+        Returns:
+            a list of the underpaid players in the league
+        '''
         underpaid_players = []
 
         for team in self.teams.values():
@@ -329,7 +382,11 @@ class League:
         self.check_invariants()
 
     def check_invariants(self):
-
+        '''
+        This checks to make sure that all players have exactly one team, and that the
+        player is stored on the same team that their data says they are. Raises a ValueError
+        if a discrepancy is caught (a player cannot be on two teams at once).
+        '''
         for team in self.teams.values():
 
             for position in team.players:

@@ -98,7 +98,12 @@ class Team():
         return player
     
     def get_team_overall_rating(self):
+        '''
+        Gets the overall rating of a team by averaging the overall of all of its players.
 
+        Returns:
+            the average of all of the teams' players' overall ratings
+        '''
         total = 0
         for position in self.players:
             for player in self.players[position]:
@@ -107,7 +112,12 @@ class Team():
         return total / 29
 
     def get_payroll(self):
-        
+        '''
+        Calculates the total salary a team spends on all of its players combined
+
+        Returns:
+            total: (float) the sum of all player salaries on the team
+        '''
         total = 0
         for position in self.players:
             for player in self.players[position]:
@@ -116,7 +126,12 @@ class Team():
         return total
 
     def get_best_player(self):
-        
+        '''
+        Finds the player on the team with the highest overall rating and returns them
+
+        Returns:
+            best: (Player) the player on the team with the highest overall rating
+        '''
         best = None
         for position in self.players:
             for player in self.players[position]:
@@ -126,7 +141,12 @@ class Team():
         return best
     
     def get_worst_player(self):
+        '''
+        Finds the player on the team with the lowest overall rating and returns them
 
+        Returns:
+            worst: (Player) the player on the team with the lowest overall rating
+        '''
         worst = None
         for position in self.players:
             for player in self.players[position]:
@@ -136,7 +156,12 @@ class Team():
         return worst
     
     def get_stars(self):
-        
+        '''
+        Finds all the star players on a team (players with an overall over 90) and returns them in a list
+
+        Returns:
+            stars: (lst) the list of all the star players on the team
+        '''
         stars = []
         for position in self.players:
             for player in self.players[position]:
@@ -146,6 +171,12 @@ class Team():
         return stars
     
     def get_overpaid_players(self):
+        '''
+        Finds all the overpaid players on the team and returns them in a list
+
+        Returns:
+            overpaid: (lst) the list of overpaid players on the team
+        '''
         overpaid = []
 
         for position in self.players:
@@ -156,6 +187,12 @@ class Team():
         return overpaid
     
     def get_underpaid_players(self):
+        '''
+        Finds all the underpaid players on the team and returns them in a list
+
+        Returns:
+            overpaid: (lst) the list of underpaid players on the team
+        '''
         underpaid = []
 
         for position in self.players:
@@ -166,6 +203,15 @@ class Team():
         return underpaid
     
     def print_team_summary(self):
+        '''
+        Prints out a summary of the team object, including:
+        The Team Overall,
+        The total payroll,
+        the best player on the team,
+        the worst player on the team,
+        the number of star players on the team,
+        and the team's win-loss record
+        '''
         print(self.name + "\n")
         print(f"Overall Rating: {self.get_team_overall_rating():.2f}")
         print(f"Payroll: ${self.get_payroll()}\n")
