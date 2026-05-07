@@ -3,3 +3,6 @@ class TeamNotFoundError(Exception):
 
 class PlayerNotFoundError(Exception):
     pass
+
+class InvalidGameError(Exception):
+    pass

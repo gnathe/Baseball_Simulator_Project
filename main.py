@@ -1,6 +1,7 @@
 from League.league import League
 from Exceptions.exceptions import TeamNotFoundError
 from Exceptions.exceptions import PlayerNotFoundError
+from Exceptions.exceptions import InvalidGameError
 import argparse
 
 def main():
@@ -112,11 +113,14 @@ def main():
             else:
                 print("Invalid option.")
 
-        except TeamNotFoundError:
-            print("TeamNotFoundError: Team could not be found")
+        except TeamNotFoundError as e:
+            print(e)
 
-        except PlayerNotFoundError:
-            print("PlayerNotFoundError: Player could not be found")
+        except PlayerNotFoundError as e:
+            print(e)
+
+        except InvalidGameError as e:
+            print(e)
 
     parser = argparse.ArgumentParser("Welcome to the Baseball Simular")
     args = parser.parse_args()
