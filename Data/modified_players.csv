@@ -1,5 +1,5 @@
 position, name, team, number, salary, velocity/speed, control/contact, fielding/power, stamina/throwing
-The Sandhampton Sabercats
+Sandhampton Sabercats
 SP, Elis Generoso, Sandhampton Sabercats, #11, $820000, 86, 81, 83, 74
 SP, Andrey Marco, Sandhampton Sabercats, #18, $910000, 93, 88, 90, 89
 SP, Kimball Millard, Sandhampton Sabercats, #27, $640000, 72, 68, 70, 60
@@ -30,7 +30,7 @@ CF, Cedar Grady, Sandhampton Sabercats, #4, $700000, 90, 72, 66, 62
 LF, Gideon Calder, Sandhampton Sabercats, #15, $770000, 86, 81, 78, 74
 LF, Tobias Winslow, Sandhampton Sabercats, #19, $630000, 74, 68, 65, 58
 
-The Elham Elks
+Elham Elks
 SP, Darby Teobaldo, Elham Elks, #12, $770000, 81, 78, 79, 70
 SP, Dawson Wally, Elham Elks, #18, $905000, 92, 87, 90, 89
 SP, Callan DeWayne, Elham Elks, #24, $650000, 74, 69, 72, 60
@@ -61,7 +61,7 @@ CF, Amari Denton, Elham Elks, #4, $720000, 90, 74, 68, 69
 LF, Caspian Merrick, Elham Elks, #16, $790000, 87, 82, 80, 74
 LF, Holden Prescott, Elham Elks, #19, $650000, 75, 70, 68, 60
 
-The Great Melford Mammoths
+Great Melford Mammoths
 SP, Joby Colton, Great Melford Mammoths, #10, $780000, 82, 79, 80, 71
 SP, Chase Amyas, Great Melford Mammoths, #16, $910000, 93, 88, 91, 88
 SP, Terrence Keith, Great Melford Mammoths, #22, $650000, 74, 70, 72, 60
@@ -92,7 +92,7 @@ CF, Bret Bullard, Great Melford Mammoths, #4, $725000, 91, 75, 69, 70
 LF, Declan Forsythe, Great Melford Mammoths, #15, $800000, 88, 83, 81, 75
 LF, Barrett Langford, Great Melford Mammoths, #19, $660000, 76, 71, 69, 61
 
-The Greencester Grizzlies
+Greencester Grizzlies
 SP, Blaine Keifer, Greencester Grizzlies, #11, $785000, 83, 79, 81, 71
 SP, Troy Conway, Greencester Grizzlies, #17, $915000, 93, 89, 92, 90
 SP, Mikey Wellington, Greencester Grizzlies, #23, $655000, 75, 70, 73, 62
@@ -123,7 +123,7 @@ CF, Benicio Dorsey, Greencester Grizzlies, #4, $730000, 91, 75, 69, 70
 LF, Emory Sinclair, Greencester Grizzlies, #15, $805000, 88, 83, 81, 75
 LF, Finnegan Ashby, Greencester Grizzlies, #19, $665000, 76, 71, 69, 61
 
-The Moonwood Monarchs
+Moonwood Monarchs
 SP, Leo Pacey, Moonwood Monarchs, #11, $780000, 82, 79, 80, 71
 SP, Hugo Remington, Moonwood Monarchs, #17, $920000, 94, 89, 92, 91
 SP, Michael Rylan, Moonwood Monarchs, #23, $655000, 75, 70, 73, 62
@@ -154,7 +154,7 @@ CF, Jericho Camp, Moonwood Monarchs, #4, $730000, 91, 75, 69, 70
 LF, Remington Vale, Moonwood Monarchs, #15, $810000, 88, 84, 82, 76
 LF, Sullivan Drake, Moonwood Monarchs, #19, $665000, 76, 71, 69, 61
 
-The Frostport Freeze
+Frostport Freeze
 SP, Jack Hamilton, Frostport Freeze, #11, $790000, 83, 80, 81, 72
 SP, Donovan Virgil, Frostport Freeze, #17, $925000, 94, 90, 93, 92
 SP, Jackson Travers, Frostport Freeze, #23, $660000, 75, 71, 73, 63
@@ -185,7 +185,7 @@ CF, Axel Cornell, Frostport Freeze, #4, $735000, 91, 76, 70, 71
 LF, Lachlan Royce, Frostport Freeze, #15, $815000, 89, 84, 83, 77
 LF, Callum Hastings, Frostport Freeze, #19, $670000, 76, 72, 70, 62
 
-The Dodgefield Dukes
+Dodgefield Dukes
 SP, Jerome Cedars, Dodgefield Dukes, #11, $785000, 83, 79, 81, 72
 SP, Dean Marley, Dodgefield Dukes, #17, $915000, 94, 89, 92, 90
 SP, Kade Vinal, Dodgefield Dukes, #23, $655000, 75, 70, 73, 62
@@ -216,7 +216,7 @@ CF, Houston Hilton, Dodgefield Dukes, #4, $730000, 91, 75, 69, 70
 LF, Atticus Fenwick, Dodgefield Dukes, #15, $810000, 88, 84, 82, 76
 LF, Sterling Vance, Dodgefield Dukes, #19, $665000, 76, 71, 69, 61
 
-The Lake Valley Loons
+Lake Valley Loons
 SP, Remy Quin, Lake Valley Loons, #10, $930000, 95, 90, 92, 88
 SP, Eddy O'Claire, Lake Valley Loons, #16, $680000, 76, 72, 74, 66
 SP, Rickey Wilfrid, Lake Valley Loons, #22, $860000, 88, 84, 86, 78
@@ -247,7 +247,7 @@ CF, Leland Iverson, Lake Valley Loons, #4, $720000, 90, 74, 68, 69
 LF, Elias Montgomery, Lake Valley Loons, #15, $850000, 90, 85, 83, 78
 LF, Desmond Carver, Lake Valley Loons, #19, $660000, 76, 71, 69, 62
 
-The Bellby Bull Riders
+Bellby Bull Riders
 SP, Griffin Whitaker, Bellby Bull Riders, #11, $920000, 94, 88, 90, 86
 SP, Wade Bradley, Bellby Bull Riders, #18, $700000, 78, 74, 76, 66
 SP, Christopher Fulke, Bellby Bull Riders, #24, $860000, 90, 85, 87, 80
@@ -278,7 +278,7 @@ CF, Odell Kingsley, Bellby Bull Riders, #4, $720000, 90, 75, 69, 70
 LF, Keegan Hartley, Bellby Bull Riders, #15, $850000, 90, 85, 84, 78
 LF, Alaric Thornton, Bellby Bull Riders, #19, $660000, 76, 71, 69, 62
 
-The North Goldley Norsemen
+North Goldley Norsemen
 SP, Esmondo Doran, North Goldley Norsemen, #11, $920000, 94, 88, 91, 86
 SP, Brooks Dewitt, North Goldley Norsemen, #18, $880000, 90, 86, 88, 82
 SP, Weston Sheperd, North Goldley Norsemen, #24, $740000, 80, 76, 78, 72
@@ -309,7 +309,7 @@ CF, Rhett Moseley, North Goldley Norsemen, #4, $720000, 90, 74, 68, 70
 LF, Nolan Prescott, North Goldley Norsemen, #15, $800000, 88, 82, 80, 78
 LF, Cedric Blaine, North Goldley Norsemen, #19, $660000, 76, 70, 68, 62
 
-The Queensmouth Quakes
+Queensmouth Quakes
 SP, Max Malachi, Queensmouth Quakes, #11, $950000, 96, 90, 92, 88
 SP, Bobby Rivers, Queensmouth Quakes, #18, $720000, 78, 74, 76, 70
 SP, Grover Solomon, Queensmouth Quakes, #24, $860000, 90, 85, 87, 82
@@ -340,7 +340,7 @@ CF, Orion Vail, Queensmouth Quakes, #4, $720000, 90, 74, 68, 70
 LF, Thayer Lennox, Queensmouth Quakes, #15, $850000, 90, 85, 83, 78
 LF, Ronan Whitaker, Queensmouth Quakes, #19, $660000, 76, 71, 69, 62
 
-The Riverworth Raindogs
+Riverworth Raindogs
 SP, Gary Edmonds, Riverworth Raindogs, #11, $930000, 95, 90, 92, 88
 SP, Leander Carroll, Riverworth Raindogs, #18, $740000, 80, 76, 78, 72
 SP, Cullen Hartman, Riverworth Raindogs, #24, $880000, 90, 86, 88, 84
@@ -371,7 +371,7 @@ CF, Silas Fairchild, Riverworth Raindogs, #4, $720000, 90, 74, 68, 70
 LF, Everett Calder, Riverworth Raindogs, #15, $850000, 90, 85, 83, 78
 LF, Orson Hadley, Riverworth Raindogs, #19, $660000, 76, 71, 69, 62
 
-The Westness City Wolves
+Westness City Wolves
 SP, Drummond Ayers, Westness City Wolves, #11, $930000, 95, 90, 92, 88
 SP, Finn Cleve, Westness City Wolves, #18, $740000, 80, 76, 78, 72
 SP, Avery Hanley, Westness City Wolves, #24, $900000, 92, 87, 89, 84
@@ -402,7 +402,7 @@ CF, Everett Stiles, Westness City Wolves, #4, $720000, 92, 76, 70, 72
 LF, Dashiell Mercer, Westness City Wolves, #15, $860000, 94, 85, 83, 78
 LF, Stellan Avery, Westness City Wolves, #19, $660000, 78, 72, 70, 64
 
-The Sageside Sentinels
+Sageside Sentinels
 SP, Beckett Coolidge, Sageside Sentinels, #11, $930000, 95, 90, 92, 88
 SP, Ansel Buchanan, Sageside Sentinels, #18, $880000, 90, 86, 88, 84
 SP, Creed Cross, Sageside Sentinels, #24, $740000, 80, 76, 78, 72
@@ -433,7 +433,7 @@ CF, Quentin Radcliffe, Sageside Sentinels, #4, $720000, 90, 74, 68, 70
 LF, Finlay Ramsey, Sageside Sentinels, #15, $850000, 90, 85, 83, 78
 LF, Corwin Thatcher, Sageside Sentinels, #19, $660000, 76, 71, 69, 62
 
-The Shadow Creek Shamrocks
+Shadow Creek Shamrocks
 SP, Hunter Dunlap, Shadow Creek Shamrocks, #11, $920000, 92, 88, 90, 86
 SP, Clyde Clifton, Shadow Creek Shamrocks, #18, $760000, 82, 78, 80, 74
 SP, Braxton Farley, Shadow Creek Shamrocks, #24, $880000, 90, 86, 88, 84
@@ -464,7 +464,7 @@ CF, Felix Langston, Shadow Creek Shamrocks, #4, $720000, 90, 76, 72, 74
 LF, Quentin Elwood, Shadow Creek Shamrocks, #15, $860000, 88, 84, 82, 78
 LF, Alistair Rowe, Shadow Creek Shamrocks, #19, $660000, 78, 72, 70, 64
 
-The Valen Island Villains
+Valen Island Villains
 SP, Jordan Engel, Valen Island Villains, #11, $940000, 96, 90, 92, 88
 SP, Caiden Bentley, Valen Island Villains, #18, $760000, 82, 78, 80, 74
 SP, Bond Corbett, Valen Island Villains, #24, $920000, 94, 88, 90, 86
