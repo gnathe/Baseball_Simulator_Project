@@ -5,28 +5,48 @@ from Exceptions.exceptions import InvalidGameError
 import argparse
 
 def main():
-    league = League()
-    try:
         # Load teams
-        league.load_team("data/modified_players.csv", "Sandhampton Sabercats")
-        league.load_team("data/modified_players.csv", "Elham Elks")
-        league.load_team("data/modified_players.csv", "Great Melford Mammoths")
-        league.load_team("data/modified_players.csv", "reencester Grizzlies")
-        league.load_team("data/modified_players.csv", "Moonwood Monarchs")
-        league.load_team("data/modified_players.csv", "Frostport Freeze")
-        league.load_team("data/modified_players.csv", "Dodgefield Dukes")
-        league.load_team("data/modified_players.csv", "Lake Valley Loons")
-        league.load_team("data/modified_players.csv", "Bellby Bull Riders")
-        league.load_team("data/modified_players.csv", "North Goldley Norsemen")
-        league.load_team("data/modified_players.csv", "Queensmouth Quakes")
-        league.load_team("data/modified_players.csv", "Riverworth Raindogs")
-        league.load_team("data/modified_players.csv", "Westness City Wolves")
-        league.load_team("data/modified_players.csv", "Sageside Sentinels")
-        league.load_team("data/modified_players.csv", "Shadow Creek Shamrocks")
-        league.load_team("data/modified_players.csv", "Valen Island Villains")
+    def load_all_teams(league, filename):
 
-    except ValueError as e:
-        print(e)
+        team_names = [
+            "Sandhampton Sabercats",
+            "Elham Elks",
+            "Great Melford Mammoths",
+            "Greencester Grizzlies",
+            "Moonwood Monarchs",
+            "Frostport Freeze",
+            "Dodgefield Dukes",
+            "Lake Valley Loons",
+            "Bellby Bull Riders",
+            "North Goldley Norsemen",
+            "Queensmouth Quakes",
+            "Riverworth Raindogs",
+            "Westness City Wolves",
+            "Sageside Sentinels",
+            "Shadow Creek Shamrocks",
+            "Valen Island Villains"
+        ]
+
+        for team_name in team_names:
+            league.load_team(filename, team_name)
+
+    parser = argparse.ArgumentParser(description="Baseball League Simulator")
+    
+    parser.add_argument("filename", help="CSV file containing player data")
+    parser.add_argument("--simulate-season", action="store_true", help="Automatically simulate the season on startup")
+    parser.add_argument("--print-standings",action="store_true", help="Print standings on startup")
+
+    args = parser.parse_args()
+
+    league = League()
+
+    load_all_teams(league, args.filename)
+
+    if args.simulate_season:
+        league.simulate_season()
+    
+    if args.print_standings:
+        league.print_standings()
 
     running = True
 
@@ -96,8 +116,10 @@ def main():
                     print("No star players found.")
                 else:
                     print("\nLEAGUE STAR PLAYERS")
+                rank = 1
                 for player in all_stars:
-                    print(player)
+                    print(f"{rank}. {player}")
+                    rank += 1
 
             elif choice == "7":
                 overpaid = league.get_overpaid_players()
@@ -156,9 +178,6 @@ def main():
 
         except InvalidGameError as e:
             print(e)
-
-    parser = argparse.ArgumentParser("Welcome to the Baseball Simular")
-    args = parser.parse_args()
 
 if __name__ == "__main__":
     main()
