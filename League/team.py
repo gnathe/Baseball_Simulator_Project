@@ -101,7 +101,13 @@ class Team():
         return player
     
     def get_team_overall_rating(self):
-        pass
+
+        total = 0
+        for position in self.players:
+            for player in self.players[position]:
+                total += player.get_rating()
+
+        return total / 29
 
     def get_payroll(self):
         pass

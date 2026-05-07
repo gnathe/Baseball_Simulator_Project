@@ -44,6 +44,16 @@ class Pitcher(Player):
         return (self.velocity + self.control + self.stamina + self.fielding) / 4
     
     def get_player_stats(self):
-        pass
+        print(f"Name: {self.name}")
+        print(f"Team: {self.team}")
+        print(f"Number: #{self.number}\n")
+        print(f"Velocity Rating: {self.velocity}")
+        print(f"Control Rating: {self.control}")
+        print(f"Stamina Rating: {self.stamina}")
+        print(f"Fielding Rating: {self.fielding}\n")
+        print(f"Overall Rating: {self.get_rating()}")
+        print(f"Star Player: {self.is_star()}")
+        print(f"Overpaid: {self.is_overpaid()}")
+        print(f"Underpaid: {self.underpaid()}")
 
 

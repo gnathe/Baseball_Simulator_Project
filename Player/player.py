@@ -33,6 +33,9 @@ class Player(ABC):
         """Returns the team of the player, or "Free Agent" if not on a team, as a String"""
         return self.team
     
+    def is_star(self):
+        return self.get_rating() >= 85
+    
     def is_overpaid(self):
         return self.salary >= 850000 and self.get_rating() < 70
     

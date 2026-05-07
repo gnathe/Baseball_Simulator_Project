@@ -45,6 +45,16 @@ class PositionPlayer(Player):
         return (self.speed + self.contact + self.power + self.fielding) / 4
 
     def get_player_stats(self):
-        pass
+        print(f"Name: {self.name}")
+        print(f"Team: {self.team}")
+        print(f"Number: #{self.number}\n")
+        print(f"Speed Rating: {self.speed}")
+        print(f"Contact Rating: {self.contact}")
+        print(f"Power Rating: {self.power}")
+        print(f"Fielding Rating: {self.fielding}\n")
+        print(f"Overall Rating: {self.get_rating()}")
+        print(f"Star Player: {self.is_star()}")
+        print(f"Overpaid: {self.is_overpaid()}")
+        print(f"Underpaid: {self.underpaid()}")
 
     
