@@ -110,11 +110,76 @@ class Team():
         return total / 29
 
     def get_payroll(self):
-        pass
+        
+        total = 0
+        for position in self.players:
+            for player in self.players[position]:
+                total += player.get_salary()
+
+        return total
 
     def get_best_player(self):
-        pass
+        
+        best = None
+        for position in self.players:
+            for player in self.players[position]:
+                if best is None or player.get_rating() > best.get_rating():
+                    best = player
+
+        return best
     
+    def get_worst_player(self):
+
+        worst = None
+        for position in self.players:
+            for player in self.players[position]:
+                if worst is None or player.get_rating() < worst.get_rating():
+                    worst = player
+
+        return worst
+    
+    def get_stars(self):
+        
+        stars = []
+        for position in self.players:
+            for player in self.players[position]:
+                if player.is_star():
+                    stars.append(player)
+
+        return stars
+    
+    def get_overpaid_players(self):
+        overpaid = []
+
+        for position in self.players:
+            for player in self.players[position]:
+                if player.is_overpaid():
+                    overpaid.append(player)
+
+        return overpaid
+    
+    def get_underpaid_players(self):
+        underpaid = []
+
+        for position in self.players:
+            for player in self.players[position]:
+                if player.is_underpaid():
+                    underpaid.append(player)
+
+        return underpaid
+    
+    def print_team_summary(self):
+        print(self.name + "\n")
+        print(f"Overall Rating: {self.get_team_overall_rating()}")
+        print(f"Payroll: ${self.get_payroll()}\n")
+        print(f"Best Player: {self.get_best_player()}")
+        print(f"Worst Player: {self.get_worst_player()}")
+
+        print(f"Star Players: {len(self.get_stars())}")
+
+        print(f"Record {self.wins}-{self.losses}")
+
+
     def __str__(self):
         """
         The string representation of a team, printing out the name and their overall rating
