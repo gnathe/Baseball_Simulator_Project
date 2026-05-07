@@ -59,7 +59,10 @@ def main():
 
             elif choice == "3":
                 player_name = input("Enter player name: ")
-                league.print_player_stats(player_name)
+                for position in league.teams:
+                    for player in league.teams[position]:
+                        if player.name == player_name:
+                            league.get_player_stats(player_name)
 
             elif choice == "4":
                 player_name = input("Enter player name: ")
@@ -67,16 +70,16 @@ def main():
 
             elif choice == "5":
                 team_name = input("Enter team name: ")
-                league.print_team_summary(team_name)
+                league.teams[team_name].print_team_summary()
 
             elif choice == "6":
-                league.print_all_stars()
+                stars = league.get_all_stars()
 
             elif choice == "7":
-                league.print_overpaid_players()
+                overpaid = league.get_overpaid_players()
 
             elif choice == "8":
-                league.print_underpaid_players()
+                underpaid = league.get_underpaid_players()
 
             elif choice == "9":
                 team1 = input("Enter first team: ")

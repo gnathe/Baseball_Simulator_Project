@@ -86,7 +86,7 @@ class League:
         print("-" * 30)
 
         for i, team in enumerate(sorted_teams, start=1):
-            print(f"{i}. {team.name}: {team.wins}-{team.losses}")
+            print(f"{i}. {team.name} ({team.wins}-{team.losses})")
 
 
     def merge_sort_standings(self, teams):
@@ -232,6 +232,44 @@ class League:
 
         print("Player not found.")
         return None
+    
+    def get_all_stars(self):
+        all_stars = []
+
+        for team in self.teams.values():
+            all_stars.extend(team.get_stars())
+
+        return all_stars
+    
+    def get_overpaid_players(self):
+
+        overpaid_players = []
+
+        for team in self.teams.values():
+
+            for position in team.players:
+
+                for player in team.players[position]:
+
+                    if player.is_overpaid():
+                        overpaid_players.append(player)
+
+        return overpaid_players
+    
+    def get_underpaid_players(self):
+
+        underpaid_players = []
+
+        for team in self.teams.values():
+
+            for position in team.players:
+
+                for player in team.players[position]:
+
+                    if player.is_underpaid():
+                        underpaid_players.append(player)
+
+        return underpaid_players
 
     def load_team(self, filename, team_name):
         """
