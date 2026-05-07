@@ -167,7 +167,7 @@ class Team():
     
     def print_team_summary(self):
         print(self.name + "\n")
-        print(f"Overall Rating: {self.get_team_overall_rating()}")
+        print(f"Overall Rating: {self.get_team_overall_rating():.2f}")
         print(f"Payroll: ${self.get_payroll()}\n")
         print(f"Best Player: {self.get_best_player()}")
         print(f"Worst Player: {self.get_worst_player()}")

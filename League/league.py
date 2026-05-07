@@ -232,7 +232,7 @@ class League:
                     if player.name.lower() == player_name.lower():
 
                         print("\nPLAYER FOUND")
-                        print(f"{player.get_player_stats()}")
+                        print(player)
 
                         return player
 
