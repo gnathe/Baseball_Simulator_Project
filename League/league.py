@@ -182,6 +182,7 @@ class League:
             raise PlayerNotFoundError("Player not found")
         else:
             print(f"{player.name} was dropped from {team_name}.")
+        self.check_invariants()
 
     def trade_players(self, team1_name, player1_name, team2_name, player2_name):
         """
@@ -218,6 +219,7 @@ class League:
         print(f"Trade complete!")
         print(f"{team1.name} received {player2.name}")
         print(f"{team2.name} received {player1.name}")
+        self.check_invariants()
 
     def search_player(self, player_name):
 
@@ -321,8 +323,19 @@ class League:
                         self.teams[team_name].players["Left Fielders"].append(LeftFielder(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
                     elif "RF" in parts:
                         self.teams[team_name].players["Right Fielders"].append(RightFielder(parts[1], parts[2], parts[3], parts[4], parts[5], parts[6], parts[7], parts[8]))
+        self.check_invariants()
 
+    def check_invariants(self):
 
+        for team in self.teams.values():
+
+            for position in team.players:
+
+                for player in team.players[position]:
+
+                    if player.team != team.name:
+
+                        raise ValueError(f"Invariant violated: {player.name} is on {team.name} but has team {player.team}.")
 
                 
                 
