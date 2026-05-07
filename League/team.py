@@ -16,9 +16,6 @@ class Team():
         '''
         
         self.name = name
-        #self.hitting_coach = hitting_coach
-        #self.pitching_coach = pitching_coach
-        #self.manager = manager
         
         self.players = {
             "Starting Pitchers": [],
